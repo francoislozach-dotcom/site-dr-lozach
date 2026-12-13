@@ -8,3 +8,12 @@
 .medical-article section{padding:0;margin:32px 0}
 .article-hero{margin:8px -24px 36px;position:relative;aspect-ratio:2/1;overflow:hidden;border-radius:18px;background:#0a0e1a}.article-hero img{width:100%;height:100%;object-fit:cover;display:block}.article-hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 70%,rgba(10,14,26,.55));border-radius:inherit}
 @media(max-width:600px){.article-hero{margin:4px -24px 28px;border-radius:0;aspect-ratio:5/4}.article-hero img{object-position:82% center}}
+
+/* Liens associés, pages d'acte : réponse courte, tableau de synthèse, questions, références, encadré auteur */
+.medical-article .related-reading{margin:40px 0;padding:24px 28px;border:1px solid #284055;border-radius:14px}.medical-article .related-reading h2{font-size:24px;margin:0 0 14px}.medical-article .related-reading li{margin:8px 0}
+.medical-article .answer{font-size:20px;line-height:1.65;border-left:3px solid #7de7ff;padding:4px 0 4px 20px;margin:28px 0}
+.medical-article table.synthese{width:100%;border-collapse:collapse;margin:28px 0 36px;font-size:16px;line-height:1.55}.medical-article table.synthese caption{text-align:left;font:500 14px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#a8b4c8;padding-bottom:10px}.medical-article table.synthese th,.medical-article table.synthese td{border-top:1px solid var(--line);padding:12px 14px 12px 0;text-align:left;vertical-align:top}.medical-article table.synthese th{width:30%;font-weight:600;color:#cfe9f3}
+.medical-article h3{font-size:22px;line-height:1.35;margin:28px 0 10px}
+.medical-article #references ol,.medical-article #references ul{font-size:15px;line-height:1.6;padding-left:22px;color:#c3cddc}.medical-article #references li{margin:8px 0;overflow-wrap:anywhere}
+.author-box{display:flex;gap:20px;align-items:flex-start;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;margin:44px 0 0;font-size:16px;line-height:1.6}.author-box img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none}.author-box p{margin:0 0 6px}.author-box .author-name{font-weight:600;font-size:18px}
+@media(max-width:600px){.medical-article table.synthese th{width:38%}.medical-article .answer{font-size:18px}.author-box{gap:14px}.author-box img{width:64px;height:64px}}

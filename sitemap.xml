@@ -1,184 +1,178 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://www.drlozach.fr/</loc>
+    <loc>https://www.drlozach.fr/</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://www.drlozach.fr/pathologies.html</loc><lastmod>2026-10-07</lastmod>
+  <url><loc>https://www.drlozach.fr/pathologies.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url><loc>https://www.drlozach.fr/chirurgie.html</loc><lastmod>2026-10-07</lastmod>
+  <url><loc>https://www.drlozach.fr/chirurgie.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.drlozach.fr/parcours.html</loc>
+    <loc>https://www.drlozach.fr/parcours.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.drlozach.fr/faq.html</loc>
+    <loc>https://www.drlozach.fr/faq.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.drlozach.fr/contact.html</loc>
+    <loc>https://www.drlozach.fr/contact.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 <url>
-    <loc>https://www.drlozach.fr/greffe-cartilagineuse.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://www.drlozach.fr/greffe-cartilagineuse.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- English version -->
   <url>
-    <loc>https://www.drlozach.fr/en/</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://www.drlozach.fr/en/</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url><loc>https://www.drlozach.fr/en/pathologies.html</loc><lastmod>2026-10-07</lastmod>
+  <url><loc>https://www.drlozach.fr/en/pathologies.html</loc><lastmod>2026-12-13</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://www.drlozach.fr/en/chirurgie.html</loc><lastmod>2026-10-07</lastmod>
+  <url><loc>https://www.drlozach.fr/en/chirurgie.html</loc><lastmod>2026-12-13</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.drlozach.fr/en/greffe-cartilagineuse.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://www.drlozach.fr/en/greffe-cartilagineuse.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.drlozach.fr/en/parcours.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://www.drlozach.fr/en/parcours.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.drlozach.fr/en/faq.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://www.drlozach.fr/en/faq.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.drlozach.fr/en/contact.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://www.drlozach.fr/en/contact.html</loc><lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  <url><loc>https://www.drlozach.fr/mentions-legales.html</loc></url>
-  <url><loc>https://www.drlozach.fr/confidentialite.html</loc></url>
-  <url><loc>https://www.drlozach.fr/en/legal.html</loc></url>
-  <url><loc>https://www.drlozach.fr/en/privacy.html</loc></url>
+  <url><loc>https://www.drlozach.fr/mentions-legales.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.drlozach.fr/confidentialite.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.drlozach.fr/en/legal.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://www.drlozach.fr/en/privacy.html</loc><lastmod>2026-12-13</lastmod></url>
 <!-- actualites:start -->
-<url><loc>https://www.drlozach.fr/actualites/</loc><lastmod>2026-10-07</lastmod></url>
-<url><loc>https://www.drlozach.fr/actualites/01-reprise-sport.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/02-menisque.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/03-arthrose-marche.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/04-prothese-genou.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/05-cartilage.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/06-entorse-cheville.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/07-tendon-achille.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/08-hallux-valgus.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/09-plaque-plantaire.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/10-lca.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/11-douleur-hanche.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/12-preparer-prothese-hanche.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/13-douleur-rotule.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/14-osteotomie.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/15-prothese-partielle.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/16-nevrome-morton.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/17-douleur-talon.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/18-fracture-fatigue.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/19-consultation.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/20-robot-genou.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/21-ligamentoplastie-genou.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/22-ligamentoplastie-cheville.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/23-formation-chirurgiens.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/24-arthrose-cheville.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/25-cartilage-talus.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/26-prothese-douloureuse.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/27-instabilite-rotule.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/28-rupture-achille.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/29-hallux-rigidus.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/30-orteils-griffe.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/31-chirurgie-ambulatoire.html</loc></url>
+<url><loc>https://www.drlozach.fr/actualites/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/01-reprise-sport.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/02-menisque.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/03-arthrose-marche.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/04-prothese-genou.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/05-cartilage.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/06-entorse-cheville.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/07-tendon-achille.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/08-hallux-valgus.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/09-plaque-plantaire.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/10-lca.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/11-douleur-hanche.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/12-preparer-prothese-hanche.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/13-douleur-rotule.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/14-osteotomie.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/15-prothese-partielle.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/16-nevrome-morton.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/17-douleur-talon.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/18-fracture-fatigue.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/19-consultation.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/20-robot-genou.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/21-ligamentoplastie-genou.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/22-ligamentoplastie-cheville.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/23-formation-chirurgiens.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/24-arthrose-cheville.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/25-cartilage-talus.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/26-prothese-douloureuse.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/27-instabilite-rotule.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/28-rupture-achille.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/29-hallux-rigidus.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/30-orteils-griffe.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/31-chirurgie-ambulatoire.html</loc><lastmod>2026-12-13</lastmod></url>
 <!-- actualites:end -->
 
-<url><loc>https://www.drlozach.fr/actualites/32-genou-gonfle.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/33-douleur-cote-hanche.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/34-comprendre-irm-genou.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/35-douleur-persistante-entorse-cheville.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/36-sport-apres-prothese-hanche-genou.html</loc></url>
-<url><loc>https://www.drlozach.fr/actualites/37-compressions-nerveuses-dynamiques-membre-inferieur.html</loc><lastmod>2026-10-07</lastmod></url><url><loc>https://www.drlozach.fr/actualites/38-infiltrations-genou.html</loc><lastmod>2026-11-27</lastmod></url><url><loc>https://www.drlozach.fr/actualites/39-coxarthrose-prothese-hanche.html</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://www.drlozach.fr/actualites/images/39-coxarthrose-prothese-hanche.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/actualites/32-genou-gonfle.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/33-douleur-cote-hanche.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/34-comprendre-irm-genou.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/35-douleur-persistante-entorse-cheville.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/36-sport-apres-prothese-hanche-genou.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/37-compressions-nerveuses-dynamiques-membre-inferieur.html</loc><lastmod>2026-12-13</lastmod></url><url><loc>https://www.drlozach.fr/actualites/38-infiltrations-genou.html</loc><lastmod>2026-12-13</lastmod></url><url><loc>https://www.drlozach.fr/actualites/39-coxarthrose-prothese-hanche.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/actualites/images/39-coxarthrose-prothese-hanche.webp</image:loc></image:image></url>
 <!-- pathology-pages:start -->
-<url><loc>https://www.drlozach.fr/pathologie-coxarthrose.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/coxarthrose-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-coxarthrose.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/coxarthrose-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-conflit-femoro-acetabulaire-cfa.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/conflit-femoro-acetabulaire-cfa-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-conflit-femoro-acetabulaire-cfa.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/conflit-femoro-acetabulaire-cfa-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-osteonecrose-de-la-tete-femorale.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/osteonecrose-de-la-tete-femorale-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-osteonecrose-de-la-tete-femorale.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/osteonecrose-de-la-tete-femorale-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-lesions-du-labrum.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-du-labrum-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-lesions-du-labrum.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-du-labrum-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-tendinopathies-du-moyen-fessier.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-moyen-fessier-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-tendinopathies-du-moyen-fessier.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-moyen-fessier-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-tendinopathies-du-psoas.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-psoas-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-tendinopathies-du-psoas.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-psoas-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-compressions-dynamiques-neurologiques-nerf-sciatique.html</loc><lastmod>2026-10-07</lastmod></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-compressions-dynamiques-neurologiques-nerf-sciatique.html</loc><lastmod>2026-10-07</lastmod></url>
-<url><loc>https://www.drlozach.fr/pathologie-gonarthrose.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/gonarthrose-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-gonarthrose.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/gonarthrose-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-lesion-du-ligament-croise-anterieur-lca.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-du-ligament-croise-anterieur-lca-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-lesion-du-ligament-croise-anterieur-lca.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-du-ligament-croise-anterieur-lca-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-lesion-du-ligament-croise-posterieur-lcp.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-du-ligament-croise-posterieur-lcp-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-lesion-du-ligament-croise-posterieur-lcp.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-du-ligament-croise-posterieur-lcp-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-lesions-meniscales.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-meniscales-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-lesions-meniscales.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-meniscales-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-lesions-cartilagineuses-focales.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-cartilagineuses-focales-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-lesions-cartilagineuses-focales.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-cartilagineuses-focales-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-instabilite-rotulienne.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/instabilite-rotulienne-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-instabilite-rotulienne.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/instabilite-rotulienne-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-deformations-genu-varum-genu-valgum.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/deformations-genu-varum-genu-valgum-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-deformations-genu-varum-genu-valgum.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/deformations-genu-varum-genu-valgum-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-tendinopathies-du-tendon-d-achille.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-tendon-d-achille-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-tendinopathies-du-tendon-d-achille.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-tendon-d-achille-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-instabilite-chronique-de-cheville.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/instabilite-chronique-de-cheville-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-instabilite-chronique-de-cheville.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/instabilite-chronique-de-cheville-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-lesion-osteochondrale-du-dome-talien.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-osteochondrale-du-dome-talien-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-lesion-osteochondrale-du-dome-talien.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-osteochondrale-du-dome-talien-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-conflits-anterieur-et-posterieur-de-la-cheville.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/conflits-anterieur-et-posterieur-de-la-cheville-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-conflits-anterieur-et-posterieur-de-la-cheville.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/conflits-anterieur-et-posterieur-de-la-cheville-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-hallux-valgus.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/hallux-valgus-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-hallux-valgus.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/hallux-valgus-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-orteils-en-griffe-en-marteau.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/orteils-en-griffe-en-marteau-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-orteils-en-griffe-en-marteau.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/orteils-en-griffe-en-marteau-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-nevrome-de-morton.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/nevrome-de-morton-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-nevrome-de-morton.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/nevrome-de-morton-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-metatarsalgies.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/metatarsalgies-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-metatarsalgies.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/metatarsalgies-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-arthrose-du-medio-pied.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/arthrose-du-medio-pied-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-arthrose-du-medio-pied.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/arthrose-du-medio-pied-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-fractures-du-membre-inferieur.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/fractures-du-membre-inferieur-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-fractures-du-membre-inferieur.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/fractures-du-membre-inferieur-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-entorses-benignes-de-la-cheville.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/entorses-benignes-de-la-cheville-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-entorses-benignes-de-la-cheville.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/entorses-benignes-de-la-cheville-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-entorses-graves-de-la-cheville.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/entorses-graves-de-la-cheville-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-entorses-graves-de-la-cheville.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/entorses-graves-de-la-cheville-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-lesions-ligamentaires-aigues-du-genou.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-ligamentaires-aigues-du-genou-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-lesions-ligamentaires-aigues-du-genou.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-ligamentaires-aigues-du-genou-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/pathologie-luxations-prothetiques-et-non-prothetiques.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/luxations-prothetiques-et-non-prothetiques-1600.webp</image:loc></image:image></url>
-<url><loc>https://www.drlozach.fr/en/pathologie-luxations-prothetiques-et-non-prothetiques.html</loc><lastmod>2026-11-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/luxations-prothetiques-et-non-prothetiques-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-coxarthrose.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/coxarthrose-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-coxarthrose.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/coxarthrose-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-conflit-femoro-acetabulaire-cfa.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/conflit-femoro-acetabulaire-cfa-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-conflit-femoro-acetabulaire-cfa.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/conflit-femoro-acetabulaire-cfa-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-osteonecrose-de-la-tete-femorale.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/osteonecrose-de-la-tete-femorale-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-osteonecrose-de-la-tete-femorale.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/osteonecrose-de-la-tete-femorale-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-lesions-du-labrum.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-du-labrum-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-lesions-du-labrum.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-du-labrum-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-tendinopathies-du-moyen-fessier.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-moyen-fessier-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-tendinopathies-du-moyen-fessier.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-moyen-fessier-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-tendinopathies-du-psoas.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-psoas-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-tendinopathies-du-psoas.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-psoas-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-compressions-dynamiques-neurologiques-nerf-sciatique.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-compressions-dynamiques-neurologiques-nerf-sciatique.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://www.drlozach.fr/pathologie-gonarthrose.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/gonarthrose-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-gonarthrose.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/gonarthrose-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-lesion-du-ligament-croise-anterieur-lca.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-du-ligament-croise-anterieur-lca-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-lesion-du-ligament-croise-anterieur-lca.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-du-ligament-croise-anterieur-lca-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-lesion-du-ligament-croise-posterieur-lcp.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-du-ligament-croise-posterieur-lcp-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-lesion-du-ligament-croise-posterieur-lcp.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-du-ligament-croise-posterieur-lcp-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-lesions-meniscales.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-meniscales-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-lesions-meniscales.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-meniscales-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-lesions-cartilagineuses-focales.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-cartilagineuses-focales-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-lesions-cartilagineuses-focales.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-cartilagineuses-focales-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-instabilite-rotulienne.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/instabilite-rotulienne-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-instabilite-rotulienne.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/instabilite-rotulienne-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-deformations-genu-varum-genu-valgum.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/deformations-genu-varum-genu-valgum-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-deformations-genu-varum-genu-valgum.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/deformations-genu-varum-genu-valgum-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-tendinopathies-du-tendon-d-achille.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-tendon-d-achille-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-tendinopathies-du-tendon-d-achille.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/tendinopathies-du-tendon-d-achille-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-instabilite-chronique-de-cheville.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/instabilite-chronique-de-cheville-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-instabilite-chronique-de-cheville.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/instabilite-chronique-de-cheville-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-lesion-osteochondrale-du-dome-talien.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-osteochondrale-du-dome-talien-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-lesion-osteochondrale-du-dome-talien.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesion-osteochondrale-du-dome-talien-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-conflits-anterieur-et-posterieur-de-la-cheville.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/conflits-anterieur-et-posterieur-de-la-cheville-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-conflits-anterieur-et-posterieur-de-la-cheville.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/conflits-anterieur-et-posterieur-de-la-cheville-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-hallux-valgus.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/hallux-valgus-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-hallux-valgus.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/hallux-valgus-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-orteils-en-griffe-en-marteau.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/orteils-en-griffe-en-marteau-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-orteils-en-griffe-en-marteau.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/orteils-en-griffe-en-marteau-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-nevrome-de-morton.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/nevrome-de-morton-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-nevrome-de-morton.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/nevrome-de-morton-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-metatarsalgies.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/metatarsalgies-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-metatarsalgies.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/metatarsalgies-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-arthrose-du-medio-pied.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/arthrose-du-medio-pied-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-arthrose-du-medio-pied.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/arthrose-du-medio-pied-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-fractures-du-membre-inferieur.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/fractures-du-membre-inferieur-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-fractures-du-membre-inferieur.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/fractures-du-membre-inferieur-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-entorses-benignes-de-la-cheville.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/entorses-benignes-de-la-cheville-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-entorses-benignes-de-la-cheville.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/entorses-benignes-de-la-cheville-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-entorses-graves-de-la-cheville.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/entorses-graves-de-la-cheville-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-entorses-graves-de-la-cheville.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/entorses-graves-de-la-cheville-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-lesions-ligamentaires-aigues-du-genou.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-ligamentaires-aigues-du-genou-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-lesions-ligamentaires-aigues-du-genou.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/lesions-ligamentaires-aigues-du-genou-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/pathologie-luxations-prothetiques-et-non-prothetiques.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/luxations-prothetiques-et-non-prothetiques-1600.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/en/pathologie-luxations-prothetiques-et-non-prothetiques.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/luxations-prothetiques-et-non-prothetiques-1600.webp</image:loc></image:image></url>
 <!-- pathology-pages:end -->
 </urlset>
