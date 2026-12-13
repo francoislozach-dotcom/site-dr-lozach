@@ -2,6 +2,9 @@
 #  Cache & Performance — drlozach.fr
 # ============================================================
 
+# Page introuvable : page du site, en français
+ErrorDocument 404 /404.html
+
 # Redirections — nettoyer anciennes URLs
 <IfModule mod_rewrite.c>
   RewriteEngine On

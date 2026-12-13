@@ -1,5 +1,22 @@
+# drlozach.fr — site d'information médicale du Dr François Lozach
+# Tous les robots de recherche sont les bienvenus, y compris ceux des assistants d'IA.
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: MistralAI-User
+Allow: /
 
 Sitemap: https://www.drlozach.fr/sitemap.xml
