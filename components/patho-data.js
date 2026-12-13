@@ -17,7 +17,7 @@ Au début, la gêne est intermittente. Puis la marche devient plus difficile, le
 L'usure peut aussi entraîner un raccourcissement du membre, des contractures musculaires de compensation et des douleurs lombaires secondaires.`,
       treatment: `Tant que la gêne est modérée, on commence par des moyens simples : antalgiques, anti-inflammatoires lors des poussées, kinésithérapie pour entretenir la mobilité et renforcer les muscles autour de la hanche. Les infiltrations échoguidées peuvent soulager temporairement.
 
-Quand la douleur devient quotidienne, qu'elle gêne le sommeil ou que le périmètre de marche se réduit malgré le traitement médical, la prothèse totale de hanche est la solution de référence. Elle remplace la zone usée par une articulation artificielle et permet un retour rapide à une vie active. Une consultation permet d'évaluer le bon moment pour intervenir.`,
+Quand la douleur devient quotidienne, qu'elle gêne le sommeil ou que le périmètre de marche se réduit malgré le traitement médical, la prothèse totale de hanche est la solution de référence. Le Dr Lozach la pose par voie antérieure ou par voie postérieure, en technique mini-invasive, avec un protocole de récupération rapide ; l’intervention peut se faire en ambulatoire lorsque la situation le permet. Elle remplace la zone usée par une articulation artificielle et permet un retour rapide à une vie active. Une consultation permet d'évaluer le bon moment pour intervenir.`,
       // Compat ancien format
       description: "La coxarthrose est l'arthrose de la hanche, définie par la dégradation progressive du cartilage articulaire.",
       signs: ["Douleur inguinale", "Boiterie", "Raideur progressive"],
@@ -56,7 +56,7 @@ Quand la zone nécrosée commence à s'effondrer, la douleur devient permanente,
 Plus le diagnostic est posé tôt, plus on peut espérer préserver la hanche du patient. C'est pour cela que toute douleur inguinale brutale et inexpliquée chez un adulte jeune mérite une IRM.`,
       treatment: `Au stade précoce, avant tout effondrement, un forage de décompression permet de relancer la circulation osseuse et peut stopper l'évolution. C'est un geste mini-invasif réalisé par une petite incision.
 
-Si la tête s'est déjà effondrée et que l'arthrose est installée, la prothèse totale de hanche est la solution. Le diagnostic précoce est la clé : une consultation rapide en cas de douleur de hanche inhabituelle est toujours pertinente.`,
+Si la tête s'est déjà effondrée et que l'arthrose est installée, la prothèse totale de hanche est la solution ; elle est posée par voie antérieure ou postérieure, en technique mini-invasive. Le diagnostic précoce est la clé : une consultation rapide en cas de douleur de hanche inhabituelle est toujours pertinente.`,
       description: "Interruption de la vascularisation de la tête fémorale entraînant la mort des ostéocytes et l'effondrement progressif.",
       signs: ["Douleur inguinale brutale", "Limitation des amplitudes"],
       exams: ["IRM (référence)", "Radiographies"],

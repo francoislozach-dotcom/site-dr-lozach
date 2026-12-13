@@ -171,7 +171,7 @@ const SPECIALTIES = [{
   kind: 'hip',
   num: '01',
   title: 'Hanche',
-  desc: 'Prothèse totale par voie antérieure mini-invasive, arthroscopie, conflit fémoro-acétabulaire.'
+  desc: 'Prothèse totale par voie antérieure ou postérieure mini-invasive, reprise de prothèse, tendinopathies de la hanche.'
 }, {
   id: 'genou',
   kind: 'knee',
@@ -366,12 +366,12 @@ function SectionTechniques() {
     num: '01',
     img: 'prothese',
     title: 'Chirurgie prothétique de la hanche et du genou',
-    desc: 'Prothèses totales et unicompartimentales — première intention et reprise. Voie antérieure mini-invasive, assistance robotique ROSA.'
+    desc: 'Prothèses totales et unicompartimentales — première intention et reprise. Hanche par voie antérieure ou postérieure mini-invasive ; genou avec l’assistance du robot ROSA selon l’indication.'
   }, {
     num: '02',
     img: 'arthroscopie',
     title: 'Arthroscopie',
-    desc: 'Chirurgie articulaire par 2 mini-incisions sous caméra. Genou, hanche, cheville.'
+    desc: 'Chirurgie articulaire par 2 mini-incisions sous caméra. Genou et cheville.'
   }, {
     num: '03',
     img: 'raac',

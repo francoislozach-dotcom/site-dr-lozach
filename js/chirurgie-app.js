@@ -10,7 +10,7 @@ const SECTIONS = [
         "tag": "Hanche",
         "anim3d": "hanche-pth",
         "principe": "Remplacement de l'articulation coxo-fémorale usée (arthrose, ostéonécrose, fracture) par des implants. Cotyle non cimenté pressfit, tige fémorale cimentée ou non selon la qualité osseuse, tête en céramique ou métal-polyéthylène. Objectif : supprimer la douleur et restaurer la mobilité de façon durable.",
-        "deroulement": "Anesthésie générale ou rachianesthésie. Voie d'abord antérieure, avec un protocole de récupération rapide. Intervention en ambulatoire lorsque la situation le permet. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie générale ou rachianesthésie. Voie d'abord antérieure ou postérieure, en technique mini-invasive, choisie en consultation selon votre anatomie et votre situation, avec un protocole de récupération rapide. Intervention en ambulatoire lorsque la situation le permet. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {

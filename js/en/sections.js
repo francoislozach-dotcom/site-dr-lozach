@@ -171,7 +171,7 @@ const SPECIALTIES = [{
   kind: 'hip',
   num: '01',
   title: 'Hip',
-  desc: 'Total hip arthroplasty via anterior mini-invasive approach, arthroscopy, femoroacetabular impingement.'
+  desc: 'Total hip arthroplasty through a minimally invasive anterior or posterior approach, revision surgery, hip tendinopathies.'
 }, {
   id: 'genou',
   kind: 'knee',
@@ -366,12 +366,12 @@ function SectionTechniques() {
     num: '01',
     img: 'prothese',
     title: 'Hip and knee arthroplasty',
-    desc: 'Total and unicompartmental prostheses — primary and revision. Anterior mini-invasive approach, ROSA robotic assistance.'
+    desc: 'Total and unicompartmental prostheses — primary and revision. Hip through a minimally invasive anterior or posterior approach; knee with ROSA robotic assistance where indicated.'
   }, {
     num: '02',
     img: 'arthroscopie',
     title: 'Arthroscopy',
-    desc: 'Joint surgery through 2 mini-incisions under camera guidance. Knee, hip, ankle.'
+    desc: 'Joint surgery through 2 mini-incisions under camera guidance. Knee and ankle.'
   }, {
     num: '03',
     img: 'raac',
