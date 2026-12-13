@@ -75,7 +75,7 @@ La gêne est typique en position assise prolongée, à la conduite, lors des act
 À moyen terme, le risque est l'apparition d'une arthrose précoce de la hanche.`,
       treatment: `En première intention : adaptation de l'activité, kinésithérapie pour renforcer les muscles stabilisateurs, anti-inflammatoires en crise. Cela permet souvent de diminuer la gêne sans intervention.
 
-Si la lésion est invalidante et qu'un conflit osseux associé est démontré, une arthroscopie de hanche permet de réparer le labrum (suture)  tout en corrigeant la cause mécanique sous-jacente. Une consultation spécialisée et une imagerie ciblée précisent l'indication.`,
+Si la lésion reste invalidante et qu'un conflit osseux associé est démontré, un geste chirurgical peut se discuter ; il est réalisé par arthroscopie de hanche, une technique que le Dr Lozach ne pratique pas : il vous oriente alors vers une équipe qui la réalise. Une consultation spécialisée et une imagerie ciblée précisent l'indication.`,
       description: "Lésion du bourrelet fibrocartilagineux acétabulaire, le plus souvent associée à un CFA ou un traumatisme.",
       signs: ["Douleur inguinale", "Sensation d'accrochage"],
       exams: ["Arthro-IRM", "Radiographies"],
@@ -233,12 +233,12 @@ Contrairement à l'arthrose, la gêne est souvent ciblée à un mouvement préci
 Plus la lésion est prise en charge tôt, meilleurs sont les résultats. La préservation du capital articulaire est l'objectif.`,
       treatment: `Pour les petites lésions stables : kinésithérapie, adaptation de l'activité, surveillance. Cela peut suffire à stabiliser la lésion.
 
-Pour les lésions plus importantes ou symptomatiques, plusieurs techniques chirurgicales sous arthroscopie permettent de stimuler la réparation cartilagineuse : microfractures, greffe cartilagineuse autologue (AutoCart), réinsertion d'un fragment quand c'est possible. Une consultation spécialisée permet de poser l'indication précise.`,
+Pour les lésions plus importantes ou symptomatiques, plusieurs techniques chirurgicales sous arthroscopie permettent de stimuler la réparation cartilagineuse : microfractures, greffe cartilagineuse autologue, réinsertion d'un fragment quand c'est possible. Une consultation spécialisée permet de poser l'indication précise.`,
       description: "Atteinte localisée du cartilage articulaire, souvent traumatique ou par ostéochondrite, distincte de l'arthrose diffuse.",
       signs: ["Douleur localisée", "Blocages courts", "Hydarthrose"],
       exams: ["IRM", "Arthro-scanner"],
       medical: ["Kinésithérapie", "Adaptation activité"],
-      surgical: ["Microfractures", "AutoCart"],
+      surgical: ["Microfractures", "Greffe autologue"],
     },
     'Instabilité rotulienne': {
       whatIsIt: `La rotule est l'os situé à l'avant du genou, encastré dans la trochlée du fémur (un sillon en forme de gouttière). Quand cet emboîtement est défectueux — trochlée trop plate, rotule trop haute, axe trop décalé — la rotule peut sortir de son rail, c'est ce qu'on appelle une luxation rotulienne.
@@ -293,7 +293,7 @@ Au fil du temps, la douleur devient permanente, présente même au repos. Une gr
 Une tendinopathie négligée peut aussi rendre la pratique sportive impossible et limiter la marche au quotidien.`,
       treatment: `Le traitement de première intention est médical et long : repos relatif (mais pas immobilisation totale), kinésithérapie spécifique (étirements, travail excentrique du mollet), semelles, antalgiques. Les ondes de choc peuvent être proposées dans certaines formes.
 
-Quand la douleur persiste plus de 6 mois malgré un traitement bien conduit, ou en cas de rupture, une chirurgie est discutée. Plusieurs techniques existent (peignage, suture, transfert tendineux selon le cas). Une consultation permet d'orienter vers la meilleure option.`,
+Quand la douleur persiste plus de 6 mois malgré un traitement bien conduit, ou en cas de rupture, une chirurgie est discutée. Plusieurs techniques existent (peignage, suture, transfert tendineux selon le cas). Une consultation permet de choisir l'option adaptée.`,
       description: "Souffrance du tendon d'Achille, soit sur son corps soit à son insertion calcanéenne.",
       signs: ["Douleur matinale", "Nodule palpable", "Tendon épaissi"],
       exams: ["Échographie", "IRM"],
@@ -331,12 +331,12 @@ Un gonflement intermittent est fréquent. La douleur peut être longtemps modér
 Une prise en charge précoce permet de préserver le capital articulaire.`,
       treatment: `Pour les petites lésions stables : décharge partielle, kinésithérapie, surveillance par imagerie. Cela peut suffire à la stabilisation.
 
-Pour les lésions plus importantes ou symptomatiques, plusieurs techniques chirurgicales sous arthroscopie permettent de stimuler la cicatrisation : microfractures, comblement osseux, greffe cartilagineuse autologue (AutoCart). Une consultation spécialisée et une IRM précisent l'indication.`,
+Pour les lésions plus importantes ou symptomatiques, plusieurs techniques chirurgicales sous arthroscopie permettent de stimuler la cicatrisation : microfractures, comblement osseux, greffe cartilagineuse autologue. Une consultation spécialisée et une IRM précisent l'indication.`,
       description: "Atteinte combinée du cartilage et de l'os sous-jacent au sommet de l'astragale.",
       signs: ["Douleur profonde", "Accrochage", "Hydarthrose"],
       exams: ["IRM", "Arthro-scanner"],
       medical: ["Décharge", "Kinésithérapie"],
-      surgical: ["Microfractures", "AutoCart talus"],
+      surgical: ["Microfractures", "Greffe autologue du talus"],
     },
     'Conflits antérieur et postérieur de la cheville': {
       whatIsIt: `Les conflits de cheville désignent une douleur déclenchée par un accrochage mécanique entre des structures osseuses ou tendineuses lors de certains mouvements. On distingue deux formes selon la localisation.

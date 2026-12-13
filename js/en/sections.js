@@ -94,7 +94,7 @@ function SectionApproche() {
       lineHeight: 1.7,
       color: 'var(--muted)'
     }
-  }, "The best surgery is the one you can avoid. When surgery becomes the best option, I use the least invasive techniques: mini-invasive approaches, arthroscopy, enhanced recovery protocols. The goal is not simply to operate — it is to get you back on your feet, quickly and effectively."))), /*#__PURE__*/React.createElement("div", {
+  }, "Surgery is only proposed when it is useful. When it becomes the right option, I use the least invasive techniques: mini-invasive approaches, arthroscopy, enhanced recovery protocols. The goal is not simply to operate — it is to get you back on your feet, quickly and effectively."))), /*#__PURE__*/React.createElement("div", {
     className: "reveal",
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),

@@ -34,16 +34,16 @@ const THEMES = [
         "a": "Suivez les consignes personnalisées données lors de la consultation d’anesthésie, notamment pour le jeûne et les médicaments. N’arrêtez aucun traitement sans avis médical. Prévoyez un accompagnant pour le retour à domicile en ambulatoire."
       },
       {
-        "q": "La majorité des interventions sont-elles réalisées en ambulatoire ?",
-        "a": "Oui, la grande majorité des interventions sont réalisées en ambulatoire : chirurgie du pied, de la cheville, arthroscopie du genou, reconstruction du LCA, greffe cartilagineuse AutoCart, chirurgie du tendon d'Achille. Vous entrez et sortez le même jour. Les prothèses totales (PTH, PTG) peuvent être aussi réalisées en ambulatoire ou necessiter une courte hospitalisation."
+        "q": "Quelles interventions peuvent se faire en ambulatoire ?",
+        "a": "Plusieurs interventions peuvent être réalisées en ambulatoire lorsque la situation le permet : prothèse de hanche, prothèse de genou, arthroscopies du genou et de la cheville, ligamentoplastie du genou, chirurgie du ménisque, greffe de cartilage et chirurgie des nerfs périphériques. Sinon, une courte hospitalisation est prévue. La décision dépend de votre état de santé, de l'intervention et de votre retour à domicile."
       },
       {
         "q": "Qu'est-ce que le robot ROSA et pourquoi est-il utilisé ?",
         "a": "ROSA assiste le chirurgien dans la planification et le positionnement des implants de prothèse du genou. Son utilisation dépend de l’indication ; elle ne garantit ni une récupération plus rapide ni une durée de vie supérieure de la prothèse."
       },
       {
-        "q": "Qu'est-ce que la technique AutoCart ?",
-        "a": "AutoCart utilise des fragments du cartilage du patient au cours d’une même intervention. L’indication, la durée opératoire et les consignes de récupération sont évaluées individuellement. La page Greffe explique cette approche et ses limites."
+        "q": "Qu'est-ce que la greffe de cartilage autologue en un temps ?",
+        "a": "Cette technique utilise des fragments du cartilage du patient au cours d’une même intervention. L’indication, la durée opératoire et les consignes de récupération sont évaluées individuellement. La page Greffe explique cette approche et ses limites."
       }
     ]
   },
@@ -103,7 +103,7 @@ const THEMES = [
     "items": [
       {
         "q": "Le Dr Lozach réalise-t-il des expertises médico-légales ?",
-        "a": "Oui, le Dr Lozach est expert médico-légal en orthopédie. Il réalise des expertises amiables et judiciaires dans le cadre de dommages corporels (accidents de la route, accidents du travail, responsabilité médicale)."
+        "a": "Oui, le Dr Lozach est expert près la cour d'appel de Montpellier. Il réalise des expertises amiables et judiciaires dans le cadre de dommages corporels (accidents de la route, accidents du travail, responsabilité médicale)."
       },
       {
         "q": "Comment solliciter une expertise ?",

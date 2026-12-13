@@ -373,7 +373,7 @@ function App() {
       aspectRatio: '4/5'
     }
   }, /*#__PURE__*/React.createElement("img", {
-    loading: "lazy", src: "../assets/portrait.webp",
+    loading: "lazy", src: "../assets/portrait.webp", width: 800, height: 1200,
     alt: "Dr Fran\xE7ois Lozach",
     style: {
       width: '100%',
@@ -478,7 +478,7 @@ function App() {
       lineHeight: 1.6,
       color: 'var(--ink-2)'
     }
-  }, "He spent eight years specialising in hip and knee arthroplasty — primary and revision — arthroscopic surgery, foot surgery, and traumatology."), /*#__PURE__*/React.createElement("p", {
+  }, "He spent eight years devoted to hip and knee arthroplasty — primary and revision — arthroscopic surgery, foot surgery, and traumatology."), /*#__PURE__*/React.createElement("p", {
     style: {
       fontFamily: 'var(--serif)',
       fontSize: 19,

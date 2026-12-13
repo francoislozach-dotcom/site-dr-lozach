@@ -9,7 +9,7 @@ const SECTIONS = [
         "name": "Total hip arthroplasty (THA)",
         "tag": "Hip",
         "principe": "Replacement of the worn hip joint (osteoarthritis, avascular necrosis, fracture) with implants. Press-fit uncemented acetabular cup, cemented or uncemented femoral stem depending on bone quality, ceramic or metal-on-polyethylene femoral head. Objective: eliminate pain and durably restore mobility.",
-        "deroulement": "General anaesthesia or spinal block. Day-case procedure possible in selected patients. Anterior or posterior approach depending on patient morphology and surgeon preference. The duration of surgery and length of stay are discussed individually during consultation.",
+        "deroulement": "General anaesthesia or spinal block. Minimally invasive anterior or posterior approach, chosen in consultation according to your anatomy and situation, with an enhanced recovery protocol. Day-case surgery when the situation allows. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
       {
@@ -26,14 +26,7 @@ const SECTIONS = [
         "deroulement": "General anaesthesia or spinal block. Performed under intraoperative fluoroscopic guidance. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
-      {
-        "name": "Arthroscopic osteoplasty (FAI)",
-        "tag": "Hip",
-        "principe": "Arthroscopic treatment of femoroacetabular impingement (cam and/or pincer). Resection of excess bone at the head-neck junction (cam osteoplasty) and/or acetabular rim (acetabuloplasty), combined with labral repair or reinsertion using anchors. Corrects the mechanical cause and preserves cartilage.",
-        "deroulement": "Hip arthroscopy under general anaesthesia. Intraoperative orthopaedic traction table. 2 to 3 arthroscopic portals. The duration of surgery and length of stay are discussed individually during consultation.",
-        "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
-      },
-      {
+            {
         "name": "Neurolysis (sciatic nerve)",
         "tag": "Hip",
         "principe": "Surgical release of the sciatic nerve compressed by the piriformis muscle or other anatomical structures in the gluteal region (piriformis syndrome, dynamic compressions). Neurolysis aims to free the nerve from the structures responsible for the identified entrapment. The site and extent of release are tailored to symptoms, identified deficits and assessment findings.",
@@ -65,7 +58,7 @@ const SECTIONS = [
       {
         "name": "High tibial osteotomy (HTO)",
         "tag": "Knee",
-        "principe": "Surgical correction of lower limb alignment to offload the arthritic medial compartment. Involves opening the proximal tibia medially and correcting to 3–5° of residual valgus using a locking plate (TomoFix). Preserves the native joint. Indicated in young, active patients with isolated medial compartment osteoarthritis.",
+        "principe": "Surgical correction of lower limb alignment to offload the arthritic medial compartment. Involves opening the proximal tibia medially and correcting to 3–5° of residual valgus using a locking plate. Preserves the native joint. Indicated in young, active patients with isolated medial compartment osteoarthritis.",
         "deroulement": "General anaesthesia. Preoperative planning on standing long-leg radiograph is essential. Osteotomy performed under intraoperative fluoroscopic guidance. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
@@ -87,18 +80,18 @@ const SECTIONS = [
         "name": "Partial arthroscopic meniscectomy",
         "tag": "Knee",
         "principe": "Arthroscopic economic resection of the unstable, non-repairable meniscal zone (avascular area). Mechanical offloading procedure to eliminate painful impingement. Preserves the maximum functional meniscal tissue. Indicated for degenerative lesions or non-suturable white-zone tears.",
-        "deroulement": "Arthroscopy under general or regional anaesthesia. Day-case in the vast majority of cases. 2 arthroscopic portals. The duration of surgery and length of stay are discussed individually during consultation.",
+        "deroulement": "Arthroscopy under general or regional anaesthesia. Day-case surgery when the situation allows. 2 arthroscopic portals. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
       {
         "name": "Arthroscopic meniscal repair",
         "tag": "Knee",
-        "principe": "Arthroscopic repair of a traumatic meniscal tear in the vascular zone (red zone). Gold standard for preserving the meniscus in young patients. All-inside (FasT-Fix), inside-out or outside-in techniques depending on location. Often combined with ACL reconstruction to optimise healing.",
+        "principe": "Arthroscopic repair of a traumatic meniscal tear in the vascular zone (red zone). Reference technique for preserving the meniscus in young patients. All-inside, inside-out or outside-in techniques depending on location. Often combined with ACL reconstruction to optimise healing.",
         "deroulement": "Arthroscopy under general anaesthesia. Resorbable sutures or suture anchors via arthroscopic portals. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
       {
-        "name": "Autologous cartilage graft — AutoCart technique",
+        "name": "One-stage autologous cartilage graft",
         "tag": "Knee",
         "principe": "Autologous cartilage grafting may be considered for selected localised cartilage lesions after examination and imaging. The indication depends on the lesion and the condition of the joint.",
         "deroulement": "The technique uses the patient’s cartilage during the same procedure. The duration of surgery and length of stay are discussed individually during consultation.",
@@ -122,15 +115,15 @@ const SECTIONS = [
       {
         "name": "Ankle ligament reconstruction",
         "tag": "Ankle",
-        "principe": "Anatomical reconstruction of the anterior talofibular ligament (ATFL) and calcaneofibular ligament (CFL) to treat chronic ankle instability following recurrent sprains. Broström-Gould technique: resection and reinforcement of the ligaments with retensioning of the extensor retinaculum. Global gold standard, achievable by pure arthroscopy. Restores mechanical stability while preserving native ankle kinematics.",
-        "deroulement": "General or regional anaesthesia. Performed as a day case. Arthroscopic or mini-open approach depending on anatomy. Associated osteochondral talar lesions treated simultaneously if required. The duration of surgery and length of stay are discussed individually during consultation.",
+        "principe": "Anatomical reconstruction of the anterior talofibular ligament (ATFL) and calcaneofibular ligament (CFL) to treat chronic ankle instability following recurrent sprains. Broström-Gould technique: resection and reinforcement of the ligaments with retensioning of the extensor retinaculum. Reference technique, achievable arthroscopically. Restores mechanical stability while preserving native ankle kinematics.",
+        "deroulement": "General or regional anaesthesia. Arthroscopic or mini-open approach depending on anatomy. Associated osteochondral talar lesions treated simultaneously if required. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
       {
         "name": "Ankle arthroscopy",
         "tag": "Ankle",
         "principe": "Arthroscopic exploration and surgical treatment of the ankle (2 to 3 portals). Main indications: anterior or posterior impingement (tibial and talar osteophytes, os trigonum), chronic synovitis, intra-articular loose bodies, osteochondral lesions of the talus, joint debridement. Anterior arthroscopy for dorsiflexion impingement; posterior endoscopy in prone position for posterior impingement and flexor hallucis longus (FHL) tendon release.",
-        "deroulement": "General or regional anaesthesia. Performed as a day case. Intraoperative pneumatic tourniquet. 2 to 3 portals depending on anterior or posterior approach. The duration of surgery and length of stay are discussed individually during consultation.",
+        "deroulement": "General or regional anaesthesia. Day-case surgery when the situation allows. Intraoperative pneumatic tourniquet. 2 to 3 portals depending on anterior or posterior approach. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
       {
@@ -144,7 +137,7 @@ const SECTIONS = [
         "name": "Achilles tendon surgery",
         "tag": "Ankle",
         "principe": "Surgical management of Achilles tendon pathology resistant to conservative treatment (Alfredson protocol, shockwave therapy). Several procedures depending on the condition: tenoscopy (endoscopic debridement of the tendon sheath and neovessels) for mid-portion tendinopathy — open tenotomy with longitudinal tenotomies (tendon combing) for degenerative forms — flexor hallucis longus (FHL) tendon transfer for severe insertional tendinopathy with resection of the calcified enthesis — minimally invasive direct repair for acute tendon ruptures.",
-        "deroulement": "General or regional anaesthesia. Performed as a day case. Prone position. Endoscopic (tenoscopy) or mini-open approach depending on indication. Intraoperative pneumatic tourniquet. The duration of surgery and length of stay are discussed individually during consultation.",
+        "deroulement": "General or regional anaesthesia. Prone position. Endoscopic (tenoscopy) or mini-open approach depending on indication. Intraoperative pneumatic tourniquet. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       }
     ]
@@ -159,21 +152,21 @@ const SECTIONS = [
         "name": "Hallux valgus surgery",
         "tag": "Foot",
         "principe": "Surgical correction of big toe deformity by first metatarsal osteotomy. Reference technique: Scarf osteotomy combined with Akin osteotomy for moderate to severe forms. Basal M1 osteotomy for severe forms with high M1–M2 angle. First metatarsophalangeal arthrodesis for rheumatological or arthritic forms. Objective: correct the deformity, eliminate pain and allow normal footwear.",
-        "deroulement": "Regional anaesthesia (ankle block) or general. Performed as a day case. Medial mini-approach. Internal fixation with screws or staples. Simultaneous correction of lateral toes if required. The duration of surgery and length of stay are discussed individually during consultation.",
+        "deroulement": "Regional anaesthesia (ankle block) or general. Medial mini-approach. Internal fixation with screws or staples. Simultaneous correction of lateral toes if required. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
       {
         "name": "Toe deformity surgery",
         "tag": "Foot",
         "principe": "Surgical correction of claw or hammer toe deformities of the lateral toes. Flexible forms: percutaneous flexor tenotomy and PIP joint capsulotomy. Rigid forms: PIP joint resection arthroplasty (Du Vries technique) or PIP arthrodesis with wire or implant. Weil osteotomy of the corresponding metatarsal if associated transfer metatarsalgia. Often performed simultaneously with hallux valgus correction.",
-        "deroulement": "Regional anaesthesia (ankle block) or general. Performed as a day case. Dorsal or percutaneous approach depending on technique. The duration of surgery and length of stay are discussed individually during consultation.",
+        "deroulement": "Regional anaesthesia (ankle block) or general. Dorsal or percutaneous approach depending on technique. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
       {
         "name": "Morton's neuroma surgery",
         "tag": "Foot",
         "principe": "Surgical resection of the neuroma (fibrous hypertrophy of the common plantar digital nerve) in the affected intermetatarsal space, most commonly the 3rd space (M3–M4). Reference dorsal intermetatarsal approach: resection of the neuroma and associated transverse metatarsal ligament. Plantar approach reserved for surgical revisions. Indicated after failure of conservative treatment (orthotics, injections, sclerosing alcohol).",
-        "deroulement": "Regional anaesthesia (ankle block) or general. Performed as a day case. Dorsal intermetatarsal approach, discrete scar. Complete excision of the neuroma and commissural band. The duration of surgery and length of stay are discussed individually during consultation.",
+        "deroulement": "Regional anaesthesia (ankle block) or general. Dorsal intermetatarsal approach, discrete scar. Complete excision of the neuroma and commissural band. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
       {
@@ -187,7 +180,7 @@ const SECTIONS = [
         "name": "Metatarsalgia surgery",
         "tag": "Foot",
         "principe": "Lowering and shortening osteotomy of the metatarsal head (Weil technique) to relieve mechanical metatarsalgia from overloading of the central rays (M2–M3–M4). Involves an oblique osteotomy of the metatarsal head allowing its proximal translation and lowering, thereby reducing plantar pressure under the affected head. Often combined with correction of corresponding toe deformities.",
-        "deroulement": "Regional anaesthesia (ankle block) or general. Performed as a day case. Dorsal approach. May involve 1 to 3 rays depending on baropodometric assessment. The duration of surgery and length of stay are discussed individually during consultation.",
+        "deroulement": "Regional anaesthesia (ankle block) or general. Dorsal approach. May involve 1 to 3 rays depending on baropodometric assessment. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       }
     ]
@@ -216,7 +209,7 @@ const SECTIONS = [
         "name": "Achilles tendon repair (acute rupture)",
         "tag": "Trauma",
         "principe": "Surgical repair of the ruptured Achilles tendon may be considered after assessment. Surgery and functional non-surgical treatment are discussed according to the tear, time since injury, activity level and individual risks. The technique and weight-bearing plan are individualised.",
-        "deroulement": "General or regional anaesthesia. Performed as a day case. Prone position. Posterior mini-approach or percutaneous technique. Intraoperative tendon tension checked. The duration of surgery and length of stay are discussed individually during consultation.",
+        "deroulement": "General or regional anaesthesia. Prone position. Posterior mini-approach or percutaneous technique. Intraoperative tendon tension checked. The duration of surgery and length of stay are discussed individually during consultation.",
         "suites": "Weight-bearing, any brace or immobilisation, rehabilitation and follow-up are adapted to the procedure and your recovery. Your surgical team will give you an individual plan. Return to work, driving and sport requires assessment of your function and the appropriate clearance; no fixed timeline or outcome can be guaranteed."
       },
       {

@@ -94,7 +94,7 @@ function SectionApproche() {
       lineHeight: 1.7,
       color: 'var(--muted)'
     }
-  }, "La meilleure chirurgie est celle dont on peut se passer. Lorsque la chirurgie devient la meilleure option, j'utilise les techniques les plus douces : voies mini-invasives, arthroscopie, protocoles de r\xE9cup\xE9ration rapide. L'objectif n'est pas seulement d'op\xE9rer \u2014 c'est de vous remettre debout, vite et bien."))), /*#__PURE__*/React.createElement("div", {
+  }, "Une opération ne se propose que lorsqu'elle est utile. Lorsqu'elle devient la bonne option, j'utilise les techniques les plus douces : voies mini-invasives, arthroscopie, protocoles de r\xE9cup\xE9ration rapide. L'objectif n'est pas seulement d'op\xE9rer \u2014 c'est de vous remettre debout, vite et bien."))), /*#__PURE__*/React.createElement("div", {
     className: "reveal",
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),

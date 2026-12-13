@@ -36,7 +36,7 @@ The hip gradually loses flexibility, particularly internal rotation. In athletes
 Without correction of the morphological abnormality, the wear mechanism continues: what was only a mechanical impingement becomes early hip osteoarthritis, sometimes by the age of 35–45.`,
       treatment: `Treatment always starts with non-surgical options: adaptation of sporting activity, targeted physiotherapy to strengthen the gluteal and deep hip muscles, anti-inflammatory drugs during flare-ups. This is sufficient in some cases.
 
-If pain persists and a labral or cartilage lesion is confirmed on imaging, arthroscopic surgery can correct the bony abnormality and repair the labrum through two or three small incisions. The aim is twofold: to relieve pain and preserve the hip for the future. A specialist consultation clarifies the indication.`,
+If pain persists and a labral or cartilage lesion is confirmed on imaging, arthroscopic surgery can correct the bony abnormality and repair the labrum through two or three small incisions. The aim is twofold: to relieve pain and preserve the hip for the future. A consultation clarifies the indication.`,
       description: "Morphological abnormality of the femoral head-neck junction or acetabular rim creating repeated mechanical impingement.",
       signs: ["C-sign groin pain", "Restricted internal rotation"],
       exams: ["X-rays, Dunn lateral view", "MRI arthrography"],
@@ -74,7 +74,7 @@ The discomfort is typical when sitting for long periods, driving, or during pivo
 In the medium term, the risk is early-onset hip osteoarthritis.`,
       treatment: `First line: activity modification, physiotherapy to strengthen the stabilising muscles, anti-inflammatory drugs during flare-ups. This often reduces symptoms without intervention.
 
-If the tear is disabling and an associated bony impingement is demonstrated, hip arthroscopy allows the labrum to be repaired (sutured) while correcting the underlying mechanical cause. A specialist consultation and targeted imaging determine the indication.`,
+If the tear remains disabling and an associated bony impingement is demonstrated, surgery may be discussed; it is performed by hip arthroscopy, a technique Dr Lozach does not practise: he will refer you to a team that does. A consultation and targeted imaging determine the indication.`,
       description: "Tear of the acetabular fibrocartilaginous labrum, most often associated with FAI or trauma.",
       signs: ["Groin pain", "Snapping sensation"],
       exams: ["MRI arthrography", "X-rays"],
@@ -194,7 +194,7 @@ Later, the instability is different — less a "knee giving way" and more a "leg
 On the other hand, with associated multi-ligament injuries (PCL + LCL or other ligaments), instability is severe and progression to osteoarthritis is faster.`,
       treatment: `First line: non-surgical treatment — specific physiotherapy to strengthen the quadriceps (which partially compensates for the PCL), bracing in certain cases. This is sufficient for the majority of isolated tears.
 
-Surgical reconstruction is reserved for persistent instability, multi-ligament injuries, or highly active patients. A specialist consultation clarifies the indication.`,
+Surgical reconstruction is reserved for persistent instability, multi-ligament injuries, or highly active patients. A consultation clarifies the indication.`,
       description: "PCL tear, less frequent than ACL tear, often caused by a direct anterior tibial blow.",
       signs: ["Posterior pain", "Swelling", "Instability on loading"],
       exams: ["MRI", "Dynamic X-rays"],
@@ -232,12 +232,12 @@ Unlike osteoarthritis, the discomfort is often tied to a specific movement (desc
 The earlier the lesion is managed, the better the results. Preservation of joint cartilage is the objective.`,
       treatment: `For small stable lesions: physiotherapy, activity modification, monitoring. This may be sufficient to stabilise the lesion.
 
-For larger or symptomatic lesions, several arthroscopic surgical techniques can stimulate cartilage repair: microfractures, autologous cartilage grafting (AutoCart), and reattachment of a fragment when possible. A specialist consultation establishes the precise indication.`,
+For larger or symptomatic lesions, several arthroscopic surgical techniques can stimulate cartilage repair: microfractures, autologous cartilage grafting, and reattachment of a fragment when possible. A consultation establishes the precise indication.`,
       description: "Localised articular cartilage damage, often traumatic or from osteochondritis dissecans, distinct from diffuse osteoarthritis.",
       signs: ["Localised pain", "Brief locking", "Joint effusion"],
       exams: ["MRI", "CT arthrography"],
       medical: ["Physiotherapy", "Activity modification"],
-      surgical: ["Microfractures", "AutoCart"],
+      surgical: ["Microfractures", "Greffe autologue"],
     },
     'Patellar instability': {
       whatIsIt: `The patella (kneecap) is the bone at the front of the knee, nestled in the trochlear groove of the femur (a channel-shaped groove). When this engagement is defective — a too-flat trochlea, a too-high patella, a misaligned axis — the patella can slip out of its track, which is called patellar dislocation.
@@ -251,7 +251,7 @@ Subsequently, apprehension dominates: fear that the patella will "jump out" agai
 Chronic instability also leads to a loss of confidence in the knee and a significant functional impact, especially in young and athletic patients.`,
       treatment: `After a first episode: immobilisation then physiotherapy to strengthen the quadriceps (particularly the vastus medialis) and stabilise the patella. This may be sufficient.
 
-In cases of recurrence or significant anatomical abnormalities, a stabilisation procedure is proposed. Several techniques exist (medial patellofemoral ligament reconstruction, tibial tubercle transfer, trochleoplasty), chosen according to the abnormalities present. A specialist consultation and precise imaging workup are essential to plan the procedure.`,
+In cases of recurrence or significant anatomical abnormalities, a stabilisation procedure is proposed. Several techniques exist (medial patellofemoral ligament reconstruction, tibial tubercle transfer, trochleoplasty), chosen according to the abnormalities present. A consultation and precise imaging workup are essential to plan the procedure.`,
       description: "Repeated tendency for patellar dislocation or subluxation, due to anatomical abnormality or post-traumatic sequelae.",
       signs: ["Patellar dislocation", "Apprehension", "Anterior knee pain"],
       exams: ["X-rays, CT scan (TT-TG distance)", "MRI"],
@@ -292,7 +292,7 @@ Over time, pain becomes constant, present even at rest. A lump or nodule may be 
 A neglected tendinopathy can also make sport impossible and limit daily walking.`,
       treatment: `First-line treatment is medical and prolonged: relative rest (but not total immobilisation), specific physiotherapy (stretching, eccentric calf work), insoles, analgesics. Shockwave therapy may be offered for certain forms.
 
-When pain persists for more than 6 months despite well-conducted treatment, or in the case of rupture, surgery is considered. Several techniques exist (needling, suture, tendon transfer according to the case). A consultation guides the best option.`,
+When pain persists for more than 6 months despite well-conducted treatment, or in the case of rupture, surgery is considered. Several techniques exist (needling, suture, tendon transfer according to the case). A consultation helps choose the appropriate option.`,
       description: "Painful condition of the Achilles tendon, either at its mid-portion or at its calcaneal insertion.",
       signs: ["Morning pain", "Palpable nodule", "Thickened tendon"],
       exams: ["Ultrasound", "MRI"],
@@ -330,12 +330,12 @@ Intermittent swelling is common. Pain can be moderate and overlooked for a long 
 Early management allows preservation of joint cartilage.`,
       treatment: `For small stable lesions: partial weight-bearing relief, physiotherapy, imaging monitoring. This may be sufficient for stabilisation.
 
-For larger or symptomatic lesions, several arthroscopic surgical techniques can stimulate healing: microfractures, bone grafting, autologous cartilage grafting (AutoCart). A specialist consultation and MRI clarify the indication.`,
+For larger or symptomatic lesions, several arthroscopic surgical techniques can stimulate healing: microfractures, bone grafting, autologous cartilage grafting. A consultation and MRI clarify the indication.`,
       description: "Combined injury to the cartilage and underlying bone at the apex of the talus.",
       signs: ["Deep pain", "Clicking", "Joint effusion"],
       exams: ["MRI", "CT arthrography"],
       medical: ["Non-weight-bearing relief", "Physiotherapy"],
-      surgical: ["Microfractures", "AutoCart talus"],
+      surgical: ["Microfractures", "Greffe autologue du talus"],
     },
     'Anterior and posterior ankle impingement': {
       whatIsIt: `Ankle impingement refers to pain triggered by a mechanical catching between bony or tendinous structures during certain movements. Two forms are distinguished based on location.
@@ -471,7 +471,7 @@ Some fractures can be difficult to recognise from symptoms alone. The diagnosis 
 In elderly patients, an untreated femoral neck fracture is associated with loss of independence and a major vital risk. It is a surgical emergency.`,
       treatment: `Management depends on the type of fracture. For undisplaced and stable fractures: immobilisation with a cast or splint, rest, and monitoring. For displaced or unstable fractures: surgical fixation (plates and screws, intramedullary nails, or screws according to the case) which allows reduction and stabilisation of the fracture.
 
-Management is urgent. A prompt consultation is necessary for the best guidance. Recovery always includes a rehabilitation phase.`,
+Management is urgent. A prompt consultation is necessary. Recovery always includes a rehabilitation phase.`,
       description: "Break in bony continuity affecting the femur, tibia, fibula, or foot.",
       signs: ["Intense pain", "Functional impairment", "Deformity"],
       exams: ["X-rays", "CT scan if complex"],
@@ -522,9 +522,9 @@ Multi-ligament injuries (two or more) are rare but serious. Knee dislocation (co
 
 A precise clinical examination (often performed under anaesthesia in the emergency setting) and early MRI provide a full assessment.`,
       untreated: `An untreated multi-ligament injury leaves major knee instability, severe loss of function, and predisposes to early osteoarthritis. For dislocations, failure to manage the emergency may compromise the limb.`,
-      treatment: `As an emergency: immobilisation, systematic vascular and neurological assessment for dislocations, and specialist management.
+      treatment: `As an emergency: immobilisation, systematic vascular and neurological assessment for dislocations, and prompt surgical management.
 
-Subsequently: surgical ligament reconstruction, sometimes in several stages depending on the injuries. Outcomes depend greatly on the promptness and quality of management. A specialist consultation is essential.`,
+Subsequently: surgical ligament reconstruction, sometimes in several stages depending on the injuries. Outcomes depend greatly on the promptness and quality of management. A consultation is essential.`,
       description: "Injury to one or more knee ligaments by violent trauma. Knee dislocation is an absolute emergency.",
       signs: ["Rapid swelling", "Major instability", "Vascular risk if dislocated"],
       exams: ["Clinical examination", "MRI", "Vascular assessment if dislocated"],
@@ -560,7 +560,7 @@ The examination systematically looks for vascular or nerve injury (the diagnosis
       untreated: `A dislocation that is not reduced promptly can lead to permanent vascular and nerve damage, bone necrosis, and major joint sequelae. For a dislocated prosthesis, failure to reduce can damage the prosthetic components.`,
       treatment: `Urgent reduction, most often under general anaesthesia (or sedation). X-ray check following reduction, then immobilisation to allow healing of the damaged structures.
 
-In cases of repeated prosthetic dislocations, surgical revision may be necessary (component exchange, repositioning). A specialist consultation is essential. For any acute dislocation, attending an emergency department is imperative.`,
+In cases of repeated prosthetic dislocations, surgical revision may be necessary (component exchange, repositioning). A consultation is essential. For any acute dislocation, attending an emergency department is imperative.`,
       description: "Complete loss of contact between two articular surfaces, in a native or prosthetic joint.",
       signs: ["Intense pain", "Deformity", "Absolute impairment"],
       exams: ["X-rays", "Neurovascular assessment"],

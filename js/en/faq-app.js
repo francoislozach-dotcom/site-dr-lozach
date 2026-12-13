@@ -7,7 +7,7 @@ const THEMES = [
     "items": [
       {
         "q": "Do I need a referral from my GP to book a consultation?",
-        "a": "No, you can book a consultation directly without a referral. However, a letter from your GP is appreciated as it helps optimise the consultation. For the best coverage by the National Health Insurance (Assurance Maladie), it is always preferable to go through your GP within the coordinated care pathway. Your GP acts as a genuine 'control tower' who knows you well and will guide you to the right care pathway."
+        "a": "No, you can book a consultation directly without a referral. However, a letter from your GP is appreciated as it helps optimise the consultation. For reimbursement by the National Health Insurance (Assurance Maladie), it is always preferable to go through your GP within the coordinated care pathway. Your GP acts as a genuine 'control tower' who knows you well and will guide you to the right care pathway."
       },
       {
         "q": "How do I book an appointment?",
@@ -35,15 +35,15 @@ const THEMES = [
       },
       {
         "q": "Is most surgery performed as day surgery (ambulatory)?",
-        "a": "Yes, the vast majority of procedures are performed as day surgery: foot surgery, ankle surgery, knee arthroscopy, ACL reconstruction, AutoCart cartilage grafting, Achilles tendon surgery. You arrive and leave the same day. Total joint replacements (THA, TKA) can also be performed as day surgery or may require a short inpatient stay."
+        "a": "Yes, the vast majority of procedures are performed as day surgery: foot surgery, ankle surgery, knee arthroscopy, ACL reconstruction, autologous cartilage grafting, Achilles tendon surgery. You arrive and leave the same day. Total joint replacements (THA, TKA) can also be performed as day surgery or may require a short inpatient stay."
       },
       {
         "q": "What is the ROSA robot and why is it used?",
         "a": "ROSA assists the surgeon with planning and implant positioning during knee replacement. Its use depends on the indication; it does not guarantee faster recovery or a longer-lasting implant."
       },
       {
-        "q": "What is the AutoCart technique?",
-        "a": "AutoCart uses fragments of the patient’s cartilage during a single procedure. Suitability, operating time and recovery instructions are assessed individually. The Cartilage graft page explains the approach and its limitations."
+        "q": "What is a one-stage autologous cartilage graft?",
+        "a": "This technique uses fragments of the patient’s cartilage during a single procedure. Suitability, operating time and recovery instructions are assessed individually. The Cartilage graft page explains the approach and its limitations."
       }
     ]
   },
@@ -103,7 +103,7 @@ const THEMES = [
     "items": [
       {
         "q": "Does Dr Lozach carry out medico-legal assessments?",
-        "a": "Yes, Dr Lozach is a court-appointed medico-legal expert in orthopaedics. He carries out amicable and judicial assessments in personal injury cases (road traffic accidents, workplace accidents, medical liability)."
+        "a": "Yes, Dr Lozach is a court-appointed expert at the Montpellier Court of Appeal. He carries out amicable and judicial assessments in personal injury cases (road traffic accidents, workplace accidents, medical liability)."
       },
       {
         "q": "How can I request an assessment?",

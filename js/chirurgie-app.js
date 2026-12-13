@@ -92,7 +92,7 @@ const SECTIONS = [
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
-        "name": "Greffe cartilagineuse autologue — méthode AutoCart",
+        "name": "Greffe cartilagineuse autologue en un temps",
         "tag": "Genou",
         "principe": "La greffe cartilagineuse autologue peut être envisagée pour certaines lésions localisées après examen et imagerie. Son indication dépend des caractéristiques de la lésion et de l’état de l’articulation.",
         "deroulement": "La technique utilise le cartilage du patient au cours de la même intervention. La durée du geste et du séjour est précisée individuellement en consultation.",
@@ -117,14 +117,14 @@ const SECTIONS = [
         "name": "Ligamentoplastie de cheville ",
         "tag": "Cheville",
         "principe": "Reconstruction anatomique du ligament talo-fibulaire antérieur (LTFA) et du ligament calcanéo-fibulaire (LCF) pour traiter l'instabilité chronique de cheville après entorses à répétition. Technique de Broström-Gould : résection et renforcement des ligaments avec retensionnement du rétinaculum des extenseurs. Technique de référence, possible par arthroscopie. Restaure la stabilité mécanique tout en préservant la cinématique native de la cheville.",
-        "deroulement": "Anesthésie générale ou locorégionale. Réalisée en ambulatoire. Voie arthroscopique ou mini-ouverte selon anatomie. Traitement des lésions ostéochondrales du talus associées dans le même temps si nécessaire. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie générale ou locorégionale. Voie arthroscopique ou mini-ouverte selon anatomie. Traitement des lésions ostéochondrales du talus associées dans le même temps si nécessaire. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
         "name": "Arthroscopie de cheville",
         "tag": "Cheville",
         "principe": "Exploration et traitement chirurgical de la cheville par voie arthroscopique (2 à 3 portails). Indications principales : conflits antérieurs ou postérieurs (ostéophytes tibiaux et taliens, os trigone), synovite chronique, corps étrangers intra-articulaires, lésions ostéochondrales du talus, nettoyage articulaire. Arthroscopie antérieure pour les conflits en flexion dorsale, endoscopie postérieure en décubitus ventral pour les conflits postérieurs et la libération du tendon fléchisseur de l'hallux (FHL).",
-        "deroulement": "Anesthésie générale ou locorégionale. Réalisée en ambulatoire. Garrot pneumatique per-opératoire. 2 à 3 portails selon abord antérieur ou postérieur. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie générale ou locorégionale. En ambulatoire lorsque la situation le permet. Garrot pneumatique per-opératoire. 2 à 3 portails selon abord antérieur ou postérieur. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
@@ -138,7 +138,7 @@ const SECTIONS = [
         "name": "Chirurgie du tendon d'Achille",
         "tag": "Cheville",
         "principe": "Prise en charge chirurgicale des pathologies du tendon d'Achille résistant au traitement conservateur (protocole d'Alfredson, ondes de choc). Plusieurs gestes selon la pathologie : ténoscope (nettoyage endoscopique de la gaine et des néo-vaisseaux) pour les tendinopathies corporéales — ténotomie ouverte avec scarifications (peignage tendineux) pour les formes dégénératives — transfert du fléchisseur propre de l'hallux (FHL transfer) pour les tendinopathies insertionnelles sévères avec résection de l'enthèse calcifiée — suture directe mini-invasive pour les ruptures tendineuses aiguës.",
-        "deroulement": "Anesthésie générale ou locorégionale. Réalisée en ambulatoire. Décubitus ventral. Voie endoscopique (ténoscope) ou mini-ouverte selon indication. Garrot pneumatique per-opératoire. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie générale ou locorégionale. Décubitus ventral. Voie endoscopique (ténoscope) ou mini-ouverte selon indication. Garrot pneumatique per-opératoire. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       }
     ]
@@ -153,21 +153,21 @@ const SECTIONS = [
         "name": "Chirurgie de l'hallux valgus",
         "tag": "Pied",
         "principe": "Correction chirurgicale de la déformation du gros orteil par ostéotomie du 1er métatarse. Technique de référence : ostéotomie de Scarf associée à une ostéotomie d'Akin pour les formes modérées à sévères. Ostéotomie basale du M1 pour les formes sévères à angle M1-M2 élevé. Arthrodèse métatarso-phalangienne M1 dans les formes rhumatologiques ou arthrosiques. Objectif : corriger la déformation, supprimer la douleur et permettre un chaussage normal.",
-        "deroulement": "Anesthésie locorégionale (bloc cheville) ou générale. Réalisée en ambulatoire. Mini-voie médiale. Ostéosynthèse par vis ou agrafes. Correction simultanée des orteils latéraux si nécessaire. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie locorégionale (bloc cheville) ou générale. Mini-voie médiale. Ostéosynthèse par vis ou agrafes. Correction simultanée des orteils latéraux si nécessaire. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
         "name": "Chirurgie des orteils ",
         "tag": "Pied",
         "principe": "Correction chirurgicale des déformations en griffes ou en marteau des orteils latéraux. Formes réductibles : ténotomie du fléchisseur et capsulotomie de l'IPP par voie percutanée. Formes rigides : résection-arthroplastie de l'IPP (technique de Du Vries) ou arthrodèse de l'IPP par broche ou implant. Ostéotomie de Weil du métatarse correspondant si métatarsalgie de transfert associée. Souvent réalisée en même temps que la chirurgie de l'hallux valgus.",
-        "deroulement": "Anesthésie locorégionale (bloc cheville) ou générale. Réalisée en ambulatoire. Voie dorsale ou percutanée selon technique. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie locorégionale (bloc cheville) ou générale. Voie dorsale ou percutanée selon technique. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
         "name": "Chirurgie du névrome de Morton",
         "tag": "Pied",
         "principe": "Résection chirurgicale du névrome (hypertrophie fibreuse du nerf digital commun plantaire) dans l'espace inter-métatarsal concerné, le plus souvent le 3ème espace (M3-M4). Voie dorsale inter-métatarsale de référence : résection du névrome et de la commissure supramétatarsale associée. Voie plantaire réservée aux reprises chirurgicales. Indiquée après échec du traitement conservateur (semelles, infiltrations, alcoolisation).",
-        "deroulement": "Anesthésie locorégionale (bloc cheville) ou générale. Réalisée en ambulatoire. Voie dorsale entre les métatarses, cicatrice discrète. Exérèse complète du névrome et de la bandelette commissurale. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie locorégionale (bloc cheville) ou générale. Voie dorsale entre les métatarses, cicatrice discrète. Exérèse complète du névrome et de la bandelette commissurale. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
@@ -181,7 +181,7 @@ const SECTIONS = [
         "name": "Chirurgie de la métatarsalgie",
         "tag": "Pied",
         "principe": "Ostéotomie d'abaissement et de recul de la tête métatarsale (technique de Weil) pour soulager les métatarsalgies mécaniques par surcharge des rayons centraux (M2-M3-M4). Consiste à réaliser une ostéotomie oblique de la tête métatarsale permettant sa translation proximale et son abaissement, réduisant ainsi les pressions plantaires sous la tête concernée. Souvent associée à la correction des griffes d'orteils correspondantes.",
-        "deroulement": "Anesthésie locorégionale (bloc cheville) ou générale. Réalisée en ambulatoire. Voie dorsale. Peut concerner 1 à 3 rayons selon bilan baropodométrique. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie locorégionale (bloc cheville) ou générale. Voie dorsale. Peut concerner 1 à 3 rayons selon bilan baropodométrique. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       }
     ]
@@ -210,7 +210,7 @@ const SECTIONS = [
         "name": "Réparation du tendon d'Achille (rupture aiguë)",
         "tag": "Traumatologie",
         "principe": "La réparation chirurgicale du tendon d’Achille rompu peut être proposée après évaluation. La chirurgie et le traitement fonctionnel non chirurgical sont discutés selon la rupture, son ancienneté, le niveau d’activité et les risques individuels. La technique et les consignes d’appui sont personnalisées.",
-        "deroulement": "Anesthésie générale ou locorégionale. Réalisée en ambulatoire. Décubitus ventral. Mini-voie postérieure ou technique percutanée. Contrôle de la tension tendineuse per-opératoire. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie générale ou locorégionale. Décubitus ventral. Mini-voie postérieure ou technique percutanée. Contrôle de la tension tendineuse per-opératoire. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
