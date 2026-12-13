@@ -10,7 +10,7 @@ const SECTIONS = [
         "tag": "Hanche",
         "anim3d": "hanche-pth",
         "principe": "Remplacement de l'articulation coxo-fémorale usée (arthrose, ostéonécrose, fracture) par des implants. Cotyle non cimenté pressfit, tige fémorale cimentée ou non selon la qualité osseuse, tête en céramique ou métal-polyéthylène. Objectif : supprimer la douleur et restaurer la mobilité de façon durable.",
-        "deroulement": "Anesthésie générale ou rachianesthésie. Intervention possible en ambulatoire sélectionné. Voie d'abord antérieure ou postérieure selon morphologie et habitudes du chirurgien. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Anesthésie générale ou rachianesthésie. Voie d'abord antérieure, avec un protocole de récupération rapide. Intervention en ambulatoire lorsque la situation le permet. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
@@ -25,13 +25,6 @@ const SECTIONS = [
         "tag": "Hanche",
         "principe": "Traitement chirurgical de l'ostéonécrose de la tête fémorale aux stades précoces (ARCO I-II). Consiste à forer un tunnel dans le col fémoral jusqu'à la zone nécrotique pour réduire la pression intra-osseuse et stimuler la revascularisation. Peut être associé à une injection de cellules souches ou à une greffe osseuse.",
         "deroulement": "Anesthésie générale ou rachianesthésie. Réalisée sous contrôle radiologique per-opératoire (amplificateur de brillance). La durée du geste et du séjour est précisée individuellement en consultation.",
-        "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
-      },
-      {
-        "name": "Ostéoplastie arthroscopique (CFA)",
-        "tag": "Hanche",
-        "principe": "Traitement arthroscopique du conflit fémoro-acétabulaire (Cam et/ou Pincer). Résection de l'excès osseux à la jonction tête-col (ostéoplastie du Cam) et/ou du bord acétabulaire (acétabuloplastie), associée à la réparation ou réinsertion du labrum par ancres. Permet de corriger la cause mécanique et de préserver le cartilage.",
-        "deroulement": "Arthroscopie de hanche sous anesthésie générale. Table de traction orthopédique per-opératoire. 2 à 3 portails arthroscopiques. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
@@ -66,7 +59,7 @@ const SECTIONS = [
       {
         "name": "Ostéotomie tibiale de valgisation (OTV)",
         "tag": "Genou",
-        "principe": "Correction chirurgicale de l'axe du membre inférieur pour soulager le compartiment interne arthrosique. Consiste à ouvrir le tibia proximal en médial et à corriger vers 3-5° de valgus résiduel par une plaque verrouillée (TomoFix). Préserve l'articulation native. Indiquée chez le patient jeune et actif avec gonarthrose interne isolée.",
+        "principe": "Correction chirurgicale de l'axe du membre inférieur pour soulager le compartiment interne arthrosique. Consiste à ouvrir le tibia proximal en médial et à corriger vers 3-5° de valgus résiduel par une plaque verrouillée. Préserve l'articulation native. Indiquée chez le patient jeune et actif avec gonarthrose interne isolée.",
         "deroulement": "Anesthésie générale. Planification préopératoire sur téléradiographie en charge indispensable. Ostéotomie sous contrôle radiologique per-opératoire. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
@@ -88,13 +81,13 @@ const SECTIONS = [
         "name": "Méniscectomie partielle arthroscopique",
         "tag": "Genou",
         "principe": "Résection arthroscopique économique de la zone méniscale instable et non réparable (zone avasculaire). Geste de décharge mécanique pour supprimer le conflit douloureux. Préserve le maximum de tissu méniscal fonctionnel. Indiquée dans les lésions dégénératives ou les zones blanches non suturables.",
-        "deroulement": "Arthroscopie sous anesthésie générale ou locorégionale. Ambulatoire dans la quasi-totalité des cas. 2 portails arthroscopiques. La durée du geste et du séjour est précisée individuellement en consultation.",
+        "deroulement": "Arthroscopie sous anesthésie générale ou locorégionale. En ambulatoire lorsque la situation le permet. 2 portails arthroscopiques. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
       {
         "name": "Suture méniscale arthroscopique",
         "tag": "Genou",
-        "principe": "Réparation arthroscopique d'une lésion méniscale traumatique en zone vasculaire (zone rouge). Gold standard pour préserver le ménisque chez le patient jeune. Techniques all-inside (FasT-Fix), inside-out ou outside-in selon localisation. Souvent associée à une reconstruction du LCA pour optimiser la cicatrisation.",
+        "principe": "Réparation arthroscopique d'une lésion méniscale traumatique en zone vasculaire (zone rouge). Technique de référence pour préserver le ménisque chez le patient jeune. Techniques all-inside, inside-out ou outside-in selon localisation. Souvent associée à une reconstruction du LCA pour optimiser la cicatrisation.",
         "deroulement": "Arthroscopie sous anesthésie générale. Points de suture résorbables ou implants de suture par portails arthroscopiques. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },
@@ -123,7 +116,7 @@ const SECTIONS = [
       {
         "name": "Ligamentoplastie de cheville ",
         "tag": "Cheville",
-        "principe": "Reconstruction anatomique du ligament talo-fibulaire antérieur (LTFA) et du ligament calcanéo-fibulaire (LCF) pour traiter l'instabilité chronique de cheville après entorses à répétition. Technique de Broström-Gould : résection et renforcement des ligaments avec retensionnement du rétinaculum des extenseurs. Gold standard mondial, possible par arthroscopie pure. Restaure la stabilité mécanique tout en préservant la cinématique native de la cheville.",
+        "principe": "Reconstruction anatomique du ligament talo-fibulaire antérieur (LTFA) et du ligament calcanéo-fibulaire (LCF) pour traiter l'instabilité chronique de cheville après entorses à répétition. Technique de Broström-Gould : résection et renforcement des ligaments avec retensionnement du rétinaculum des extenseurs. Technique de référence, possible par arthroscopie. Restaure la stabilité mécanique tout en préservant la cinématique native de la cheville.",
         "deroulement": "Anesthésie générale ou locorégionale. Réalisée en ambulatoire. Voie arthroscopique ou mini-ouverte selon anatomie. Traitement des lésions ostéochondrales du talus associées dans le même temps si nécessaire. La durée du geste et du séjour est précisée individuellement en consultation.",
         "suites": "Les consignes d’appui, l’éventuelle immobilisation, la rééducation et les contrôles sont adaptés au geste réalisé et à votre récupération. L’équipe vous remet un protocole individuel. La reprise du travail, de la conduite et du sport dépend de vos capacités et de l’accord de l’équipe soignante ; aucun délai ni résultat ne peut être garanti."
       },

@@ -25,7 +25,7 @@ const TIMELINE = [{
 }];
 const DIPLOMES = ['Docteur en médecine — Montpellier', 'Thèse : "Ostéotomies de dérotation du squelette jambier dans la pathologie fémoro-patellaire, à propos de 120 cas."', 'DES de Chirurgie Générale', 'DESC de Chirurgie Orthopédique et Traumatologique', 'DIU de dissection et anatomie cœlioscopique', 'DIU de Microchirurgie', 'DIU de pathologie chirurgicale du genou', 'DIU de chirurgie cœlioscopique', 'DIU de chirurgie arthroscopique', 'DIU de réparation du dommage corporel', 'CAPEDOC — Certificat d\'Aptitude à l\'Expertise du Dommage corporel', 'DU Assurances de personnes', 'Master de Sciences Biologiques et Médicales (MSBM)'];
 const FORMATION = ['Ancien Interne des Hôpitaux de Montpellier', 'Ancien Assistant des Hôpitaux de Montpellier', 'Ancien Chef de Clinique des Hôpitaux de Montpellier', 'Enseignant à la Faculté de médecine de Montpellier (2013-2016)', 'Enseignant à l\'École de soins infirmiers de Montpellier (2013-2016)', 'Inscrit à la Formation Médicale Continue (FMC)', 'Médecin Principal de Réserve du Service de Santé des Armées', 'Chirurgien MSF pour missions de guerre et humanitaires'];
-const MEMBRE = ['Société Française de Chirurgie Orthopédique — SOFCOT', 'American Academy of Orthopaedic Surgeons — AAOS', 'ORTHORISQ', 'FFAMCE', 'Association Française de Chirurgie du Pied — AFCP', 'Accréditation par la HAS', 'Médecin Expert près la Cour d\'Appel de Montpellier'];
+const MEMBRE = ['Société Française de Chirurgie Orthopédique — SOFCOT', 'American Academy of Orthopaedic Surgeons — AAOS', 'ORTHORISQ', 'FFAMCE', 'Association Française de Chirurgie du Pied — AFCP', 'Accréditation HAS (Orthorisq)', 'Expert près la cour d\'appel de Montpellier'];
 const FONCTIONS_UNIV = ['Assistant des Hôpitaux de Montpellier', 'Chef de Clinique des Hôpitaux de Montpellier', 'TP d\'anatomie pour les PCEM2', 'Cours du DESC d\'Urgence-Traumatologie du membre inférieur', 'Cours de chirurgie orthopédique à l\'école d\'IBODE de Montpellier', 'Cours d\'anatomie chirurgicale à l\'école d\'IFSI de Montpellier', 'Cours de Pôle d\'Orthopédie du Deuxième Cycle d\'Études Médicales', 'Formateur voie antérieure prothèse de hanche — laboratoires d\'anatomie de Poitiers et de Toulouse'];
 const PUBLICATIONS = [{
   title: 'Misleading diagnosis of a migratory epigastric pain in mobile emergency units: spontaneous rupture of the oesophagus',
@@ -521,7 +521,7 @@ function App() {
       lineHeight: 1.6,
       color: 'var(--ink-2)'
     }
-  }, "M\xE9decin-Expert, il participe aux expertises m\xE9dico-l\xE9gales pr\xE8s la Cour d'Appel de Montpellier."))))), /*#__PURE__*/React.createElement("section", {
+  }, "Il est expert pr\xE8s la cour d'appel de Montpellier."))))), /*#__PURE__*/React.createElement("section", {
     style: {
       background: 'var(--bg)',
       borderTop: '1px solid var(--line)'
