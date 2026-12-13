@@ -3,3 +3,5 @@
 .byline{color:var(--muted);font-size:14px;margin:-12px 0 30px}
 
 .related-reading{margin:2.5rem 0;padding:1.5rem;border:1px solid #284055;border-radius:12px}.related-reading h2{font-size:1.35rem;margin:0 0 1rem}.related-reading li{margin:.6rem 0}.related-reading a{color:#80dbee;text-decoration:underline;text-underline-offset:3px}
+
+.prose .sources{font-size:.95rem;line-height:1.55;padding-left:1.2rem}.prose .sources li{margin:.35rem 0}
