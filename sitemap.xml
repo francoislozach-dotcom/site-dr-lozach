@@ -175,4 +175,20 @@
 <url><loc>https://www.drlozach.fr/pathologie-luxations-prothetiques-et-non-prothetiques.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/luxations-prothetiques-et-non-prothetiques-1600.webp</image:loc></image:image></url>
 <url><loc>https://www.drlozach.fr/en/pathologie-luxations-prothetiques-et-non-prothetiques.html</loc><lastmod>2026-12-13</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/luxations-prothetiques-et-non-prothetiques-1600.webp</image:loc></image:image></url>
 <!-- pathology-pages:end -->
+  <url><loc>https://www.drlozach.fr/prothese-hanche.html</loc><lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url><loc>https://www.drlozach.fr/prothese-genou.html</loc><lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url><loc>https://www.drlozach.fr/chirurgie-menisque.html</loc><lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url><loc>https://www.drlozach.fr/chirurgie-nerfs-peripheriques.html</loc><lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
