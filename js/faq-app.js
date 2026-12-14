@@ -59,7 +59,7 @@ const THEMES = [
       },
       {
         "q": "Quand peut-on reprendre le sport après une reconstruction du LCA ?",
-        "a": "Le retour au sport de pivot-contact est autorisé à 9 mois minimum, après validation de critères objectifs (tests isocinétiques, tests fonctionnels). La course à pied reprend vers 4-5 mois, le vélo à 6 semaines."
+        "a": "Les sports dans l’axe, sans pivot, comme la course à pied, reprennent à partir de 3 mois. Les sports de pivot et de rotation, et la reprise sans limitation, sont autorisés à partir de 9 mois, après validation de critères objectifs (tests isocinétiques, tests fonctionnels)."
       },
       {
         "q": "La douleur post-opératoire est-elle importante ?",

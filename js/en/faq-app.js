@@ -59,7 +59,7 @@ const THEMES = [
       },
       {
         "q": "When can I return to sport after ACL reconstruction?",
-        "a": "Return to pivoting contact sports is authorised at a minimum of 9 months, after objective criteria have been validated (isokinetic tests, functional tests). Running resumes around 4–5 months, cycling at 6 weeks."
+        "a": "Straight-line sports without pivoting, such as running, resume from 3 months. Pivoting and rotational sports, and unrestricted activity, are allowed from 9 months, once objective criteria have been met (isokinetic tests, functional tests)."
       },
       {
         "q": "Is post-operative pain significant?",
