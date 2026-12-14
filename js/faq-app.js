@@ -31,7 +31,7 @@ const THEMES = [
     "items": [
       {
         "q": "Comment se préparer à une intervention chirurgicale ?",
-        "a": "Suivez les consignes personnalisées données lors de la consultation d’anesthésie, notamment pour le jeûne et les médicaments. N’arrêtez aucun traitement sans avis médical. Prévoyez un accompagnant pour le retour à domicile en ambulatoire."
+        "a": "Suivez les consignes personnalisées données lors de la consultation d’anesthésie, notamment pour le jeûne et les médicaments. N’arrêtez aucun traitement sans avis médical. Si une sortie le jour même est prévue, lorsque la situation le permet, organisez un accompagnant pour le retour à domicile."
       },
       {
         "q": "Quelles interventions peuvent se faire en ambulatoire ?",

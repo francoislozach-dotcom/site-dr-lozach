@@ -31,11 +31,11 @@ const THEMES = [
     "items": [
       {
         "q": "How should I prepare for surgery?",
-        "a": "Follow the personalised instructions given during your anaesthetic assessment, including fasting and medication advice. Do not stop any treatment without medical advice. Arrange an escort home for day surgery."
+        "a": "Follow the personalised instructions given during your anaesthetic assessment, including fasting and medication advice. Do not stop any treatment without medical advice. If same-day discharge is planned, where appropriate, arrange an escort home."
       },
       {
-        "q": "Is most surgery performed as day surgery (ambulatory)?",
-        "a": "Yes, the vast majority of procedures are performed as day surgery: foot surgery, ankle surgery, knee arthroscopy, ACL reconstruction, autologous cartilage grafting, Achilles tendon surgery. You arrive and leave the same day. Total joint replacements (THA, TKA) can also be performed as day surgery or may require a short inpatient stay."
+        "q": "Which procedures can be performed as day surgery?",
+        "a": "Several procedures can be performed as day surgery when the situation allows: hip replacement, knee replacement, knee and ankle arthroscopy, knee ligament reconstruction, meniscus surgery, cartilage grafting and peripheral nerve surgery. Otherwise, a short hospital stay is planned. The decision depends on your health, the procedure and your return home."
       },
       {
         "q": "What is the ROSA robot and why is it used?",
