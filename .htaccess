@@ -20,6 +20,8 @@ ErrorDocument 404 /404.html
 
   RewriteRule ^autocart\.html$ https://www.drlozach.fr/greffe-cartilagineuse.html [R=301,L]
   RewriteRule ^en/autocart\.html$ https://www.drlozach.fr/en/greffe-cartilagineuse.html [R=301,L]
+  # Ancien lien relatif du bandeau cookies (404 Search Console, 17/12/2026)
+  RewriteRule ^actualites/confidentialite\.html$ https://www.drlozach.fr/confidentialite.html [R=301,L]
   # Bloquer les copies de travail et anciens fichiers restant sur le serveur.
   RewriteRule (^|/)(\.git|\.env[^/]*|\.fuse_hidden[^/]*)(/|$) - [F,L,NC]
   RewriteRule ^drlozach-optimise(?:/|$) - [F,L,NC]

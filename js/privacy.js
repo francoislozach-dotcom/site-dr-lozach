@@ -76,7 +76,7 @@
     panel.setAttribute('aria-labelledby', 'privacy-title');
     var title = document.createElement('h2'); title.id = 'privacy-title'; title.tabIndex = -1; title.textContent = words.title;
     var text = document.createElement('p'); text.textContent = words.text;
-    var policy = document.createElement('a'); policy.href = en ? 'privacy.html' : 'confidentialite.html'; policy.textContent = words.policy;
+    var policy = document.createElement('a'); policy.href = en ? '/en/privacy.html' : '/confidentialite.html'; policy.textContent = words.policy;
     var actions = document.createElement('div'); actions.className = 'privacy-actions';
     actions.append(button(words.reject, function () { choose('refused'); }), button(words.accept, function () { choose('accepted'); }));
     var close = button(words.close, hide); close.className = 'privacy-close';
