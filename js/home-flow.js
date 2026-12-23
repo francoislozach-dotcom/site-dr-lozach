@@ -1,0 +1,87 @@
+// Shared FR/EN home sections. Only one version is loaded per page.
+function HomeSections({en}) {
+  const h = React.createElement;
+  const t = (fr, english) => en ? english : fr;
+  const asset = en ? '../assets/' : 'assets/';
+  const title = (label, first, last) => h('header',null,
+    h('div',{className:'home-label mono'},label),
+    h('h2',null,first+' ',h('em',null,last)));
+  const arrow = () => h('span',{className:'home-arrow','aria-hidden':'true'},'↗');
+  const more = (url, name) => h('a',{className:'home-more',href:url},name,arrow());
+  const image = (path,alt='') => h('img',{src:asset+path,loading:'lazy',decoding:'async',alt});
+  const areas = [
+    ['hanche','hip',t('Hanche','Hip')],
+    ['genou','knee',t('Genou','Knee')],
+    ['cheville','ankle',t('Cheville','Ankle')],
+    ['pied','foot',t('Pied','Foot')]
+  ];
+  const jointLinks = [
+    [t('Hanche','Hip'),t('prothese-hanche.html','chirurgie.html#hanche')],
+    [t('Genou','Knee'),t('prothese-genou.html','chirurgie.html#genou')]
+  ];
+  const techniques = [
+    {
+      img:'prp', name:t('Infiltrations et PRP','Injections and PRP'),
+      text:t('Corticoïdes, acide hyaluronique ou plasma riche en plaquettes (PRP). Quelles différences pour le genou ?','Corticosteroids, hyaluronic acid or platelet-rich plasma (PRP). How do knee injections differ?'),
+      links:en ? [['Ask the practice','contact.html']] : [['Comprendre les injections','actualites/38-infiltrations-genou.html']]
+    },{
+      img:'arthroscopie', name:t('Arthroscopie','Arthroscopy'),
+      text:t('Le chirurgien utilise une caméra et de petits instruments pour intervenir dans le genou ou la cheville.','The surgeon uses a camera and small instruments to operate inside the knee or ankle.'),
+      links:[[t('Genou','Knee'),'chirurgie.html#genou'],[t('Cheville','Ankle'),'chirurgie.html#cheville']]
+    },{
+      img:'cartilage', name:t('Greffe de cartilage','Cartilage grafting'),
+      text:t('Comment réparer une lésion localisée du cartilage du genou ou de la cheville ? Découvrez les étapes de la greffe.','How can a localised cartilage injury in the knee or ankle be repaired? Explore the steps of a graft.'),
+      links:[[t('Les étapes de la greffe','How grafting works'),'greffe-cartilagineuse.html']]
+    },{
+      img:'prothese', name:t('Prothèses articulaires','Joint replacement'),
+      text:t('Quand envisager une prothèse de hanche ou de genou ? Les fiches détaillent l’intervention et ses suites.','When might you consider a hip or knee replacement? Read about the procedure and recovery.'),
+      links:jointLinks
+    },{
+      img:'trauma', name:t('Traumatologie','Injury care'),
+      text:t('Fractures, entorses graves et blessures sportives. Retrouvez les interventions selon la zone touchée.','Explore treatment for fractures, severe sprains and sports injuries by area of injury.'),
+      links:[[t('Les interventions','Trauma surgery'),'chirurgie.html#trauma']]
+    },{
+      img:'raac', name:t('Après l’opération','After surgery'),
+      text:t('La récupération améliorée après chirurgie (RAAC) associe notamment la prise en charge de la douleur et la reprise de la marche.','Enhanced recovery after surgery (ERAS) includes pain management and getting back on your feet.'),
+      links:[[t('Questions sur la reprise','Recovery questions'),'faq.html#theme-apres']]
+    }
+  ];
+  const stats = [['90 %',t('des interventions en RAAC','of procedures under ERAS')],['4 500+',t('interventions réalisées','procedures performed')],['10+',t('années d’expérience','years of experience')]];
+  return h('div',{className:'home-flow'},
+    h('section',{className:'home-wrap home-areas',id:'specialites'},
+      h('div',{className:'home-heading'},
+        title(t('Spécialités','Specialties'),t('Quelle articulation','Which joint'),t('vous gêne ?','is bothering you?')),
+        more('chirurgie.html',t('Toutes les interventions','All procedures'))),
+      h('div',{className:'home-atlas'},areas.map(([id,file,name],i)=>
+        h('a',{key:id,href:'chirurgie.html#'+id},image('anatomy/'+file+'-photo.webp'),
+          h('span',{className:'mono'},'0'+(i+1)),h('strong',null,name,arrow()))))),
+    h(SectionGenou),
+    h('section',{className:'home-wrap home-approach'},
+      h('div',{className:'home-split'},
+        h('figure',null,image('dr-bloc-1200.webp',t('Dr François Lozach au bloc opératoire','Dr François Lozach in the operating theatre'))),
+        h('div',null,title(t('Mon approche','My approach'),t('Le geste juste,','The right care,'),t('pas le geste de trop.','at the right time.')),
+          h('p',null,t('Marcher sans douleur, reprendre le sport ou simplement monter un escalier. En consultation, je vous demande d’abord quels gestes vous manquent au quotidien.','Walking without pain, returning to sport or simply climbing stairs. In a consultation, I start by asking which everyday movements you miss.')),
+          h('p',null,t('Nous examinons ensemble les options de traitement. Si une opération est indiquée, je vous explique le geste proposé et les étapes de votre récupération.','We review your options together. If surgery is appropriate, I explain the proposed procedure and what to expect during recovery.')),
+          more('parcours.html',t('Découvrir mon parcours','About my training')))),
+      h('dl',{className:'home-stats'},stats.map(([n,label])=>h('div',{key:n},h('dt',null,label),h('dd',null,n))))),
+    h('section',{className:'home-wrap home-care',id:'traitements'},
+      h('div',{className:'home-heading'},
+        title(t('Soins et interventions','Care and procedures'),t('Les options de','Your treatment'),t('traitement.','options.')),
+        more('pathologies.html',t('Explorer les pathologies','Browse conditions'))),
+      h('div',{className:'care-grid'},techniques.map(({name,text,img,links})=>{
+        const src = asset+'techniques/tech-'+img;
+        return h('article',{key:img},
+          h('img',{src:src+'-480.webp',srcSet:src+'-480.webp 480w, '+src+'-960.webp 960w',
+            sizes:'(max-width:620px) 90vw, (max-width:980px) 44vw, 30vw',
+            alt:'',loading:'lazy',decoding:'async',width:960,height:720}),
+          h('h3',null,name),h('p',null,text),
+          h('div',{className:'care-links'},links.map(([label,href])=>
+            h('a',{key:href,href,'aria-label':name+' — '+label},label,arrow()))));
+      }))),
+    h('section',{className:'home-place'},
+      image('cabinet-sete.webp',t('Vue de Sète','View of Sète')),
+      h('div',{className:'home-wrap'},
+        title(t('Informations pratiques','Practical information'),t('Consultations','Consultations'),t('à Sète.','in Sète.')),
+        h('p',null,'Pôle Santé Thau',h('br'),'310 avenue du Maréchal Juin, 34200 Sète'),
+        h('div',{className:'home-contact'},more('contact.html',t('Accès au cabinet','Directions')),more('tel:0467530924','04 67 53 09 24')))));
+}

@@ -631,11 +631,9 @@ function SectionCTA() {
       flexWrap: 'wrap'
     }
   }, /*#__PURE__*/React.createElement(Magnetic, null, /*#__PURE__*/React.createElement("a", {
-    href: "https://www.doctolib.fr/chirurgien-orthopediste/sete/francois-lozach",
-    target: "_blank",
-    rel: "noopener",
+    href: "contact.html",
     className: "btn btn-primary"
-  }, "Prendre RDV en ligne", /*#__PURE__*/React.createElement("svg", {
+  }, "Accès au cabinet", /*#__PURE__*/React.createElement("svg", {
     className: "arrow",
     viewBox: "0 0 16 16",
     fill: "none"
