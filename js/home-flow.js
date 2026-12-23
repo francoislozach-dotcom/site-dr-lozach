@@ -72,7 +72,7 @@ function HomeSections({en}) {
     h('section',{className:'home-wrap home-areas',id:'specialites'},
       h('div',{className:'home-heading'},
         title(t('Spécialités','Specialties'),t('Quelle articulation','Which joint'),t('vous gêne ?','is bothering you?')),
-        more('chirurgie.html',t('Toutes les interventions','All procedures'))),
+        en ? more('chirurgie.html','All procedures') : more('comprendre-ma-douleur.html','Comprendre ma douleur en 3D')),
       h('div',{className:'home-atlas'},areas.map(([id,file,name],i)=>
         h('a',{key:id,href:'chirurgie.html#'+id},image('anatomy/'+file+'-photo.webp','',{
           width:800,height:993,sizes:'(max-width: 950px) 44vw, (max-width: 1644px) 22vw, 370px',

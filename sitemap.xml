@@ -86,7 +86,7 @@
 <url><loc>https://www.drlozach.fr/actualites/08-hallux-valgus.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/09-plaque-plantaire.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/10-lca.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://www.drlozach.fr/actualites/11-douleur-hanche.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/11-douleur-hanche.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/douleur-hanche.jpg</image:loc></image:image></url>
 <url><loc>https://www.drlozach.fr/actualites/12-preparer-prothese-hanche.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/13-douleur-rotule.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/14-osteotomie.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -109,10 +109,10 @@
 <url><loc>https://www.drlozach.fr/actualites/31-chirurgie-ambulatoire.html</loc><lastmod>2026-12-14</lastmod></url>
 <!-- actualites:end -->
 
-<url><loc>https://www.drlozach.fr/actualites/32-genou-gonfle.html</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/32-genou-gonfle.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/douleur-liquide.jpg</image:loc></image:image></url>
 <url><loc>https://www.drlozach.fr/actualites/33-douleur-cote-hanche.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/34-comprendre-irm-genou.html</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://www.drlozach.fr/actualites/35-douleur-persistante-entorse-cheville.html</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/35-douleur-persistante-entorse-cheville.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/douleur-entorse.jpg</image:loc></image:image></url>
 <url><loc>https://www.drlozach.fr/actualites/36-sport-apres-prothese-hanche-genou.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/37-compressions-nerveuses-dynamiques-membre-inferieur.html</loc><lastmod>2026-12-23</lastmod></url><url><loc>https://www.drlozach.fr/actualites/38-infiltrations-genou.html</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://www.drlozach.fr/actualites/39-coxarthrose-prothese-hanche.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/actualites/images/39-coxarthrose-prothese-hanche.webp</image:loc></image:image></url>
 <!-- pathology-pages:start -->
@@ -197,4 +197,7 @@
   <url><loc>https://www.drlozach.fr/nerf-spe.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/atlas-spe.jpg</image:loc></image:image></url>
   <url><loc>https://www.drlozach.fr/arthrose-cheville.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/atlas-cheville.jpg</image:loc></image:image></url>
   <url><loc>https://www.drlozach.fr/irm-genou.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/atlas-genou.jpg</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/irm-menisque.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/douleur-menisque.jpg</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/chondropathie-genou.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/douleur-cartilage.jpg</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/comprendre-ma-douleur.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/douleur-carte.jpg</image:loc></image:image></url>
 </urlset>
