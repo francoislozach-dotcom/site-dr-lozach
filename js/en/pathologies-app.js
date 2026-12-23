@@ -595,6 +595,12 @@ function PathoDrawer({
 /* ---------- App ---------- */
 function App() {
   useReveal();
+  React.useLayoutEffect(()=>{
+    // React replaces the HTML fragment targeted before mount.
+    const dest=document.getElementById(location.hash.slice(1));
+    if(dest&&dest.tagName==='SECTION'&&performance.getEntriesByType('navigation')[0]?.type!=='back_forward')
+      dest.scrollIntoView({block:'start',behavior:'instant'});
+  },[]);
 
   return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Cursor, null), /*#__PURE__*/React.createElement(Nav, {
     active: "pathologies"
