@@ -3,14 +3,16 @@ const GR_SEO=(()=>{const e=document.getElementById("synthese-greffe");return e?{
   React.useLayoutEffect(() => {
     const target = document.getElementById(location.hash.slice(1));
     if (target && target.closest('#synthese-greffe')) {
+      let active = true;
       const align = () => {
-        if (location.hash === '#' + target.id) target.scrollIntoView({behavior: 'instant', block: 'start'});
+        if (active && location.hash === '#' + target.id) target.scrollIntoView({behavior: 'instant', block: 'start'});
       };
       align();
       // On reload, scroll restoration can run after React commits.
       const settle = () => requestAnimationFrame(align);
       window.addEventListener('pageshow', settle, {once:true});
-      const cancel = () => window.removeEventListener('pageshow', settle);
+      document.fonts.ready.then(settle);
+      const cancel = () => { active = false; window.removeEventListener('pageshow', settle); };
       const events = ['wheel','touchstart','keydown','pointerdown'];
       events.forEach(type => window.addEventListener(type, cancel, {once:true, passive:true}));
       return () => {
