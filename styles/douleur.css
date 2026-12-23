@@ -72,3 +72,15 @@
  .pain-model.enhanced .choices{display:grid}
  .pain-model .choices button{padding-inline:6px}
 }
+
+.zone-list{margin:18px 0;border:1px solid #264961;border-radius:12px;padding:0 14px}
+.zone-list summary{cursor:pointer;padding:13px 0;color:#d4f4ff}
+.zone-list a,.directory>a{display:block;padding:10px 0;font-size:16px}
+.directory{margin:20px auto 42px}
+.pain-entry.container{padding-block:26px;scroll-margin-top:106px}
+.pain-entry a{display:flex;align-items:center;gap:clamp(12px,3vw,34px);background:#09182a;border:1px solid #29465f;border-radius:16px;overflow:hidden;padding-right:22px;font:clamp(24px,3vw,40px)/1.15 var(--serif);color:var(--ink)}
+.pain-entry small{display:block;font:15px/1.35 system-ui;color:#98dcec;margin:6px 0}
+.pain-entry img{width:clamp(66px,15vw,160px);height:124px;object-fit:cover}
+.pain-entry a span:last-child{margin-left:auto;color:#6ce7fa}
+.pain-entry a:hover{border-color:#6ce7fa}
+.pain-model .request-model{position:absolute;bottom:15px;left:15px}

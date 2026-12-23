@@ -1,7 +1,3 @@
-import * as T from './vendor/three/three.module.min.js';
-import {GLTFLoader} from './vendor/three/GLTFLoader.js';
-import {DRACOLoader} from './vendor/three/DRACOLoader.js';
-
 const box=document.querySelector('.pain-model'),kind=box.dataset.scene;
 const canvas=box.querySelector('canvas'),stage=canvas.parentElement;
 const choices=[...box.querySelectorAll('.choices button')],notes=[...box.querySelectorAll('.insight')];
@@ -9,6 +5,9 @@ const pins=[...box.querySelectorAll('.pin')],motion=matchMedia('(prefers-reduced
 let selected=0,refresh=()=>{};
 function choose(i){
  selected=i;
+ if(kind==='carte' && choices[i] && i!==history.state?.painZone){
+  try{history.replaceState({...history.state,painZone:i},'')}catch{}
+ }
  choices.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
  notes.forEach((n,j)=>n.hidden=j!==i);
  pins.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
@@ -20,7 +19,8 @@ function revealPanel(){
  if(panel.getBoundingClientRect().bottom>innerHeight-88 && matchMedia('(max-width:740px)').matches)
   panel.scrollIntoView({block:'end',behavior:motion.matches?'instant':'smooth'});
 }
-choose(0);box.classList.add('enhanced');
+const initial=()=>kind==='carte' && choices[history.state?.painZone]?history.state.painZone:0;
+choose(initial());box.classList.add('enhanced');
 const configs={
  carte:[510,1175,.42,/^(Hip_bone|Femur|Patella|Tibia[r.]|Fibula[r.]|Talus|Calcaneus|Cuboid|Navicular|.*(cuneiform|metatarsal|of_foot))/i],
  hanche:[827,405,.7,/^(Hip_bone|Femur|Gluteus_(medius|maximus)|Iliacus|Rectus_femoris)/],
@@ -30,6 +30,9 @@ const configs={
  cartilage:[0,105,.4,/^$/]
 };
 async function init(){
+ const [T,{GLTFLoader},{DRACOLoader}]=await Promise.all([
+  import('./vendor/three/three.module.min.js'),import('./vendor/three/GLTFLoader.js'),import('./vendor/three/DRACOLoader.js')
+ ]);
  const [cy,span,start,match]=configs[kind];
  const renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'low-power'});
  renderer.setPixelRatio(Math.min(1.7,devicePixelRatio));
@@ -192,4 +195,13 @@ async function init(){
  document.addEventListener('visibilitychange',sync);
  canvas.addEventListener('webglcontextlost',()=>{visible=false;cancelAnimationFrame(raf);box.classList.remove('ready')});
 }
-init().catch(()=>box.classList.remove('ready'));
+function start(){init().catch(()=>box.classList.remove('ready'))}
+if(navigator.connection?.saveData){
+ const load=document.createElement('button');load.textContent='Afficher la 3D';load.className='request-model';
+ load.onclick=()=>{load.remove();start()};stage.append(load);
+}else if('IntersectionObserver' in window){
+ const loader=new IntersectionObserver(entries=>{
+  if(entries.some(entry=>entry.isIntersecting)){loader.disconnect();start()}
+ },{rootMargin:'150px'});
+ loader.observe(box);
+}else start();

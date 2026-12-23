@@ -637,12 +637,11 @@ function App() {
     active: "pathologies"
   }), /*#__PURE__*/React.createElement("main", null, /*#__PURE__*/React.createElement(PathoHero, null), React.createElement(RegionNav, null), /*#__PURE__*/React.createElement("section", {
     id: "ou-avez-vous-mal",
-    style: { background: 'var(--bg)', borderTop: '1px solid var(--line)', padding: '96px 0 88px', position: 'relative', overflow: 'hidden' }
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "container"
-  }, /*#__PURE__*/React.createElement("div", {
-    "data-ou-mal": ""
-  }))), /*#__PURE__*/React.createElement(Marquee, {
+    className: 'pain-entry container'
+  }, React.createElement('a',{href:'comprendre-ma-douleur.html#explorer-3d'},
+   React.createElement('img',{src:'assets/anatomy/douleur-carte.jpg',alt:'',width:120,height:90}),
+   React.createElement('span',null,'Où avez-vous mal ?',React.createElement('small',null,'Explorer la carte 3D de la hanche au pied')),
+   React.createElement('span',{'aria-hidden':true},'↗'))), /*#__PURE__*/React.createElement(Marquee, {
     items: ['Hanche', 'Genou', 'Pied', 'Cheville', 'Traumatologie', 'Arthroscopie', 'Prothèse', 'Cartilage']
   }), PATHO.map((s, i) => /*#__PURE__*/React.createElement(PathoCard, {
     key: s.id,
