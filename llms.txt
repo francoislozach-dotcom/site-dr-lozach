@@ -4,6 +4,12 @@
 
 Interventions présentées sur le site — prothèse totale de hanche par voie antérieure ou postérieure, mini-invasive, avec un protocole de récupération rapide ; prothèse de genou avec l'assistance du robot ROSA selon l'indication ; ambulatoire lorsque la situation le permet. Ces pages sont une information générale et ne remplacent pas une consultation.
 
+## Atlas anatomiques
+
+- [Le nerf saphène — du genou au pied](https://www.drlozach.fr/nerf-saphene.html) — Où passe le nerf saphène ? Explorez son trajet en 3D, distinguez la branche sous la rotule et préparez le bilan d’une douleur interne du genou ou du pied.
+- [Arthrose de la cheville — Quel traitement choisir ?](https://www.drlozach.fr/arthrose-cheville.html) — Cheville douloureuse à la marche, radiographies en charge, traitements sans opération, arthrodèse ou prothèse. Dossier illustré en 3D du Dr Lozach à Sète.
+- [IRM du genou — Lire les images](https://www.drlozach.fr/irm-genou.html) — Explorez les trois plans de coupe en 3D et une IRM annotée. Repérez la rotule, les ménisques et le cartilage pour mieux comprendre le compte rendu du radiologue.
+
 ## Interventions
 
 - [Prothèse totale de hanche mini-invasive, par voie antérieure ou postérieure](https://www.drlozach.fr/prothese-hanche.html): Voie antérieure ou postérieure, préparation et reprise de la marche après une prothèse totale de hanche. Le Dr Lozach explique les choix et les risques.
