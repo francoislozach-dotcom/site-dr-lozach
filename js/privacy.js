@@ -30,7 +30,14 @@
       });
     });
   }
+  // Never load a third-party tag on a clinical page, a preview, or a deep link.
+  function eligible() {
+    return location.origin === 'https://www.drlozach.fr' &&
+      ['/', '/en/', '/parcours.html', '/en/parcours.html', '/contact.html', '/en/contact.html'].includes(location.pathname) &&
+      !location.search && !location.hash;
+  }
   function enable() {
+    if (!eligible()) return;
     window['ga-disable-' + id] = false;
     if (loaded) return;
     loaded = true;
@@ -38,12 +45,15 @@
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
     window.gtag('config', id, {
+      page_location: location.origin + location.pathname,
+      page_referrer: '',
       allow_google_signals: false,
       allow_ad_personalization_signals: false,
       cookie_expires: 180 * 24 * 60 * 60,
       cookie_update: false
     });
     var script = document.createElement('script');
+    script.referrerPolicy = 'no-referrer';
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
     document.head.appendChild(script);
@@ -85,7 +95,7 @@
     var status = document.createElement('span'); status.id = 'privacy-status'; status.className = 'sr-only'; status.setAttribute('role', 'status'); document.body.appendChild(status);
     panel.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
     window.sitePrivacy = {open: show};
-    if (read() === 'accepted') enable(); else { disable(); if (!read()) panel.hidden = false; }
+    if (read() === 'accepted') enable(); else { disable(); if (!read() && eligible()) panel.hidden = false; }
     window.addEventListener('storage', function (e) {
       if (e.key === key || e.key === null) { if (read() === 'accepted') enable(); else disable(); }
     });
