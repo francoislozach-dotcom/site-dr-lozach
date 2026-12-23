@@ -106,3 +106,9 @@
 }
 
 @media(max-width:1000px){.footer{padding-bottom:calc(76px + env(safe-area-inset-bottom))}}
+
+.home-flow .home-nerve{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;border-top:1px solid var(--hair);padding:clamp(28px,4vw,60px) 0}
+.home-flow .home-nerve p{margin:0;max-width:38ch;font:400 clamp(29px,3vw,44px)/1.1 var(--serif);text-wrap:balance}
+.home-nerve .home-more{color:var(--ice);max-width:100%}
+.home-flow section[id]{scroll-margin-top:94px}
+.home-flow .home-place p{max-width:45ch;text-wrap:pretty;margin:18px 0}

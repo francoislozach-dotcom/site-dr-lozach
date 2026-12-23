@@ -1,5 +1,26 @@
 // Shared FR/EN home sections. Only one version is loaded per page.
 function HomeSections({en}) {
+  // The initial HTML is replaced by React before native fragment scrolling settles.
+  React.useLayoutEffect(() => {
+    const id = location.hash.slice(1);
+    if (!['consultation-sete', 'specialites', 'traitements'].includes(id)) return;
+    let active = true;
+    const align = () => {
+      if (active && location.hash === '#' + id)
+        document.getElementById(id)?.scrollIntoView({block:'start', behavior:'instant'});
+    };
+    const stop = () => { active = false; };
+    const events = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+    events.forEach(type => window.addEventListener(type, stop, {once:true, passive:true}));
+    align();
+    document.fonts.ready.then(() => requestAnimationFrame(align));
+    window.addEventListener('pageshow', align, {once:true});
+    return () => {
+      stop();
+      window.removeEventListener('pageshow', align);
+      events.forEach(type => window.removeEventListener(type, stop));
+    };
+  }, []);
   const h = React.createElement;
   const t = (fr, english) => en ? english : fr;
   const asset = en ? '../assets/' : 'assets/';
@@ -34,7 +55,7 @@ function HomeSections({en}) {
       links:[[t('Les étapes de la greffe','How grafting works'),'greffe-cartilagineuse.html']]
     },{
       img:'prothese', name:t('Prothèses articulaires','Joint replacement'),
-      text:t('Quand envisager une prothèse de hanche ou de genou ? Les fiches détaillent l’intervention et ses suites.','When might you consider a hip or knee replacement? Read about the procedure and recovery.'),
+      text:t('Comparez les voies d’abord de la hanche et découvrez le rôle du robot ROSA pour certaines prothèses de genou.','When might you consider a hip or knee replacement? Read about the procedure and recovery.'),
       links:jointLinks
     },{
       img:'trauma', name:t('Traumatologie','Injury care'),
@@ -81,12 +102,16 @@ function HomeSections({en}) {
           h('div',{className:'care-links'},links.map(([label,href])=>
             h('a',{key:href,href,'aria-label':name+' — '+label},label,arrow()))));
       }))),
-    h('section',{className:'home-place'},
+    h('aside',{className:'home-wrap home-nerve'},
+      h('p',null,t('Fourmillements ou perte de sensibilité dans la jambe ou le pied ?','Tingling or numbness in your leg or foot?')),
+      more(en?'pathologie-compressions-dynamiques-neurologiques-nerf-sciatique.html':'chirurgie-nerfs-peripheriques.html#nerfs',t('Comprendre les compressions nerveuses','Understanding nerve compression'))),
+    h('section',{className:'home-place',id:'consultation-sete'},
       h('picture',null,
         h('source',{media:'(max-width: 520px)',srcSet:asset+'cabinet-sete-mobile.webp'}),
         image('cabinet-sete.webp',t('Vue de Sète','View of Sète'),{width:1400,height:564})),
       h('div',{className:'home-wrap'},
         title(t('Informations pratiques','Practical information'),t('Consultations','Consultations'),t('à Sète.','in Sète.')),
-        h('p',null,'Pôle Santé Thau',h('br'),'310 avenue du Maréchal Juin, 34200 Sète'),
+        h('p',null,t('Le Dr François Lozach reçoit au Pôle Santé Thau, 310 avenue du Maréchal Juin, 34200 Sète (Hérault).','Dr François Lozach sees patients at Pôle Santé Thau, 310 avenue du Maréchal Juin, 34200 Sète, Hérault.')),
+        h('p',null,t('Les interventions ont lieu à la Polyclinique Sainte-Thérèse, 6 quai du Mas Coulet, à Sète.','Surgery takes place at Polyclinique Sainte-Thérèse, 6 quai du Mas Coulet, Sète.')),
         h('div',{className:'home-contact'},more('contact.html#acces',t('Adresses et itinéraires','Addresses and directions')),more('tel:0467530924','04 67 53 09 24')))));
 }
