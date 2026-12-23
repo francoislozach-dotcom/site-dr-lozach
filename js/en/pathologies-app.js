@@ -56,9 +56,10 @@ function PathoHero() {
       overflow: 'hidden'
     }
   }, /*#__PURE__*/React.createElement("video", {
-    autoPlay: true,
+    ref: useAmbientVideo('atlas'),
+    poster: '/assets/atlas-poster.webp',
+    preload: 'none',
     muted: true,
-    loop: true,
     playsInline: true,
     "aria-hidden": "true",
     style: {
@@ -75,10 +76,7 @@ function PathoHero() {
       maskImage: 'radial-gradient(ellipse at 80% 60%, black 20%, transparent 75%)',
       WebkitMaskImage: 'radial-gradient(ellipse at 80% 60%, black 20%, transparent 75%)'
     }
-  }, /*#__PURE__*/React.createElement("source", {
-    loading: "lazy", src: "../assets/anatomy-v2.mp4",
-    type: "video/mp4"
-  })), /*#__PURE__*/React.createElement("div", {
+  }), /*#__PURE__*/React.createElement("div", {
     className: "container",
     style: {
       position: 'relative',
