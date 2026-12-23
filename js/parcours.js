@@ -30,5 +30,6 @@
  addEventListener('load',()=>requestAnimationFrame(alignTarget),{once:true});
  setActive();
  const printButton=root.querySelector('.print-care');
+ if(!printButton)return;
  printButton.hidden=false;printButton.onclick=()=>window.print();
 })();

@@ -1,3 +1,37 @@
+function KneeFilm(){
+ const h=React.createElement,ref=React.useRef(null);
+ const [playing,setPlaying]=React.useState(false);
+ const [failed,setFailed]=React.useState(false);
+ const api=React.useRef(null);
+ React.useEffect(()=>{
+  const el=ref.current, motion=matchMedia('(prefers-reduced-motion: reduce)');
+  let visible=false,manual=null;
+  function play(){
+   if(!el.src){
+    el.muted=true;
+    el.src=matchMedia('(max-width: 760px)').matches||navigator.connection?.saveData?'/assets/ha-genou-mobile.mp4':'/assets/ha-genou.mp4';
+   }
+   el.play().catch(()=>{});
+  }
+  function sync(){
+   const auto=!motion.matches&&!navigator.connection?.saveData;
+   if(visible&&!document.hidden&&(manual??auto))play();else el.pause();
+  }
+  api.current=()=>{manual=el.paused;manual?play():el.pause()};
+  const observer=new IntersectionObserver(([e])=>{visible=e.intersectionRatio>=.3;sync()},{threshold:[0,.3]});
+  observer.observe(el);
+  function preference(){manual=null;sync()}
+  motion.addEventListener('change',preference);
+  document.addEventListener('visibilitychange',sync);
+  return ()=>{observer.disconnect();el.pause();document.removeEventListener('visibilitychange',sync);motion.removeEventListener('change',preference)};
+ },[]);
+ return h('figure',{className:'ha-knee'},
+  h('video',{ref,muted:true,loop:true,playsInline:true,preload:'none',poster:'/assets/ha-genou.webp',width:1280,height:720,
+    'aria-label':'Flexion du genou pendant la montée d’une marche, avec superposition anatomique illustrative.',
+    onPlaying:()=>setPlaying(true),onPause:()=>setPlaying(false),onError:()=>setFailed(true)}),
+  h('figcaption',null,'Genou en mouvement · Illustration de synthèse'),
+  !failed&&h('button',{type:'button',onClick:()=>api.current?.(),'aria-label':playing?'Mettre la boucle en pause':'Lire la boucle du genou'},playing?'Ⅱ':'▶'));
+}
 const PATHO = [{
   id: 'hanche',
   kind: 'hip',
@@ -131,7 +165,7 @@ function PathoCard({
       overflow: 'hidden',
       borderTop: '1px solid var(--line)'
     }
-  }, ['hanche','genou','cheville','pied'].includes(s.id) ? React.createElement(Joint3D, {kind: ({hanche:'hip',genou:'knee',cheville:'ankle',pied:'foot'})[s.id]}) : null, /*#__PURE__*/React.createElement("div", {
+  }, ['hanche','cheville','pied'].includes(s.id) ? React.createElement(Joint3D, {kind: ({hanche:'hip',genou:'knee',cheville:'ankle',pied:'foot'})[s.id]}) : null, /*#__PURE__*/React.createElement("div", {
     className: "container",
     style: {
       position: 'relative',
@@ -165,7 +199,7 @@ function PathoCard({
       fontFamily: 'var(--serif)',
       fontSize: 22
     }
-  }, s.intro)), /*#__PURE__*/React.createElement("div", {
+  }, s.intro), s.id === "genou" ? React.createElement(KneeFilm) : null), /*#__PURE__*/React.createElement("div", {
     className: "reveal"
   }, /*#__PURE__*/React.createElement("div", {
     className: "mono",
@@ -632,6 +666,12 @@ function PathoDrawer({
 /* ---------- App ---------- */
 function App() {
   useReveal();
+  React.useLayoutEffect(()=>{
+    // React replaces the HTML fragment targeted before mount.
+    const dest=document.getElementById(location.hash.slice(1));
+    if(dest&&dest.tagName==='SECTION'&&performance.getEntriesByType('navigation')[0]?.type!=='back_forward')
+      dest.scrollIntoView({block:'start',behavior:'instant'});
+  },[]);
 
   return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Cursor, null), /*#__PURE__*/React.createElement(Nav, {
     active: "pathologies"

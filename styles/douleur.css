@@ -84,3 +84,32 @@
 .pain-entry a span:last-child{margin-left:auto;color:#6ce7fa}
 .pain-entry a:hover{border-color:#6ce7fa}
 .pain-model .request-model{position:absolute;bottom:15px;left:15px}
+
+.atlas-view{min-width:0;align-self:start}
+.atlas-controls{padding:10px clamp(6px,1vw,18px) 14px;border-top:1px solid var(--l)}
+.atlas-controls [role=group]{display:flex;gap:4px;margin-top:5px}
+.atlas-controls button{flex:1;padding:6px 2px;min-height:44px;font-size:clamp(12px,1.2vw,15px)}
+.atlas-controls [data-zoom]{flex:1.75}
+.atlas-controls [aria-pressed=true]{background:var(--a);color:#001524}
+.atlas-controls [data-layer=muscular][aria-pressed=true]{background:#e8a893}
+.atlas-controls [data-layer=nervous][aria-pressed=true]{background:#ffcf61}
+.atlas-controls [role=status]{font-size:13px;color:var(--a)}
+.pain-model[data-scene=carte] canvas{mask-image:none}
+@media(max-width:740px){.pain-model[data-scene=carte] .stage{min-height:365px;height:53svh;max-height:510px}}
+
+@media(max-width:480px){body:has(.atlas-view) .privacy-settings{position:static;margin:16px}}
+.ha-knee{position:relative;margin:26px 0 0;max-width:560px;overflow:hidden;border-radius:16px;border:1px solid #6be4ff33;background:#0b1528}
+.ha-knee video{display:block;width:100%;height:auto;aspect-ratio:16/9;filter:saturate(.83)}
+.ha-knee:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(145deg,#00457930,transparent 58%),linear-gradient(transparent 65%,#051024e8)}
+.ha-knee button{position:absolute;right:9px;bottom:8px;z-index:2;border:1px solid #fff7;border-radius:50%;background:#041526bc;color:white;width:44px;height:44px;cursor:pointer}
+.ha-knee figcaption{position:absolute;bottom:12px;left:15px;right:58px;z-index:1;font:500 13px/1.35 var(--sans);color:white}
+.ha-knee button:focus-visible{outline:2px solid #73ffff}
+@media(max-width:480px){.ha-knee figcaption{font-size:12px}.ha-knee:after{background:linear-gradient(transparent 55%,#051024ed)}}
+
+@media(min-width:961px){
+ #genou:has(.ha-knee){padding-block:74px}
+ .patho-grid h2.display{font-size:clamp(62px,6.1vw,94px);line-height:1.02;text-wrap:balance}
+ .ha-knee{max-width:510px}
+}
+@media(max-width:960px){#genou .patho-grid:has(.ha-knee){gap:38px}}
+@media(max-width:480px){body:has(.ha-knee) .privacy-settings{position:static;margin:16px}}

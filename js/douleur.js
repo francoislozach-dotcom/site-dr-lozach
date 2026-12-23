@@ -123,13 +123,14 @@ async function init(){
   }
  }
  const anchors=[[-24,340,9],[-30,152,5],[-5,-71,24],[-14,-234,0],[-16,-432,0],[0,-475,65]].map(p=>new T.Vector3(...p));
- let stageWidth=0,moved=false;
+ let zoomed=false,stageWidth=0,moved=false;
  let angle=start,base=start,tilt=0,raf=0,last=0,phase=0,visible=false,drag=null,manual=false;
  function draw(){
   group.rotation.set(tilt,angle,0);group.updateMatrixWorld();
   const amount=selected===0?.12:selected===1?(motion.matches?1:.72+.28*Math.sin(phase*1.6)):.28;
   fluid.forEach(a=>a.scale.copy(a.userData.size).multiplyScalar(amount));
   pins.forEach((p,i)=>{
+   if(zoomed)return;
    const pos=anchors[i].clone().applyMatrix4(group.matrixWorld).project(camera);
    const left=(50+pos.x*50)*stageWidth/100;
    const shift=i===5?46:i===4?-37:0;
@@ -140,7 +141,9 @@ async function init(){
  function size(){
   const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;
   stageWidth=w;renderer.setSize(w,h,false);
-  const half=Math.max(span,(kind==='carte'?350:kind==='cartilage'?122:span*.94)*h/w)/2;
+  const focus=zoomed?anchors[selected].y:0;
+  camera.position.y=focus;
+  const half=zoomed?Math.max([226,260,184,233,138,130][selected],145*h/w):Math.max(span,(kind==='carte'?350:kind==='cartilage'?122:span*.94)*h/w)/2;
   camera.top=half;camera.bottom=-half;camera.right=half*w/h;camera.left=-camera.right;
   camera.updateProjectionMatrix();camera.updateMatrixWorld();draw();
  }
@@ -158,8 +161,12 @@ async function init(){
  toggle.onclick=()=>{if(manual){base=angle;phase=0}pause(!manual)};
  toggle.hidden=motion.matches;motion.addEventListener('change',()=>{toggle.hidden=motion.matches;sync();draw()});
  refresh=()=>{
+  if(kind==='carte'){
+   if(zoomed)size();
+  }else{
   phase=0;tilt=kind==='cartilage'?.31:kind==='menisque'?(selected===3?.17:.93):0;
   base=angle=({hanche:[-.35,1.35,2.8,.12,0],liquide:[.85,.85,3.55],entorse:[1.12,.6,1.94,.83,.65],menisque:[.15,-.3,0,-1.15,.1,.4]})[kind]?.[selected]??start;
+  }
   overlays.forEach((list,i)=>list.forEach(o=>o.visible=i===selected));
   for(const a of anatomy){
    const name=a.name;
@@ -178,11 +185,69 @@ async function init(){
   }
   draw();sync();
  };
+ if(kind==='carte'){
+  const controls=document.querySelector('.atlas-controls');
+  const views=[...controls.querySelectorAll('[data-view]')];
+  const layers=[...controls.querySelectorAll('[data-layer]')];
+  const status=controls.querySelector('[role=status]');
+  const extra=new Map();
+  let active='bone';
+  const resetView=()=>views.forEach(v=>v.removeAttribute('aria-pressed'));
+  views.forEach(v=>v.onclick=()=>{
+   resetView();v.setAttribute('aria-pressed','true');
+   base=angle=Number(v.dataset.view)*Math.PI;phase=0;pause(true);draw();
+  });
+  toggle.addEventListener('click',resetView);
+  canvas.addEventListener('pointerdown',resetView);
+  const zoom=controls.querySelector('[data-zoom]');
+  zoom.onclick=()=>{
+   zoomed=!zoomed;
+   zoom.setAttribute('aria-pressed',String(zoomed));
+   zoom.textContent=zoomed?'Vue entière':'Agrandir';
+   pins.forEach(pin=>pin.hidden=zoomed);size();
+  };
+  const muscles=material(0xc78175), nerves=material(0xffcc48);
+  function paint(){
+   for(const [name,list] of extra)for(const obj of list)obj.visible=active===name;
+   layers.forEach(l=>l.setAttribute('aria-pressed',String(l.dataset.layer===active)));
+   for(const obj of anatomy){
+    if(active!=='bone')obj.material=glass;
+   }
+  }
+  const update=refresh;
+  refresh=()=>{update();paint();draw()};
+  layers.forEach(l=>l.onclick=async()=>{
+   const key=l.dataset.layer;
+   if(key===active)return;
+   if(key!=='bone'&&!extra.has(key)){
+    const decoder=new DRACOLoader().setDecoderPath('/assets/anatomy/draco/');
+    status.textContent='Chargement…';
+    layers.forEach(b=>b.disabled=true);
+    try{
+     const loader=new GLTFLoader().setDRACOLoader(decoder);
+     const {scene:model}=await loader.loadAsync('/assets/anatomy/'+key+'.glb');
+     model.updateMatrixWorld(true);
+     const list=[];
+     model.traverse(o=>{
+      if(!o.isMesh)return;
+      const a=mesh(o.geometry,key==='nervous'?nerves:muscles);
+      a.applyMatrix4(o.matrixWorld);a.scale.multiplyScalar(1000);
+      a.position.multiplyScalar(1000).add(new T.Vector3(78,-cy,29));list.push(a);
+     });
+     extra.set(key,list);status.textContent='';
+    }catch{status.textContent='Couche indisponible. Réessayez.';return}
+    finally{decoder.dispose();layers.forEach(b=>b.disabled=false)}
+   }
+   active=key;refresh();
+  });
+  controls.hidden=false;
+  canvas.addEventListener('webglcontextlost',()=>controls.hidden=true);
+ }
  canvas.onpointerdown=e=>{moved=false;drag=[e.clientX,angle];canvas.setPointerCapture(e.pointerId);sync()};
  canvas.onpointermove=e=>{if(drag){if(Math.abs(e.clientX-drag[0])>5)moved=true;angle=drag[1]+(e.clientX-drag[0])*.012;draw()}};
  canvas.onlostpointercapture=()=>{drag=null;base=angle;phase=0;sync()};
  if(kind==='carte')canvas.onclick=e=>{
-  if(moved)return;
+  if(moved||zoomed)return;
   const r=canvas.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
   if(Math.abs(x-r.width/2)<r.height*.18){
    const height=510+(1-2*y/r.height)*camera.top;
