@@ -117,6 +117,7 @@ async function mount(el){
     renderer.render(scene,cam);
   }
   function select(key){
+    if(mode===key)return;
     mode=key;
     const puc=mode==='partial', split=mode==='parts';
     total.group.visible=!puc;partial.group.visible=puc;bones.visible=!split;
@@ -138,14 +139,23 @@ async function mount(el){
     cam.top=half;cam.bottom=-half;cam.right=half*w/h;cam.left=-cam.right;cam.updateProjectionMatrix();
     renderer.setSize(w,h,false);paint();
   }
+  // Keep the 30 Hz cadence on 60, 90, 120 and 144 Hz screens.
+  const interval=1000/30;
+  let due=0;
   function tick(now){
-    if(now-last>=32){phase+=Math.min(now-last,80)*Math.PI/10000;last=now;paint()}
+    if(now>=due-.5){
+      phase+=Math.min(now-last,80)*Math.PI/10000;
+      last=now;
+      due+=interval;
+      if(due<=now)due=now+interval;
+      paint();
+    }
     raf=requestAnimationFrame(tick);
   }
   function sync(){
     cancelAnimationFrame(raf);
     if(visible&&!motion.matches&&!document.hidden&&!renderer.getContext().isContextLost()){
-      last=performance.now();raf=requestAnimationFrame(tick);
+      last=performance.now();due=last+interval;raf=requestAnimationFrame(tick);
     }
   }
   const stage=el.querySelector('.ptg-model');

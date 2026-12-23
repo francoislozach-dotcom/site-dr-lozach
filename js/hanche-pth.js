@@ -130,7 +130,8 @@ async function mount(el) {
   }
   msg.remove();
 
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let reduced = motion.matches;
   const finePointer = matchMedia('(pointer: fine)').matches;
 
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
@@ -174,7 +175,7 @@ async function mount(el) {
     renderer.domElement.style.cursor = 'grab';
     controls.addEventListener('start', () => { userMoved = true; renderer.domElement.style.cursor = 'grabbing'; });
     controls.addEventListener('end', () => { renderer.domElement.style.cursor = 'grab'; });
-    if (reduced) controls.addEventListener('change', () => render());
+    controls.addEventListener('change', () => { if(reduced) render(); });
   }
 
   const hud = node('div', 'pth-hud', 'Hanche');
@@ -205,6 +206,7 @@ async function mount(el) {
   function update(t) {
     const p = reduced ? { flex: 40, abd: 0, rot: 0, label: 'Flexion', val: 40 } : pose(t);
     hip.setPose(p.flex, p.abd, p.rot);
+    if (reduced) hip.root.rotation.y = 0;
     if (!reduced) {
       if (userMoved) sway = Math.max(0, sway - 0.02);
       hip.root.rotation.y = sway * 0.2 * Math.sin((2 * Math.PI * t) / LOOP);
@@ -239,6 +241,13 @@ async function mount(el) {
   new ResizeObserver(resize).observe(el);
   new IntersectionObserver((e) => { onScreen = e[e.length - 1].intersectionRect.height > 1; sync(); },
     { threshold: [0, 0.02, 0.1, 0.3] }).observe(el);
+  motion.addEventListener('change', () => {
+    reduced = motion.matches;
+    if (controls) controls.enableDamping = !reduced;
+    sync();
+    update(elapsed);
+    render();
+  });
   document.addEventListener('visibilitychange', sync);
   update(0);
   resize();

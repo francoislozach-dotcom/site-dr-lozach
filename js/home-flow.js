@@ -8,7 +8,7 @@ function HomeSections({en}) {
     h('h2',null,first+' ',h('em',null,last)));
   const arrow = () => h('span',{className:'home-arrow','aria-hidden':'true'},'↗');
   const more = (url, name) => h('a',{className:'home-more',href:url},name,arrow());
-  const image = (path,alt='') => h('img',{src:asset+path,loading:'lazy',decoding:'async',alt});
+  const image = (path,alt='',props={}) => h('img',{...props,src:asset+path,loading:'lazy',decoding:'async',alt});
   const areas = [
     ['hanche','hip',t('Hanche','Hip')],
     ['genou','knee',t('Genou','Knee')],
@@ -53,7 +53,10 @@ function HomeSections({en}) {
         title(t('Spécialités','Specialties'),t('Quelle articulation','Which joint'),t('vous gêne ?','is bothering you?')),
         more('chirurgie.html',t('Toutes les interventions','All procedures'))),
       h('div',{className:'home-atlas'},areas.map(([id,file,name],i)=>
-        h('a',{key:id,href:'chirurgie.html#'+id},image('anatomy/'+file+'-photo.webp'),
+        h('a',{key:id,href:'chirurgie.html#'+id},image('anatomy/'+file+'-photo.webp','',{
+          width:800,height:993,sizes:'(max-width: 950px) 44vw, (max-width: 1644px) 22vw, 370px',
+          srcSet:asset+'anatomy/'+file+'-photo-400.webp 400w, '+asset+'anatomy/'+file+'-photo.webp 800w'
+        }),
           h('span',{className:'mono'},'0'+(i+1)),h('strong',null,name,arrow()))))),
     h(SectionGenou),
     h('section',{className:'home-wrap home-approach'},
@@ -79,7 +82,9 @@ function HomeSections({en}) {
             h('a',{key:href,href,'aria-label':name+' — '+label},label,arrow()))));
       }))),
     h('section',{className:'home-place'},
-      image('cabinet-sete.webp',t('Vue de Sète','View of Sète')),
+      h('picture',null,
+        h('source',{media:'(max-width: 520px)',srcSet:asset+'cabinet-sete-mobile.webp'}),
+        image('cabinet-sete.webp',t('Vue de Sète','View of Sète'),{width:1400,height:564})),
       h('div',{className:'home-wrap'},
         title(t('Informations pratiques','Practical information'),t('Consultations','Consultations'),t('à Sète.','in Sète.')),
         h('p',null,'Pôle Santé Thau',h('br'),'310 avenue du Maréchal Juin, 34200 Sète'),

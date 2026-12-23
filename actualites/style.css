@@ -37,3 +37,5 @@
 .atlas-cards h3{margin:0 0 6px;font-size:26px}
 .atlas-cards p{font-size:14px}
 }
+
+@media(max-width:1000px){footer{padding-bottom:calc(76px + env(safe-area-inset-bottom))}.reader h1{text-wrap:balance}.reader .back a{color:inherit}}

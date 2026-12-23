@@ -13,7 +13,7 @@
 .home-flow :is(a,summary):focus-visible{outline:2px solid var(--ice);outline-offset:4px}
 .home-atlas{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.4vw,25px);margin-top:48px}
 .home-atlas a{position:relative;display:block;aspect-ratio:4/5;isolation:isolate;overflow:hidden;border-radius:4px;background:#0a1c30}
-.home-atlas img,.home-atlas a:after,.home-place>img,.home-place:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.home-atlas img,.home-atlas a:after,.home-place picture img,.home-place:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
 .home-atlas img{transition:transform .85s ease;filter:saturate(.64)}
 .home-atlas a:after{content:'';background:linear-gradient(145deg,#041222a8,transparent 32%),linear-gradient(transparent 46%,#031022f5)}
 .home-atlas a:hover img{transform:scale(1.055)}
@@ -104,3 +104,5 @@
   .home-care .home-heading{flex-direction:row;align-items:flex-end}
   .home-care .home-heading .home-more{flex-shrink:0}
 }
+
+@media(max-width:1000px){.footer{padding-bottom:calc(76px + env(safe-area-inset-bottom))}}
