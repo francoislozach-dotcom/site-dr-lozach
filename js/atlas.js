@@ -4,7 +4,9 @@ import {GLTFLoader} from './vendor/three/GLTFLoader.js';
 import {DRACOLoader} from './vendor/three/DRACOLoader.js';
 
 const box=document.querySelector('.plate'), kind=box.dataset.kind;
+const isNerve=kind==='nerve'||kind==='spe';
 const settings={
+  spe:{y:.425,span:.29,names:/^(Femur|Patella|Tibia|Fibula|(?:Common|Superficial|Deep)_fibular_nerve)/i,focus:/fibular_nerve/i,angle:1.12},
   nerve:{y:.465,span:.88,names:/^(Femur|Patella|Tibia|Fibula|Talus|Saphenous_nerve)/i,focus:/^Saphenous/i,angle:-1.25},
   ankle:{y:.099,span:.233,names:/^(Tibia|Fibula|Talus|Calcaneus|Navicular|Cuboid)/i,focus:/^Talus/i,angle:-.85},
   knee:{y:.438,span:.246,names:/^(Femur|Patella|Tibia|Fibula)/i,focus:/^Patella/i,angle:-.65}
@@ -17,11 +19,11 @@ async function start(){
  const loader=new GLTFLoader().setDRACOLoader(draco);
  const scene=new T.Scene(),group=new T.Group(),camera=new T.OrthographicCamera(-1,1,1,-1,.01,8);
  camera.position.z=3;
- const tissue=new T.MeshStandardMaterial({color:0xb8deef,roughness:.65,transparent:kind==='nerve',opacity:kind==='nerve'?.33:1});
- const highlight=new T.MeshStandardMaterial({color:kind==='nerve'?0xffdf00:0x34cfe2,emissive:kind==='nerve'?0xffbf00:0x084963,roughness:.5});
+ const tissue=new T.MeshStandardMaterial({color:0xb8deef,roughness:.65,transparent:isNerve,opacity:isNerve?.33:1});
+ const highlight=new T.MeshStandardMaterial({color:isNerve?0xffdf00:0x34cfe2,emissive:isNerve?0xffbf00:0x084963,roughness:.5});
  const parts=[];
  try{
-  const files=kind==='nerve'?['skeleton','nervous']:['skeleton'];
+  const files=isNerve?['skeleton','nervous']:['skeleton'];
   const models=await Promise.all(files.map(f=>loader.loadAsync('/assets/anatomy/'+f+'.glb')));
   for(const {scene:source} of models){
    source.updateMatrixWorld(true);
@@ -30,7 +32,7 @@ async function start(){
     const mark=cfg.focus.test(m.name), mesh=new T.Mesh(m.geometry,mark?highlight:tissue);
     mesh.applyMatrix4(m.matrixWorld);
     mesh.position.add(new T.Vector3(.078,-cfg.y,.029));
-    if(mark && kind==='nerve'){
+    if(mark && isNerve){
      // Thin anatomy stays visible even on narrow screens.
      // Expand along normals for readability, without moving the centreline.
      highlight.onBeforeCompile=shader=>{
@@ -66,7 +68,7 @@ async function start(){
  function size(){
   const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;
   renderer.setSize(w,h,false);
-  const half=Math.max(kind==='nerve'&&active===3?.32:cfg.span,.205*h/w)/2;
+  const half=Math.max(isNerve&&active===3?.32:cfg.span,.205*h/w)/2;
   camera.top=half;camera.bottom=-half;camera.right=half*w/h;camera.left=-camera.right;
   camera.updateProjectionMatrix();paint();
  }

@@ -666,7 +666,7 @@ function App() {
       color: 'var(--gold)',
       opacity: 0.7
     }
-  }, p.ref)))))))), /*#__PURE__*/React.createElement("section", {
+  }, p.ref, p.ref.includes("10.1016/j.otsr.2015.12.013") && React.createElement("a",{href:"https://pubmed.ncbi.nlm.nih.gov/26896409/",style:{display:"block",textDecoration:"underline"}},"Consulter la publication sur PubMed"))))))))), /*#__PURE__*/React.createElement("section", {
     style: {
       background: 'var(--bg-deep)',
       borderTop: '1px solid var(--line)'

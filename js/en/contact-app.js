@@ -139,7 +139,7 @@ function App() {
     style: {
       color: 'var(--muted)'
     }
-  }, "Mon – Fri \xB7 8:30 – 18:00")))), /*#__PURE__*/React.createElement("style", null, `@media (max-width: 800px) { .rdv-grid { grid-template-columns: 1fr !important; } }`))), /*#__PURE__*/React.createElement("section", {
+  }, "Mon–Thu 9 am–1 pm and 2–4:30 pm · Fri 9 am–1 pm")))), /*#__PURE__*/React.createElement("style", null, `@media (max-width: 800px) { .rdv-grid { grid-template-columns: 1fr !important; } }`))), /*#__PURE__*/React.createElement("section", {
     style: {
       background: 'var(--bg-deep)'
     }
@@ -167,7 +167,7 @@ function App() {
     style: {
       borderTop: '1px solid var(--line)'
     }
-  }, [['Address', '310 avenue du Maréchal Juin, 34200 Sète'], ['Phone', '04 67 53 09 24'], ['Email', 'secretariat@ortho-7.fr'], ['Hours', 'Mon – Fri · 8:30 – 18:00'], ['Getting here', 'Parking available at Polyclinique Sainte-Thérèse']].map(([k, v], i) => /*#__PURE__*/React.createElement("div", {
+  }, [['Address', '310 avenue du Maréchal Juin, 34200 Sète'], ['Phone', '04 67 53 09 24'], ['Email', 'secretariat@ortho-7.fr'], ['Hours', 'Mon–Thu 9 am–1 pm and 2–4:30 pm · Fri 9 am–1 pm'], ['Getting here', 'Parking available at Polyclinique Sainte-Thérèse']].map(([k, v], i) => /*#__PURE__*/React.createElement("div", {
     key: i,
     style: {
       padding: '20px 0',
