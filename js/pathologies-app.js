@@ -1,37 +1,3 @@
-function KneeFilm(){
- const h=React.createElement,ref=React.useRef(null);
- const [playing,setPlaying]=React.useState(false);
- const [failed,setFailed]=React.useState(false);
- const api=React.useRef(null);
- React.useEffect(()=>{
-  const el=ref.current, motion=matchMedia('(prefers-reduced-motion: reduce)');
-  let visible=false,manual=null;
-  function play(){
-   if(!el.src){
-    el.muted=true;
-    el.src=matchMedia('(max-width: 760px)').matches||navigator.connection?.saveData?'/assets/ha-genou-mobile.mp4':'/assets/ha-genou.mp4';
-   }
-   el.play().catch(()=>{});
-  }
-  function sync(){
-   const auto=!motion.matches&&!navigator.connection?.saveData;
-   if(visible&&!document.hidden&&(manual??auto))play();else el.pause();
-  }
-  api.current=()=>{manual=el.paused;manual?play():el.pause()};
-  const observer=new IntersectionObserver(([e])=>{visible=e.intersectionRatio>=.3;sync()},{threshold:[0,.3]});
-  observer.observe(el);
-  function preference(){manual=null;sync()}
-  motion.addEventListener('change',preference);
-  document.addEventListener('visibilitychange',sync);
-  return ()=>{observer.disconnect();el.pause();document.removeEventListener('visibilitychange',sync);motion.removeEventListener('change',preference)};
- },[]);
- return h('figure',{className:'ha-knee'},
-  h('video',{ref,muted:true,loop:true,playsInline:true,preload:'none',poster:'/assets/ha-genou.webp',width:1280,height:720,
-    'aria-label':'Flexion du genou pendant la montée d’une marche, avec superposition anatomique illustrative.',
-    onPlaying:()=>setPlaying(true),onPause:()=>setPlaying(false),onError:()=>setFailed(true)}),
-  h('figcaption',null,'Genou en mouvement · Illustration de synthèse'),
-  !failed&&h('button',{type:'button',onClick:()=>api.current?.(),'aria-label':playing?'Mettre la boucle en pause':'Lire la boucle du genou'},playing?'Ⅱ':'▶'));
-}
 const PATHO = [{
   id: 'hanche',
   kind: 'hip',
@@ -155,7 +121,7 @@ function PathoCard({
 }) {
   const deeper = index % 2 === 1;
   return /*#__PURE__*/React.createElement("section", {
-    id: s.id,
+    id: s.id, className:jointNames[s.id] ? "ha-region" : undefined,
     style: {
       background: deeper ? 'var(--bg-deep)' : 'var(--bg)',
       color: 'var(--ink)',
@@ -163,7 +129,7 @@ function PathoCard({
       overflow: 'hidden',
       borderTop: '1px solid var(--line)'
     }
-  }, ['hanche','cheville','pied'].includes(s.id) ? React.createElement(Joint3D, {kind: ({hanche:'hip',genou:'knee',cheville:'ankle',pied:'foot'})[s.id]}) : null, /*#__PURE__*/React.createElement("div", {
+  }, jointNames[s.id] ? React.createElement(JointFilm,{region:s.id}) : null, /*#__PURE__*/React.createElement("div", {
     className: "container",
     style: {
       position: 'relative',
@@ -197,7 +163,7 @@ function PathoCard({
       fontFamily: 'var(--serif)',
       fontSize: 22
     }
-  }, s.intro), s.id === "genou" ? React.createElement(KneeFilm) : null), /*#__PURE__*/React.createElement("div", {
+  }, s.intro)), /*#__PURE__*/React.createElement("div", {
     className: "reveal"
   }, /*#__PURE__*/React.createElement("div", {
     className: "mono",
@@ -265,37 +231,6 @@ function PathoCard({
         .patho-row:hover { transform: translateX(8px); color: var(--gold); padding-left: 8px !important; padding-right: 8px !important; }
         .patho-row:hover .patho-cta { opacity: 1; }
 
-        .joint-video-wrap {
-          position: absolute;
-          left: 50%;
-          top: 50%;
-          width: 110%;
-          height: 90%;
-          max-width: none;
-          pointer-events: none;
-          z-index: 1;
-          opacity: 0.28;
-          mix-blend-mode: screen;
-          -webkit-mask-image: radial-gradient(ellipse 45% 55% at 50% 50%, black 0%, rgba(0,0,0,0.85) 25%, rgba(0,0,0,0.5) 55%, rgba(0,0,0,0.15) 80%, transparent 100%);
-                  mask-image: radial-gradient(ellipse 45% 55% at 50% 50%, black 0%, rgba(0,0,0,0.85) 25%, rgba(0,0,0,0.5) 55%, rgba(0,0,0,0.15) 80%, transparent 100%);
-          animation: joint-spin 60s linear infinite;
-        }
-        .joint-video {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-          filter: hue-rotate(180deg) saturate(1.4) brightness(0.9) contrast(1.15);
-        }
-        @keyframes joint-spin {
-          from { transform: translate(-50%, -50%) rotate(0deg); }
-          to   { transform: translate(-50%, -50%) rotate(360deg); }
-        }
-        @media (max-width: 960px) {
-          .joint-video-wrap { display: none; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-          .joint-video-wrap { animation: none; }
-        }
       `));
 }
 
@@ -685,6 +620,6 @@ function App() {
     key: s.id,
     s: s,
     index: i
-  }))), /*#__PURE__*/React.createElement(Footer, null));
+  }))), /*#__PURE__*/React.createElement("p",{className:"ha-credit"},"Modèles anatomiques · ",React.createElement("a",{href:"/assets/anatomy/ATTRIBUTION.txt"},"Z-Anatomy / BodyParts3D · CC BY-SA")), React.createElement(Footer, null));
 }
 ReactDOM.createRoot(document.getElementById('app')).render(/*#__PURE__*/React.createElement(App, null));

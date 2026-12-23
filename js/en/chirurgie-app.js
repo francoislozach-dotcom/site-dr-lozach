@@ -301,7 +301,9 @@ function SectionHeader({
   index
 }) {
   const deeper = index % 2 === 1;
+  const film = jointNames[section.id];
   return /*#__PURE__*/React.createElement("section", {
+    className: film ? "ha-region" : undefined,
     id: section.id === "traumatologie" ? "trauma" : section.id,
     style: {
       background: deeper ? 'var(--bg-deep)' : 'var(--bg)',
@@ -311,8 +313,8 @@ function SectionHeader({
       paddingTop: 100,
       paddingBottom: 40
     }
-  }, ["hanche","genou","cheville","pied"].includes(section.id) ? React.createElement(AnatomyBackground, {kind: {hanche:"hip",genou:"knee",cheville:"ankle",pied:"foot"}[section.id]}) : section.id === "traumatologie" ? React.createElement("div", {className:"anatomy-background","data-model":"trauma","aria-hidden":"true"}, React.createElement("div",{className:"canvas-wrap"},React.createElement("div",{className:"canvas-fallback"},React.createElement("img",{src:"/assets/anatomy/trauma-photo.webp",alt:"",loading:"lazy",width:800,height:1000})))) : null, /*#__PURE__*/React.createElement("div", {
-    className: "container",
+  }, section.id === "traumatologie" ? React.createElement("div", {className:"anatomy-background","data-model":"trauma","aria-hidden":"true"}, React.createElement("div",{className:"canvas-wrap"},React.createElement("div",{className:"canvas-fallback"},React.createElement("img",{src:"/assets/anatomy/trauma-photo.webp",alt:"",loading:"lazy",width:800,height:1000})))) : null, film ? React.createElement(JointFilm,{region:section.id}) : null, /*#__PURE__*/React.createElement("div", {
+    className: film ? "container ha-surgery" : "container",
     style: {
       position: 'relative',
       zIndex: 2
