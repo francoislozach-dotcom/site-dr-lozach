@@ -475,6 +475,13 @@ function Column({
    ============================================================ */
 function App() {
   useReveal();
+  // Restore a direct region link after React replaces the prerendered sections.
+  React.useLayoutEffect(() => {
+    const id = location.hash.slice(1);
+    if (['hanche', 'genou', 'cheville', 'pied', 'trauma'].includes(id)) {
+      document.getElementById(id)?.scrollIntoView({behavior: 'instant', block: 'start'});
+    }
+  }, []);
   const [openKey, setOpenKey] = useState(null);
   return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Cursor, null), /*#__PURE__*/React.createElement(Nav, {
     active: "chirurgie"

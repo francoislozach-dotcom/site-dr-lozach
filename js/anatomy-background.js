@@ -2,7 +2,7 @@
 function AnatomyBackground({kind}) {
  React.useEffect(()=>{
   if(!document.getElementById('anatomy-renderer')){
-   const script=document.createElement('script');script.id='anatomy-renderer';script.src='/js/nerfs-3d.js?v=5';script.defer=true;document.body.appendChild(script);
+   const script=document.createElement('script');script.id='anatomy-renderer';script.src='/js/nerfs-3d.js?v=6';script.defer=true;document.body.appendChild(script);
   }
   document.dispatchEvent(new Event('anatomy:mount'));
  },[]);
