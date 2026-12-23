@@ -200,7 +200,7 @@ function App() {
     style: {
       borderTop: '1px solid var(--line)'
     }
-  }, [['Adresse', '310 avenue du Maréchal Juin, 34200 Sète'], ['Téléphone', '04 67 53 09 24'], ['Email', 'secretariat@ortho-7.fr'], ['Horaires', 'Lun – Ven · 8h30 – 18h00'], ['Accès', 'Stationnement et accès adapté : renseignements au secrétariat']].map(([k, v], i) => /*#__PURE__*/React.createElement("div", {
+  }, [['Adresse', '310 avenue du Maréchal Juin, 34200 Sète'], ['Téléphone', '04 67 53 09 24'], ['Email', 'secretariat@ortho-7.fr'], ['Horaires', 'Lun – Ven · 8h30 – 18h00'], ['Accès', 'Parking disponible à la Polyclinique Sainte-Thérèse']].map(([k, v], i) => /*#__PURE__*/React.createElement("div", {
     key: i,
     style: {
       padding: '20px 0',
@@ -219,68 +219,11 @@ function App() {
       fontFamily: 'var(--serif)',
       fontSize: 18
     }
-  }, v))))), /*#__PURE__*/React.createElement("div", {
-    className: "reveal cab-img-frame",
-    style: {
-      aspectRatio: '4/5',
-      borderRadius: 4,
-      position: 'relative',
-      overflow: 'hidden',
-      background: 'var(--bg-deep)'
-    }
-  }, /*#__PURE__*/React.createElement("img", {
-    loading: "lazy", src: "assets/cabinet-sete.webp", width: 1400, height: 564,
-    alt: "P\xF4le Sant\xE9 Thau \u2014 S\xE8te",
-    className: "cab-img",
-    style: {
-      width: '100%',
-      height: '100%',
-      objectFit: 'cover',
-      objectPosition: 'center 40%',
-      filter: 'saturate(0.85) brightness(0.85) contrast(1.1)',
-      transition: 'filter 0.6s var(--ease-out), transform 1.2s var(--ease-out)'
-    }
-  }), /*#__PURE__*/React.createElement("div", {
-    "aria-hidden": "true",
-    className: "cab-overlay",
-    style: {
-      position: 'absolute',
-      inset: 0,
-      background: 'linear-gradient(180deg, rgba(10,14,26,0.1) 0%, rgba(10,14,26,0.5) 100%), radial-gradient(circle at 70% 30%, rgba(0,212,255,0.18), transparent 60%)',
-      mixBlendMode: 'multiply',
-      pointerEvents: 'none',
-      transition: 'opacity 0.6s var(--ease-out)'
-    }
-  }), /*#__PURE__*/React.createElement("div", {
-    "aria-hidden": "true",
-    style: {
-      position: 'absolute',
-      inset: 0,
-      backgroundImage: 'repeating-linear-gradient(0deg, transparent 0, transparent 3px, rgba(0,212,255,0.05) 3px, rgba(0,212,255,0.05) 4px)',
-      mixBlendMode: 'overlay',
-      pointerEvents: 'none'
-    }
-  }), /*#__PURE__*/React.createElement("div", {
-    className: "mono",
-    style: {
-      position: 'absolute',
-      left: 16,
-      bottom: 16,
-      color: 'var(--gold)',
-      fontSize: 10,
-      letterSpacing: '0.18em',
-      textShadow: '0 1px 8px rgba(0,0,0,0.6)'
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      width: 36,
-      height: 1,
-      background: 'var(--gold)',
-      marginBottom: 6
-    }
-  }), "P\xD4LE SANT\xC9 THAU \xB7 S\xC8TE"))), /*#__PURE__*/React.createElement("style", null, `@media (max-width: 900px) { .cab-grid { grid-template-columns: 1fr !important; } }
-              .cab-img-frame:hover .cab-img { filter: saturate(1.1) brightness(1.15) contrast(1.05) !important; transform: scale(1.03); }
-              .cab-img-frame:hover .cab-overlay { opacity: 0.35; }
-            `))), React.createElement(ConsultationChecklist, null)), /*#__PURE__*/React.createElement(Footer, null));
+  }, v))))), /*#__PURE__*/React.createElement("figure", {
+    className: "reveal cab-img-frame", id: "panorama"
+  }, React.createElement("img", {
+    loading: "lazy", decoding: "async", src: "assets/cabinet-sete.jpg", width: 2793, height: 1126,
+    alt: "Vue panoramique de Sète et de son port", className: "cab-img"
+  }), React.createElement("figcaption", { className:"mono" }, "Sète · Le port et le mont Saint-Clair"))))), React.createElement(SeteAccess, {en:false}), React.createElement(ConsultationChecklist, null)), /*#__PURE__*/React.createElement(Footer, null));
 }
 ReactDOM.createRoot(document.getElementById('app')).render(/*#__PURE__*/React.createElement(App, null));

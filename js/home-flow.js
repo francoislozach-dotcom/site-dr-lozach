@@ -83,5 +83,5 @@ function HomeSections({en}) {
       h('div',{className:'home-wrap'},
         title(t('Informations pratiques','Practical information'),t('Consultations','Consultations'),t('à Sète.','in Sète.')),
         h('p',null,'Pôle Santé Thau',h('br'),'310 avenue du Maréchal Juin, 34200 Sète'),
-        h('div',{className:'home-contact'},more('contact.html',t('Accès au cabinet','Directions')),more('tel:0467530924','04 67 53 09 24')))));
+        h('div',{className:'home-contact'},more('contact.html#acces',t('Adresses et itinéraires','Addresses and directions')),more('tel:0467530924','04 67 53 09 24')))));
 }

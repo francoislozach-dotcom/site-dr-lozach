@@ -29,7 +29,15 @@
 .home-split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
 .home-split figure{margin:0;aspect-ratio:1.1;overflow:hidden;border-radius:4px;background:#0b1c2b}
 .home-split img{width:100%;height:100%;object-fit:cover;display:block}
-.home-approach img{object-position:25% center}
+.home-approach .home-split figure{position:relative;overflow:visible;background:none}
+.home-approach img{object-position:18% center}
+.home-approach figure::after{
+  content:"";position:absolute;inset:-1px;pointer-events:none;
+  background:
+    linear-gradient(90deg,#06101e,transparent 11%,transparent 55%,#06101e 99%),
+    linear-gradient(#06101e,transparent 12%,transparent 56%,#06101e 99%),
+    radial-gradient(ellipse at 29% 31%,#12659b26,#08386561 55%,#06101ec9);
+}
 .home-approach h2 em{display:block}
 .home-approach p,.home-place p{margin:24px 0;max-width:49ch}
 .home-stats{display:grid;grid-template-columns:repeat(3,1fr);margin:7vw auto 0;padding-top:42px;border-top:1px solid var(--hair)}
@@ -47,6 +55,14 @@
 .home-heading{align-items:start;flex-direction:column}
 .home-split{grid-template-columns:1fr;gap:36px}
 .home-split figure{aspect-ratio:1.55;position:static}
+.home-approach .home-split{gap:12px}
+.home-approach .home-split figure{margin-inline:-4vw}
+.home-approach figure::after{
+  background:
+    linear-gradient(90deg,#06101e,transparent 9%,transparent 69%,#06101e 99%),
+    linear-gradient(#06101e,transparent 11%,transparent 52%,#06101e 99%),
+    radial-gradient(ellipse at 29% 31%,#12659b26,#08386561 55%,#06101ec9);
+}
 .home-atlas{margin-top:28px}
 .home-stats{padding-top:28px;margin-top:44px}
 .home-stats dt{font-size:14px;padding:0 6px}
