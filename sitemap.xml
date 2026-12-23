@@ -29,7 +29,7 @@
     <priority>0.6</priority>
   </url>
 <url>
-    <loc>https://www.drlozach.fr/greffe-cartilagineuse.html</loc><lastmod>2026-12-14</lastmod>
+    <loc>https://www.drlozach.fr/greffe-cartilagineuse.html</loc><lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -100,7 +100,7 @@
 <url><loc>https://www.drlozach.fr/actualites/22-ligamentoplastie-cheville.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/23-formation-chirurgiens.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/24-arthrose-cheville.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://www.drlozach.fr/actualites/25-cartilage-talus.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/25-cartilage-talus.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/26-prothese-douloureuse.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/27-instabilite-rotule.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/28-rupture-achille.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -110,11 +110,11 @@
 <!-- actualites:end -->
 
 <url><loc>https://www.drlozach.fr/actualites/32-genou-gonfle.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://www.drlozach.fr/actualites/33-douleur-cote-hanche.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://www.drlozach.fr/actualites/34-comprendre-irm-genou.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/33-douleur-cote-hanche.html</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/34-comprendre-irm-genou.html</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/35-douleur-persistante-entorse-cheville.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://www.drlozach.fr/actualites/36-sport-apres-prothese-hanche-genou.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://www.drlozach.fr/actualites/37-compressions-nerveuses-dynamiques-membre-inferieur.html</loc><lastmod>2026-12-13</lastmod></url><url><loc>https://www.drlozach.fr/actualites/38-infiltrations-genou.html</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://www.drlozach.fr/actualites/39-coxarthrose-prothese-hanche.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://www.drlozach.fr/actualites/images/39-coxarthrose-prothese-hanche.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/actualites/36-sport-apres-prothese-hanche-genou.html</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://www.drlozach.fr/actualites/37-compressions-nerveuses-dynamiques-membre-inferieur.html</loc><lastmod>2026-12-23</lastmod></url><url><loc>https://www.drlozach.fr/actualites/38-infiltrations-genou.html</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://www.drlozach.fr/actualites/39-coxarthrose-prothese-hanche.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://www.drlozach.fr/actualites/images/39-coxarthrose-prothese-hanche.webp</image:loc></image:image></url>
 <!-- pathology-pages:start -->
 <url><loc>https://www.drlozach.fr/pathologie-coxarthrose.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/coxarthrose-1600.webp</image:loc></image:image></url>
 <url><loc>https://www.drlozach.fr/en/pathologie-coxarthrose.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/coxarthrose-1600.webp</image:loc></image:image></url>
@@ -175,11 +175,11 @@
 <url><loc>https://www.drlozach.fr/pathologie-luxations-prothetiques-et-non-prothetiques.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/luxations-prothetiques-et-non-prothetiques-1600.webp</image:loc></image:image></url>
 <url><loc>https://www.drlozach.fr/en/pathologie-luxations-prothetiques-et-non-prothetiques.html</loc><lastmod>2026-12-14</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/luxations-prothetiques-et-non-prothetiques-1600.webp</image:loc></image:image></url>
 <!-- pathology-pages:end -->
-  <url><loc>https://www.drlozach.fr/prothese-hanche.html</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://www.drlozach.fr/prothese-hanche.html</loc><lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url><loc>https://www.drlozach.fr/prothese-genou.html</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://www.drlozach.fr/prothese-genou.html</loc><lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -187,7 +187,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url><loc>https://www.drlozach.fr/chirurgie-nerfs-peripheriques.html</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://www.drlozach.fr/chirurgie-nerfs-peripheriques.html</loc><lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
