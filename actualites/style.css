@@ -11,3 +11,10 @@
 .author-box p{margin:0 0 6px}
 .author-box .author-name{font-weight:600;font-size:18px}
 @media (max-width:600px){.author-box{gap:14px}.author-box img{width:64px;height:64px}}
+.reader .prose :is(h2,h3)[id]{scroll-margin-top:110px}
+.reader .article-guide{display:block;margin:28px 0;border-block:1px solid var(--line);padding:18px 0 12px}
+.article-guide strong{display:block;color:var(--muted);font:500 12px/1.5 system-ui;letter-spacing:.13em;text-transform:uppercase;margin-bottom:6px}
+.article-guide div{display:flex;flex-wrap:wrap;column-gap:22px}
+.prose .article-guide a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:16px;line-height:1.35;text-decoration:none}
+.article-guide a::before{content:"↓";color:var(--muted)}
+.prose .article-guide a:is(:hover,:focus-visible){text-decoration:underline}
