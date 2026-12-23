@@ -3,7 +3,12 @@ function HomeSections({en}) {
   // The initial HTML is replaced by React before native fragment scrolling settles.
   React.useLayoutEffect(() => {
     const id = location.hash.slice(1);
-    if (!['consultation-sete', 'specialites', 'traitements'].includes(id)) return;
+    const reveal = () => {
+      if (location.hash === '#traitements' && !en) document.getElementById('options-soins').open = true;
+    };
+    window.addEventListener('hashchange', reveal);
+    const cleanup = () => window.removeEventListener('hashchange', reveal);
+    if (!['consultation-sete', 'specialites', 'traitements'].includes(id)) return cleanup;
     let active = true;
     const align = () => {
       if (active && location.hash === '#' + id)
@@ -16,6 +21,7 @@ function HomeSections({en}) {
     document.fonts.ready.then(() => requestAnimationFrame(align));
     window.addEventListener('pageshow', align, {once:true});
     return () => {
+      cleanup();
       stop();
       window.removeEventListener('pageshow', align);
       events.forEach(type => window.removeEventListener(type, stop));
@@ -67,31 +73,38 @@ function HomeSections({en}) {
       links:[[t('Questions sur la reprise','Recovery questions'),'faq.html#theme-apres']]
     }
   ];
-  const stats = [['90 %',t('des interventions en RAAC','of procedures under ERAS')],['4 500+',t('interventions réalisées','procedures performed')],['10+',t('années d’expérience','years of experience')]];
+  const paths = [["Comprendre ma douleur", "comprendre-ma-douleur.html", "anatomy/hip-photo-400.webp"], ["Voir les interventions", "chirurgie.html", "techniques/tech-prothese-480.webp"], ["Préparer mon opération", "parcours-soins.html#preparer", "dr-bloc-800.webp"], ["Après mon opération", "parcours-soins.html#retour", "techniques/tech-raac-480.webp"]];
   return h('div',{className:'home-flow'},
+    !en ? h('section',{className:'home-wrap home-areas',id:'specialites'},
+      h('div',{className:'home-heading'},
+        title('Votre parcours','Par où','commencer ?'),more('pathologies.html','Toutes les pathologies')),
+      h('div',{className:'home-atlas home-choices'},paths.map(([name,href,file],i)=>
+        h('a',{href,key:href},image(file),h('span',{className:'mono'},'0'+(i+1)+' ↗'),h('strong',null,name)))),
+      h('nav',{className:'home-regions','aria-label':'Interventions par articulation'},
+        areas.map(([id,,name])=>h('a',{key:id,href:'chirurgie.html#'+id},name)))) :
     h('section',{className:'home-wrap home-areas',id:'specialites'},
       h('div',{className:'home-heading'},
         title(t('Spécialités','Specialties'),t('Quelle articulation','Which joint'),t('vous gêne ?','is bothering you?')),
-        en ? more('chirurgie.html','All procedures') : more('comprendre-ma-douleur.html','Comprendre ma douleur en 3D')),
+        more('chirurgie.html','All procedures')),
       h('div',{className:'home-atlas'},areas.map(([id,file,name],i)=>
         h('a',{key:id,href:'chirurgie.html#'+id},image('anatomy/'+file+'-photo.webp','',{
           width:800,height:993,sizes:'(max-width: 950px) 44vw, (max-width: 1644px) 22vw, 370px',
           srcSet:asset+'anatomy/'+file+'-photo-400.webp 400w, '+asset+'anatomy/'+file+'-photo.webp 800w'
         }),
           h('span',{className:'mono'},'0'+(i+1)),h('strong',null,name,arrow()))))),
-    h(SectionGenou),
     h('section',{className:'home-wrap home-approach'},
       h('div',{className:'home-split'},
         h('figure',null,image('dr-bloc-1200.webp',t('Dr François Lozach au bloc opératoire','Dr François Lozach in the operating theatre'))),
         h('div',null,title(t('Mon approche','My approach'),t('Le geste juste,','The right care,'),t('pas le geste de trop.','at the right time.')),
           h('p',null,t('Marcher sans douleur, reprendre le sport ou simplement monter un escalier. En consultation, je vous demande d’abord quels gestes vous manquent au quotidien.','Walking without pain, returning to sport or simply climbing stairs. In a consultation, I start by asking which everyday movements you miss.')),
           h('p',null,t('Nous examinons ensemble les options de traitement. Si une opération est indiquée, je vous explique le geste proposé et les étapes de votre récupération.','We review your options together. If surgery is appropriate, I explain the proposed procedure and what to expect during recovery.')),
-          more('parcours.html',t('Découvrir mon parcours','About my training')))),
-      h('dl',{className:'home-stats'},stats.map(([n,label])=>h('div',{key:n},h('dt',null,label),h('dd',null,n))))),
+          more('parcours.html',t('Découvrir mon parcours','About my training'))))),
     h('section',{className:'home-wrap home-care',id:'traitements'},
       h('div',{className:'home-heading'},
         title(t('Soins et interventions','Care and procedures'),t('Les options de','Your treatment'),t('traitement.','options.')),
         more('pathologies.html',t('Explorer les pathologies','Browse conditions'))),
+      h(en ? React.Fragment : 'details',en ? null : {className:'home-options',open:location.hash==='#traitements',id:'options-soins'},
+      !en && h('summary',null,'Explorer les six familles de soins'),
       h('div',{className:'care-grid'},techniques.map(({name,text,img,links})=>{
         const src = asset+'techniques/tech-'+img;
         return h('article',{key:img},
@@ -101,7 +114,7 @@ function HomeSections({en}) {
           h('h3',null,name),h('p',null,text),
           h('div',{className:'care-links'},links.map(([label,href])=>
             h('a',{key:href,href,'aria-label':name+' — '+label},label,arrow()))));
-      }))),
+      })))),
     h('aside',{className:'home-wrap home-nerve'},
       h('p',null,t('Fourmillements ou perte de sensibilité dans la jambe ou le pied ?','Tingling or numbness in your leg or foot?')),
       more(en?'pathologie-compressions-dynamiques-neurologiques-nerf-sciatique.html':'chirurgie-nerfs-peripheriques.html#nerfs',t('Comprendre les compressions nerveuses','Understanding nerve compression'))),

@@ -112,3 +112,24 @@
 .home-nerve .home-more{color:var(--ice);max-width:100%}
 .home-flow section[id]{scroll-margin-top:94px}
 .home-flow .home-place p{max-width:45ch;text-wrap:pretty;margin:18px 0}
+
+/* Accueil – parcours patient */
+.home-choices a{aspect-ratio:1.04}
+.home-choices a:after{background:linear-gradient(155deg,#051329aa,transparent 42%),linear-gradient(0deg,#031022 0%,#05132996 41%,transparent 80%)}
+.home-choices strong{font-size:clamp(23px,2.4vw,42px);line-height:1.06;text-wrap:balance;bottom:9%}
+.home-choices .mono{color:#e4fbff}
+.home-regions{display:grid;grid-template-columns:repeat(4,1fr);margin-top:20px;border-block:1px solid #253951}
+.home-regions a{padding:16px 0;text-align:center;font-size:clamp(14px,1.4vw,22px)}
+.home-regions a:hover,.home-options summary:hover{color:#65e8ff}
+.home-options summary{padding:20px 0;cursor:pointer;border-block:1px solid #253951;color:#c5e1f3;font-size:clamp(17px,2vw,24px)}
+.home-options summary::marker{color:#06d6fb}
+@media(max-width:620px){
+ .home-choices{gap:10px}
+ .home-choices a{aspect-ratio:.86}
+ .home-choices strong{font-size:clamp(17px,5vw,29px);left:6%;right:4%}
+}
+
+.home-choices a:nth-child(3) img{object-position:25% center}
+.home-choices strong{max-width:10ch}
+@media(max-width:620px){.home-choices strong{max-width:100%;text-wrap:balance}}
+@media(max-width:480px){body:has(.home-flow) .privacy-settings{position:static;margin:16px}}

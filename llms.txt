@@ -4,6 +4,10 @@
 
 Interventions présentées sur le site — prothèse totale de hanche par voie antérieure ou postérieure, mini-invasive, avec un protocole de récupération rapide ; prothèse de genou avec l'assistance du robot ROSA selon l'indication ; ambulatoire lorsque la situation le permet. Ces pages sont une information générale et ne remplacent pas une consultation.
 
+## Parcours patient
+
+- [Préparer ma consultation, mon opération et mon retour à domicile](https://www.drlozach.fr/parcours-soins.html)
+
 ## Atlas anatomiques
 
 - [Fissure du ménisque à l’IRM – Types de lésions en 3D](https://www.drlozach.fr/irm-menisque.html) — Corne postérieure, fissure radiaire, anse de seau ou extrusion ? Décryptez les mots de votre IRM du genou et préparez vos questions sur le traitement.

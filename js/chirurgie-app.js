@@ -293,7 +293,7 @@ function InterventionsHero() {
       fontFamily: 'var(--serif)',
       fontStyle: 'italic'
     }
-  }, "De la proth\xE8se \xE0 l'arthroscopie \u2014 chaque geste, expliqu\xE9.")));
+  }, "De la proth\xE8se \xE0 l'arthroscopie \u2014 chaque geste, expliqu\xE9."), React.createElement("a",{href:"/parcours-soins.html#preparer",style:{display:"inline-block",marginTop:24,color:"var(--gold)"}}, "Préparer mon opération et mon retour ↗")));
 }
 
 /* ============================================================
