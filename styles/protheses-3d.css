@@ -1,0 +1,15 @@
+.medical-article .implant-stage{margin:1.4rem 0 1rem;background:radial-gradient(ellipse at 50% 40%,#14364c,#06101e 75%);overflow:hidden;border:1px solid #224156;border-radius:20px;position:relative}
+.implant-stage .ptg-model{height:clamp(320px,44vw,470px);position:relative}
+.implant-stage .ptg-model canvas,.implant-stage .implant-backup{display:block;width:100%;height:100%;object-fit:contain}
+.implant-stage .ptg-model canvas{mask-image:linear-gradient(transparent,#000 12% 88%,transparent)}
+.implant-stage .implant-backup{position:absolute;inset:0;background:#06101e;z-index:3}
+.implant-stage.ready .implant-backup,.implant-stage:has(.pth-stage canvas) .implant-backup,.implant-stage:not(.ready) .implant-switch,.implant-stage:not(.ready) output{display:none}
+.implant-stage [data-hanche-pth]:not(.pth-stage){aspect-ratio:4/3}
+.medical-article .implant-stage .pth-legend{margin:0;padding:0;list-style:none}
+.medical-article .implant-stage .pth-legend li{margin:0;padding:0}
+.implant-switch{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;padding:12px 6px}
+.implant-switch button{cursor:pointer;background:#0d2133;border:1px solid #39627a;color:#ecf7ff;min-height:44px;padding:5px clamp(8px,2vw,20px);border-radius:24px;font:600 clamp(12px,2.7vw,15px)/1.2 system-ui}
+.implant-switch button[aria-pressed=true]{color:#041527;background:#00d4ff}
+.implant-switch button:focus-visible{outline:2px solid white;outline-offset:2px}
+.implant-stage output,.medical-article .implant-credit{display:block;color:#b9cddd;font:14px/1.5 system-ui}
+.implant-stage output{text-align:center;padding:0 16px 16px;min-height:4.5em}
