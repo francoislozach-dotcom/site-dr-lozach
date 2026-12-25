@@ -3,7 +3,7 @@ const SECTIONS = [
     "id": "hanche",
     "kind": "hip",
     "name": "Hip",
-    "tagline": "The major weight-bearing joint.",
+    "tagline": "Walking together.",
     "items": [
       {
         "name": "Total hip arthroplasty (THA)",
@@ -44,6 +44,7 @@ const SECTIONS = [
     "kind": "knee",
     "name": "Knee",
     "accroche": "The most heavily loaded joint.",
+    "tagline": "Find your rhythm.",
     "items": [
       {
         "name": "Total knee arthroplasty (TKA)",
@@ -140,6 +141,7 @@ const SECTIONS = [
     "kind": "ankle",
     "name": "Ankle",
     "accroche": "Stability with every step.",
+    "tagline": "The freedom to run.",
     "items": [
       {
         "name": "Ankle ligament reconstruction",
@@ -188,6 +190,7 @@ const SECTIONS = [
     "kind": "foot",
     "name": "Foot",
     "accroche": "Where everything starts — and bears.",
+    "tagline": "Simple pleasures.",
     "items": [
       {
         "name": "Hallux valgus surgery",
@@ -364,7 +367,7 @@ function SectionHeader({
       paddingTop: 100,
       paddingBottom: 40
     }
-  }, section.id === "traumatologie" ? React.createElement("div", {className:"anatomy-background","data-model":"trauma","aria-hidden":"true"}, React.createElement("div",{className:"canvas-wrap"},React.createElement("div",{className:"canvas-fallback"},React.createElement("img",{src:"/assets/anatomy/trauma-photo.webp",alt:"",loading:"lazy",width:800,height:1000})))) : null, film ? React.createElement(JointFilm,{region:section.id}) : null, /*#__PURE__*/React.createElement("div", {
+  }, section.id === "traumatologie" ? React.createElement("div", {className:"anatomy-background","data-model":"trauma","aria-hidden":"true"}, React.createElement("div",{className:"canvas-wrap"},React.createElement("div",{className:"canvas-fallback"},React.createElement("img",{src:"/assets/anatomy/trauma-photo.webp",alt:"",loading:"lazy",width:800,height:1000})))) : null, film ? React.createElement(JointFilm,{region:section.id, movement:true}) : null, /*#__PURE__*/React.createElement("div", {
     className: film ? "container ha-surgery" : "container",
     style: {
       position: 'relative',

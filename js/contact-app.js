@@ -1,4 +1,3 @@
-const guideMarkup=document.getElementById('avant-visite').innerHTML;function guideScroll(node){if(node && location.hash==='#avant-visite')requestAnimationFrame(()=>node.scrollIntoView({behavior:'instant'}))}
 /* Vidéo d'ambiance « consultation » : 3 plans en boucle, discrète, bords fondus dans la page.
    Lue seulement quand elle est visible ; image fixe si l'utilisateur limite les animations. */
 function ConsultVideo() {
@@ -225,6 +224,6 @@ function App() {
   }, React.createElement("img", {
     loading: "lazy", decoding: "async", src: "assets/cabinet-sete.jpg", width: 2793, height: 1126,
     alt: "Vue panoramique de Sète et de son port", className: "cab-img"
-  }), React.createElement("figcaption", { className:"mono" }, "Sète · Le port et le mont Saint-Clair"))))), React.createElement(SeteAccess, {en:false}), React.createElement('section',{id:'avant-visite',className:'guide-focus',dangerouslySetInnerHTML:{__html:guideMarkup},ref:guideScroll}), React.createElement(ConsultationChecklist, null)), /*#__PURE__*/React.createElement(Footer, null));
+  }), React.createElement("figcaption", { className:"mono" }, "Sète · Le port et le mont Saint-Clair"))))), React.createElement(SeteAccess, {en:false}), React.createElement(ConsultationChecklist, null)), /*#__PURE__*/React.createElement(Footer, null));
 }
 ReactDOM.createRoot(document.getElementById('app')).render(/*#__PURE__*/React.createElement(App, null));

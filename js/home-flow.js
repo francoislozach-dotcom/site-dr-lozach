@@ -73,7 +73,7 @@ function HomeSections({en}) {
       links:[[t('Questions sur la reprise','Recovery questions'),'faq.html#theme-apres']]
     }
   ];
-  const paths = [["Comprendre ma douleur", "comprendre-ma-douleur.html", "anatomy/hip-photo-400.webp"], ["Voir les interventions", "chirurgie.html", "techniques/tech-prothese-480.webp"], ["Préparer mon opération", "parcours-soins.html#preparer", "dr-bloc-800.webp"], ["Après mon opération", "parcours-soins.html#retour", "techniques/tech-raac-480.webp"]];
+  const paths = [["Comprendre ma douleur", "comprendre-ma-douleur.html", "anatomy/hip-photo-400.webp"], ["Voir les interventions", "chirurgie.html", "dr-bloc-2.webp"], ["Préparer mon opération", "parcours-soins.html#preparer", "consultation-poster.jpg"], ["Après mon opération", "parcours-soins.html#retour", "mouvement-pied.webp"]];
   return h('div',{className:'home-flow'},
     !en ? h('section',{className:'home-wrap home-areas',id:'specialites'},
       h('div',{className:'home-heading'},

@@ -242,7 +242,5 @@ Interventions présentées sur le site — prothèse totale de hanche par voie a
 
 ## Guides pratiques / Patient guides
 
-- [Deuxième avis avant une prothèse de hanche ou du genou](https://www.drlozach.fr/deuxieme-avis-prothese.html)
-- [Second opinion before hip or knee replacement](https://www.drlozach.fr/en/second-opinion-joint-replacement.html)
 - [Course et football après reconstruction du LCA par DT4](https://www.drlozach.fr/retour-sport-lca.html)
 - [Running and football after ACL reconstruction with DT4](https://www.drlozach.fr/en/return-to-sport-acl.html)

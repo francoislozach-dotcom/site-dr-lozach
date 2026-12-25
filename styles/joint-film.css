@@ -34,3 +34,64 @@ section.ha-region{padding:0!important}
  .joint-film button{bottom:4px;right:9px}
  body:has(.ha-region) .privacy-settings{position:static;margin:16px}
 }
+
+/* Anatomy captions stay inside each film, above the controls. */
+.joint-film.anatomy-film::before,
+.ha-region:has(.ha-surgery) .joint-film.movement-film::before {
+  content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+  background:linear-gradient(90deg,#021225e8,rgba(2,18,37,.67) 24%,transparent 49%);
+}
+.joint-film .anatomy-caption,
+.ha-region .movement-film + .ha-surgery {
+  color:white; position:absolute!important; z-index:2;
+  margin:0; padding:0; width:31%; max-width:none;
+  inset:0 auto 0 5%; display:flex; flex-direction:column; justify-content:center;
+  text-shadow:0 2px 14px #02102366; pointer-events:none;
+}
+.joint-film .anatomy-caption,
+.ha-region .movement-film + .ha-surgery .display {
+  font:400 clamp(34px,6.6vw,112px)/1.04 var(--serif);
+  color:white; letter-spacing:-.04em;
+}
+.joint-film .anatomy-caption em,
+.ha-region .movement-film + .ha-surgery .italic {
+  display:block; font-size:clamp(16px,2.7vw,46px);
+  font-weight:400; font-style:italic; letter-spacing:-.015em; line-height:1.13;
+  margin-top:clamp(6px,1vw,16px); color:#f2d69f!important; text-wrap:balance;
+}
+.film-note {
+  position:absolute; z-index:2; left:5%; bottom:16px;
+  color:#fff; font:500 13px/1.35 var(--sans); text-shadow:0 1px 5px #000;
+}
+.ha-region:is(#hanche,#genou,#cheville,#pied) > .movement-film {aspect-ratio:16/9}
+.ha-region:has(.ha-surgery) .joint-film.movement-film::before {
+  background:linear-gradient(var(--shade-direction,90deg),rgba(3,22,44,.84),rgba(4,27,51,.58) 24%,transparent 49%),rgba(9,53,97,.13);
+}
+#genou .movement-film {--shade-direction:270deg}
+.ha-region .movement-film + .ha-surgery {
+  inset:0 auto 0 4%; width:28%; text-align:left; align-items:flex-start;
+}
+#genou .movement-film + .ha-surgery {
+  inset:0 4% 0 auto; width:28%; text-align:right; align-items:flex-end;
+}
+.ha-region .movement-film + .ha-surgery .display {
+  margin:0; padding:0 0 .08em; max-width:100%; overflow:visible;
+}
+.ha-region .movement-film + .ha-surgery .eyebrow {display:none}
+@media(max-width:700px){
+  .joint-film .anatomy-caption {left:4%;width:35%;bottom:18px;font-size:8.1vw}
+  .joint-film .anatomy-caption em {font-size:clamp(14px,3.8vw,22px)}
+  .film-note {font-size:10px;left:4%;bottom:12px}
+  .ha-region .movement-film + .ha-surgery .display {font-size:8vw}
+  .ha-region .movement-film + .ha-surgery .italic {font-size:clamp(14px,3.85vw,23px)}
+  .ha-region .movement-film + .ha-surgery {bottom:20px;width:29%}
+}
+
+.ha-region .movement-film + .ha-surgery {box-sizing:border-box}
+.ha-region .movement-film + .ha-surgery .line-mask > span {transform:none}
+.ha-region .movement-film + .ha-surgery .italic {padding-inline-end:.08em}
+#cheville .movement-film + .ha-surgery {bottom:30%}
+@media(max-width:700px){
+  #genou .movement-film + .ha-surgery {bottom:20px}
+  #cheville .movement-film + .ha-surgery {bottom:32%;width:30%}
+}

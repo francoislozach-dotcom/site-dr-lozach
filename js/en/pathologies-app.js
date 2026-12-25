@@ -5,6 +5,7 @@ const PATHO = [{
   name: 'Hip conditions',
   regionKey: 'Hip',
   tagline: '',
+  filmCaption: 'The major weight-bearing joint.',
   intro: 'The hip bears the full weight of the body. When it deteriorates, treatment aims to relieve pain and improve mobility.',
   items: ['Hip osteoarthritis', 'Femoro-acetabular impingement (FAI)', 'Avascular necrosis of the femoral head', 'Labral tears', 'Gluteus medius tendinopathy', 'Iliopsoas tendinopathy', 'Dynamic neurological compression (sciatic nerve)']
 }, {
@@ -14,24 +15,27 @@ const PATHO = [{
   name: 'Knee conditions',
   regionKey: 'Knee',
   tagline: '',
+  filmCaption: 'The hinge between thigh and leg.',
   intro: 'The knee bears cumulative stress: pivoting, loading, instability. From sports sprains to arthritis, every condition has its tailored solution.',
   items: ['Knee osteoarthritis', 'Anterior cruciate ligament (ACL) tear', 'Posterior cruciate ligament (PCL) tear', 'Meniscal tears', 'Focal cartilage lesions', 'Patellar instability', 'Deformities (genu varum / genu valgum)']
 }, {
   id: 'cheville',
   kind: 'foot',
   num: '03',
-  name: 'Ankle surgery',
+  name: 'Ankle conditions',
   regionKey: 'Ankle',
   tagline: '',
+  filmCaption: 'Stability with every step.',
   intro: 'The ankle absorbs impact and transmits propulsion. Tendinopathy, impingement, instability — each lesion has its precise management.',
   items: ['Achilles tendinopathy', 'Chronic ankle instability', 'Osteochondral lesion of the talar dome', 'Anterior and posterior ankle impingement']
 }, {
   id: 'pied',
   kind: 'foot',
   num: '04',
-  name: 'Foot surgery',
+  name: 'Foot conditions',
   regionKey: 'Foot',
   tagline: '',
+  filmCaption: 'From support to push-off.',
   intro: 'The foot is a finely tuned mechanism. Treatment aims to improve weight-bearing, reduce pain and make walking easier.',
   items: ['Hallux valgus', 'Hammer toes / claw toes', 'Morton\'s neuroma', 'Metatarsalgia', 'Midfoot osteoarthritis']
 }, {
@@ -125,7 +129,7 @@ function PathoCard({
       overflow: 'hidden',
       borderTop: '1px solid var(--line)'
     }
-  }, jointNames[s.id] ? React.createElement(JointFilm,{region:s.id}) : null, /*#__PURE__*/React.createElement("div", {
+  }, jointNames[s.id] ? React.createElement(JointFilm,{region:s.id, caption:s.filmCaption}) : null, /*#__PURE__*/React.createElement("div", {
     className: "container",
     style: {
       position: 'relative',

@@ -5,6 +5,7 @@ const PATHO = [{
   name: 'Pathologies de la hanche',
   regionKey: 'Hanche',
   tagline: '',
+  filmCaption: 'La grande articulation porteuse.',
   intro: 'La hanche supporte l\'ensemble du poids du corps. Quand elle se dégrade, la prise en charge vise à soulager la douleur et à améliorer la mobilité.',
   items: ['Coxarthrose', 'Conflit fémoro-acétabulaire (CFA)', 'Ostéonécrose de la tête fémorale', 'Lésions du labrum', 'Tendinopathies du moyen fessier', 'Tendinopathies du psoas', 'Compressions dynamiques neurologiques (nerf sciatique)']
 }, {
@@ -14,24 +15,27 @@ const PATHO = [{
   name: 'Pathologies du genou',
   regionKey: 'Genou',
   tagline: '',
+  filmCaption: 'La charnière entre la cuisse et la jambe.',
   intro: 'Le genou cumule les contraintes : pivot, charge, instabilité. De l\'entorse sportive à l\'arthrose, chaque pathologie a sa solution adaptée.',
   items: ['Gonarthrose', 'Lésion du ligament croisé antérieur (LCA)', 'Lésion du ligament croisé postérieur (LCP)', 'Lésions méniscales', 'Lésions cartilagineuses focales', 'Instabilité rotulienne', 'Déformations (genu varum / genu valgum)']
 }, {
   id: 'cheville',
   kind: 'foot',
   num: '03',
-  name: 'Chirurgies de la cheville',
+  name: 'Pathologies de la cheville',
   regionKey: 'Cheville',
   tagline: '',
+  filmCaption: 'La stabilité à chaque pas.',
   intro: 'La cheville absorbe les chocs et transmet la propulsion. Tendinopathies, conflits, instabilité — chaque lésion a sa prise en charge précise.',
   items: ['Tendinopathies du tendon d\'Achille', 'Instabilité chronique de cheville', 'Lésion ostéochondrale du dôme talien', 'Conflits antérieur et postérieur de la cheville']
 }, {
   id: 'pied',
   kind: 'foot',
   num: '04',
-  name: 'Chirurgie du pied',
+  name: 'Pathologies du pied',
   regionKey: 'Pied',
   tagline: '',
+  filmCaption: 'De l’appui à la propulsion.',
   intro: 'Le pied est une mécanique fine. La prise en charge vise à améliorer l\'appui, à réduire la douleur et à faciliter la marche.',
   items: ['Hallux valgus', 'Orteils en griffe / en marteau', 'Névrome de Morton', 'Métatarsalgies', 'Arthrose du médio-pied']
 }, {
@@ -129,7 +133,7 @@ function PathoCard({
       overflow: 'hidden',
       borderTop: '1px solid var(--line)'
     }
-  }, jointNames[s.id] ? React.createElement(JointFilm,{region:s.id}) : null, /*#__PURE__*/React.createElement("div", {
+  }, jointNames[s.id] ? React.createElement(JointFilm,{region:s.id, caption:s.filmCaption}) : null, /*#__PURE__*/React.createElement("div", {
     className: "container",
     style: {
       position: 'relative',

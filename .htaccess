@@ -20,6 +20,9 @@ ErrorDocument 404 /404.html
 
   RewriteRule ^autocart\.html$ https://www.drlozach.fr/greffe-cartilagineuse.html [R=301,L]
   RewriteRule ^en/autocart\.html$ https://www.drlozach.fr/en/greffe-cartilagineuse.html [R=301,L]
+  # Guides suspendus temporairement
+  RewriteRule ^deuxieme-avis-prothese\.html$ /contact.html [R=302,L]
+  RewriteRule ^en/second-opinion-joint-replacement\.html$ /en/contact.html [R=302,L]
   # Ancien lien relatif du bandeau cookies (404 Search Console, 17/12/2026)
   RewriteRule ^actualites/confidentialite\.html$ https://www.drlozach.fr/confidentialite.html [R=301,L]
   # Bloquer les copies de travail et anciens fichiers restant sur le serveur.

@@ -395,7 +395,34 @@ function App() {
     style: {
       color: 'var(--gold)'
     }
-  }, "au service du geste."))), /*#__PURE__*/React.createElement("div", {
+  }, "au service du geste."))), /*#__PURE__*/React.createElement(PortraitBloc, null))), /*#__PURE__*/React.createElement("style", null, `
+            @media (max-width: 900px) { .parcours-hero-grid { grid-template-columns: 1fr !important; } }
+            @media (max-width: 900px) { .parcours-section-grid { grid-template-columns: 1fr !important; gap: 32px !important; } }
+          `)), /*#__PURE__*/React.createElement("section", {
+    style: {
+      background: 'var(--bg-deep)',
+      borderTop: '1px solid var(--line)'
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'grid',
+      gridTemplateColumns: '1fr 1.4fr',
+      gap: 80
+    },
+    className: "parcours-section-grid"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
+    className: "eyebrow gold reveal"
+  }, "\u25CD Biographie"), /*#__PURE__*/React.createElement(Heading, {
+    className: "display",
+    tag: "h2"
+  }, /*#__PURE__*/React.createElement("span", null, "De Montpellier"), /*#__PURE__*/React.createElement("br", null), /*#__PURE__*/React.createElement("span", {
+    className: "italic",
+    style: {
+      color: 'var(--gold)'
+    }
+  }, "\xE0 S\xE8te.")), React.createElement("div", {
     className: "reveal portrait-fuse",
     style: {
       position: 'relative',
@@ -452,34 +479,7 @@ function App() {
       background: 'var(--gold)',
       marginBottom: 6
     }
-  }), "DR FRAN\xC7OIS LOZACH")))), /*#__PURE__*/React.createElement("style", null, `
-            @media (max-width: 900px) { .parcours-hero-grid { grid-template-columns: 1fr !important; } }
-            @media (max-width: 900px) { .parcours-section-grid { grid-template-columns: 1fr !important; gap: 32px !important; } }
-          `)), /*#__PURE__*/React.createElement("section", {
-    style: {
-      background: 'var(--bg-deep)',
-      borderTop: '1px solid var(--line)'
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "container"
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'grid',
-      gridTemplateColumns: '1fr 1.4fr',
-      gap: 80
-    },
-    className: "parcours-section-grid"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    className: "eyebrow gold reveal"
-  }, "\u25CD Biographie"), /*#__PURE__*/React.createElement(Heading, {
-    className: "display",
-    tag: "h2"
-  }, /*#__PURE__*/React.createElement("span", null, "De Montpellier"), /*#__PURE__*/React.createElement("br", null), /*#__PURE__*/React.createElement("span", {
-    className: "italic",
-    style: {
-      color: 'var(--gold)'
-    }
-  }, "\xE0 S\xE8te."))), /*#__PURE__*/React.createElement("div", {
+  }), "DR FRAN\xC7OIS LOZACH"))), /*#__PURE__*/React.createElement("div", {
     className: "reveal",
     style: {
       display: 'flex',

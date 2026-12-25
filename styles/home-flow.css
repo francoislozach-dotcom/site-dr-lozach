@@ -129,7 +129,8 @@
  .home-choices strong{font-size:clamp(17px,5vw,29px);left:6%;right:4%}
 }
 
-.home-choices a:nth-child(3) img{object-position:25% center}
+.home-choices a:nth-child(3) img{object-position:48% center}
+.home-choices a:nth-child(4) img{object-position:65% center}
 .home-choices strong{max-width:10ch}
 @media(max-width:620px){.home-choices strong{max-width:100%;text-wrap:balance}}
 @media(max-width:480px){body:has(.home-flow) .privacy-settings{position:static;margin:16px}}
