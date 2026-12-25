@@ -20,6 +20,6 @@ function SeteAccess({en}) {
       place(t('Consultations','Appointments'),'Pôle Santé Thau',office,t('Itinéraire vers le cabinet','Directions to the practice')),
       place(t('Interventions','Surgery'),'Polyclinique Sainte-Thérèse','6 quai du Mas Coulet',t('Itinéraire vers la clinique','Directions to the hospital'))),
     h('p',null,t('Avant de partir, vérifiez le lieu indiqué sur votre convocation.','Check the location on your appointment letter before you travel.')),
-    h('div',{className:'origins'},h('h3',null,t('Venir au cabinet depuis Montpellier ou le bassin de Thau','Getting to the practice from Montpellier or the Thau lagoon area')),
-      ['Montpellier','Frontignan','Balaruc-les-Bains','Mèze'].map(city => route(city,office,city))));
+    h('div',{className:'origins'},h('h3',null,t('Itinéraires vers le cabinet à Sète','Directions to the practice in Sète')),
+      ['Montpellier','Frontignan','Balaruc-les-Bains','Mèze','Marseillan 34340','Béziers'].map(city => route(city,office,city))));
 }

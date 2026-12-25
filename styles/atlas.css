@@ -1,7 +1,7 @@
 body{background:#06101e;color:#eef6ff}
 .atlas{--ice:#a6f0ff;--rule:#b6dcf530;width:min(90%,1320px);margin:auto}
 .atlas a,.atlas em,.atlas .mono{color:var(--ice)}
-.atlas a:hover{text-decoration:underline;text-underline-offset:.25em}
+.atlas a[rel="author"],.atlas a:hover{text-decoration:underline;text-underline-offset:.25em}
 .atlas :focus-visible{outline:2px solid #8ceafc;outline-offset:4px}
 .atlas .crumb{display:flex;flex-wrap:wrap;gap:12px;padding:24px 0;font-size:15px}
 .atlas .intro{display:grid;grid-template-columns:1.04fr 1fr;gap:5%;align-items:center;padding:30px 0 64px}

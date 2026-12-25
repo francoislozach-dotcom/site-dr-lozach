@@ -60,7 +60,7 @@
  body,html,.care-guide{background:white!important;color:#111!important;margin:0;padding:0}
  .care-guide *{color:#111!important;background:white!important;font:11pt/1.3 Arial!important;box-shadow:none!important}
  .care-guide h1,.care-guide h2{font:bold 16pt/1.3 Arial!important;margin:10px 0}
- body>*:not(main),.care-guide .guide-nav,.care-guide .guide-hero figure,.care-guide .print-care,.care-guide .caps svg,.care-guide .full-index,.care-guide .viewpoint,.care-guide .care-tools,.care-guide .caps a:after,.pilot>section:not(#etapes,#urgence),.pilot>aside,.pilot>footer,.pilot>.care-alert{display:none!important}
+ body>*:not(main),.care-guide .guide-nav,.care-guide .guide-hero figure,.care-guide .print-care,.care-guide .caps svg,.care-guide .full-index,.care-guide .viewpoint,.care-guide .care-tools,.care-guide .caps a:after,.pilot:not(.fiche)>section:not(#etapes,#urgence),.pilot>aside,.pilot>footer,.pilot>.care-alert{display:none!important}
  .care-guide .guide-hero{display:block;margin:0}
  .care-guide .caps{grid-template-columns:repeat(4,1fr);gap:4px}
  .care-guide .caps a{padding:6px}

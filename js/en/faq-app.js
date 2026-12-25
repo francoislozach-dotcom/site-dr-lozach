@@ -1,3 +1,4 @@
+const guideMarkup=document.getElementById('honoraires').innerHTML;function guideScroll(node){if(node && location.hash==='#honoraires')requestAnimationFrame(()=>node.scrollIntoView({behavior:'instant'}))}
 const THEMES = [
   {
     "id": "consultation",
@@ -301,7 +302,7 @@ function App() {
   }), /*#__PURE__*/React.createElement("main", null, /*#__PURE__*/React.createElement(FaqHero, {
     filter: filter,
     setFilter: setFilter
-  }), THEMES.map((t, i) => /*#__PURE__*/React.createElement(FaqTheme, {
+  }), React.createElement('section',{id:'honoraires',className:'guide-focus',dangerouslySetInnerHTML:{__html:guideMarkup},ref:guideScroll}), THEMES.map((t, i) => /*#__PURE__*/React.createElement(FaqTheme, {
     key: t.id,
     theme: t,
     index: i,

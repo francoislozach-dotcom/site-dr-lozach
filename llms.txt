@@ -6,6 +6,10 @@ Interventions présentées sur le site — prothèse totale de hanche par voie a
 
 ## Parcours patient
 
+- [Pathologies par articulation](https://www.drlozach.fr/pathologies.html)
+- [Conditions by joint](https://www.drlozach.fr/en/pathologies.html)
+- [Operations and recovery](https://www.drlozach.fr/en/chirurgie.html)
+
 - [Préparer ma consultation, mon opération et mon retour à domicile](https://www.drlozach.fr/parcours-soins.html)
 
 ## Atlas anatomiques
@@ -36,35 +40,35 @@ Interventions présentées sur le site — prothèse totale de hanche par voie a
 
 ## Fiches pathologies
 
-- [Arthrose du médio-pied](https://www.drlozach.fr/pathologie-arthrose-du-medio-pied.html): Arthrose du médio-pied (milieu du pied) : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
+- [Arthrose du médio-pied](https://www.drlozach.fr/pathologie-arthrose-du-medio-pied.html): Douleur au milieu du pied à la marche. Comprendre l’arthrose du Lisfranc, les adaptations du chaussage et les indications d’arthrodèse.
 - [Compressions nerveuses dynamiques.](https://www.drlozach.fr/pathologie-compressions-dynamiques-neurologiques-nerf-sciatique.html): Sciatique, saphène, SPE, nerfs tibial et fibulaires : comprendre les compressions nerveuses, leurs symptômes, le bilan et la neurolyse ciblée à Sète.
-- [Conflit fémoro-acétabulaire (CFA)](https://www.drlozach.fr/pathologie-conflit-femoro-acetabulaire-cfa.html): Conflit fémoro-acétabulaire, ou conflit de hanche : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Conflits antérieur et postérieur de la cheville](https://www.drlozach.fr/pathologie-conflits-anterieur-et-posterieur-de-la-cheville.html): Conflit antérieur ou postérieur de la cheville : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Coxarthrose (arthrose de la hanche)](https://www.drlozach.fr/pathologie-coxarthrose.html): Coxarthrose, l’arthrose de la hanche : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Genu varum et genu valgum (jambes arquées, genoux en X)](https://www.drlozach.fr/pathologie-deformations-genu-varum-genu-valgum.html): Genu varum (jambes arquées) et genu valgum (genoux en X) : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Entorses bénignes de la cheville](https://www.drlozach.fr/pathologie-entorses-benignes-de-la-cheville.html): Entorse bénigne de la cheville : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Entorses graves de la cheville](https://www.drlozach.fr/pathologie-entorses-graves-de-la-cheville.html): Entorse grave de la cheville, avec rupture des ligaments : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Fractures du membre inférieur](https://www.drlozach.fr/pathologie-fractures-du-membre-inferieur.html): Fractures du membre inférieur (fémur, tibia, cheville, pied) : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Gonarthrose (arthrose du genou)](https://www.drlozach.fr/pathologie-gonarthrose.html): Gonarthrose, l’arthrose du genou : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Hallux valgus (oignon du pied)](https://www.drlozach.fr/pathologie-hallux-valgus.html): Hallux valgus, ou oignon du pied : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Instabilité chronique de cheville (entorses à répétition)](https://www.drlozach.fr/pathologie-instabilite-chronique-de-cheville.html): Instabilité chronique de cheville, les entorses à répétition : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Instabilité rotulienne (luxation de la rotule)](https://www.drlozach.fr/pathologie-instabilite-rotulienne.html): Instabilité rotulienne et luxation de la rotule : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Lésion du ligament croisé antérieur (LCA)](https://www.drlozach.fr/pathologie-lesion-du-ligament-croise-anterieur-lca.html): Rupture du ligament croisé antérieur (LCA) du genou : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Lésion du ligament croisé postérieur (LCP)](https://www.drlozach.fr/pathologie-lesion-du-ligament-croise-posterieur-lcp.html): Rupture du ligament croisé postérieur (LCP) du genou : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Lésion ostéochondrale du dôme talien (cartilage de la cheville)](https://www.drlozach.fr/pathologie-lesion-osteochondrale-du-dome-talien.html): Lésion ostéochondrale du talus (cartilage de la cheville) : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Lésions cartilagineuses focales (lésion localisée du cartilage)](https://www.drlozach.fr/pathologie-lesions-cartilagineuses-focales.html): Lésion localisée du cartilage du genou : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Lésions du labrum de la hanche](https://www.drlozach.fr/pathologie-lesions-du-labrum.html): Lésion du labrum, le bourrelet de la hanche : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Lésions ligamentaires aiguës du genou (entorse du genou)](https://www.drlozach.fr/pathologie-lesions-ligamentaires-aigues-du-genou.html): Entorse du genou et lésions aiguës des ligaments : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Lésions méniscales (fissure ou déchirure du ménisque)](https://www.drlozach.fr/pathologie-lesions-meniscales.html): Lésion du ménisque : fissure, déchirure, languette : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Luxations (prothétiques et non prothétiques)](https://www.drlozach.fr/pathologie-luxations-prothetiques-et-non-prothetiques.html): Luxation d’une articulation ou d’une prothèse : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Métatarsalgies (douleur sous l’avant-pied)](https://www.drlozach.fr/pathologie-metatarsalgies.html): Métatarsalgies, les douleurs sous l’avant-pied : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Névrome de Morton](https://www.drlozach.fr/pathologie-nevrome-de-morton.html): Névrome de Morton, nerf comprimé entre deux orteils : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Orteils en griffe ou en marteau](https://www.drlozach.fr/pathologie-orteils-en-griffe-en-marteau.html): Orteils en griffe ou en marteau : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
-- [Ostéonécrose de la tête fémorale](https://www.drlozach.fr/pathologie-osteonecrose-de-la-tete-femorale.html): Ostéonécrose de la tête fémorale, ou nécrose de la hanche : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Ruptures tendineuses (tendon d'Achille, rotulien, quadricipital)](https://www.drlozach.fr/pathologie-ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital.html): Rupture du tendon d’Achille, du tendon rotulien ou quadricipital : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Tendinopathies du moyen fessier (tendinite sur le côté de la hanche)](https://www.drlozach.fr/pathologie-tendinopathies-du-moyen-fessier.html): Tendinite du moyen fessier, douleur sur le côté de la hanche : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Tendinopathies du psoas (tendinite à l’avant de la hanche)](https://www.drlozach.fr/pathologie-tendinopathies-du-psoas.html): Tendinopathie (tendinite) du psoas, douleur à l’avant de la hanche : symptômes, évolution et traitements. Par le Dr Lozach, chirurgien orthopédiste à Sète.
-- [Tendinopathies du tendon d’Achille (tendinite)](https://www.drlozach.fr/pathologie-tendinopathies-du-tendon-d-achille.html): Tendinopathie (tendinite) du tendon d’Achille : comprendre, symptômes, évolution et traitements. Information du Dr François Lozach, chirurgien orthopédiste à Sète.
+- [Conflit fémoro-acétabulaire (CFA)](https://www.drlozach.fr/pathologie-conflit-femoro-acetabulaire-cfa.html): Douleur de hanche en flexion ou en position assise ? Comprendre le conflit fémoro-acétabulaire, le rôle du labrum et les possibilités de traitement.
+- [Conflits antérieur et postérieur de la cheville](https://www.drlozach.fr/pathologie-conflits-anterieur-et-posterieur-de-la-cheville.html): Douleur devant la cheville en flexion ou derrière sur la pointe du pied. Distinguer les conflits antérieur et postérieur et comprendre l’arthroscopie.
+- [Coxarthrose (arthrose de la hanche)](https://www.drlozach.fr/pathologie-coxarthrose.html): Douleur de l’aine et raideur à la marche. Quels traitements envisager pour une arthrose de hanche et quand discuter d’une prothèse à Sète ?
+- [Genu varum et genu valgum (jambes arquées, genoux en X)](https://www.drlozach.fr/pathologie-deformations-genu-varum-genu-valgum.html): Jambes arquées ou genoux en X. Comment le genu varum et le genu valgum modifient-ils les appuis et quand discuter d’une correction de l’axe ?
+- [Entorses bénignes de la cheville](https://www.drlozach.fr/pathologie-entorses-benignes-de-la-cheville.html): Cheville gonflée après une torsion. Quels signes évoquent une entorse bénigne et comment retrouver une marche stable avant la reprise sportive ?
+- [Entorses graves de la cheville](https://www.drlozach.fr/pathologie-entorses-graves-de-la-cheville.html): Entorse grave avec rupture ligamentaire. Comprendre la protection de la cheville, la rééducation et la surveillance d’une instabilité persistante.
+- [Fractures du membre inférieur](https://www.drlozach.fr/pathologie-fractures-du-membre-inferieur.html): Fractures du fémur, du tibia ou de la cheville. Comprendre la réduction, la fixation par vis, plaque ou clou et les conditions de reprise de l’appui.
+- [Gonarthrose (arthrose du genou)](https://www.drlozach.fr/pathologie-gonarthrose.html): Arthrose du genou à Sète. Quel rôle pour la rééducation et les infiltrations ? Quand discuter d’une ostéotomie ou d’une prothèse partielle ou totale ?
+- [Hallux valgus (oignon du pied)](https://www.drlozach.fr/pathologie-hallux-valgus.html): Hallux valgus douloureux dans les chaussures. Comment soulager l’avant-pied et quand envisager une correction chirurgicale du gros orteil ?
+- [Instabilité chronique de cheville (entorses à répétition)](https://www.drlozach.fr/pathologie-instabilite-chronique-de-cheville.html): Entorses à répétition et cheville qui lâche. Quel rôle pour la rééducation et quand discuter d’une ligamentoplastie latérale de cheville à Sète ?
+- [Instabilité rotulienne (luxation de la rotule)](https://www.drlozach.fr/pathologie-instabilite-rotulienne.html): Pourquoi la rotule se déboîte-t-elle ? Bilan de l’instabilité rotulienne, rééducation et place de la reconstruction du MPFL en cas de récidive.
+- [Lésion du ligament croisé antérieur (LCA)](https://www.drlozach.fr/pathologie-lesion-du-ligament-croise-anterieur-lca.html): Rupture du LCA et genou qui se dérobe. Dans quels cas la rééducation suffit-elle et quand envisager une ligamentoplastie du genou à Sète ?
+- [Lésion du ligament croisé postérieur (LCP)](https://www.drlozach.fr/pathologie-lesion-du-ligament-croise-posterieur-lcp.html): Lésion du ligament croisé postérieur après un choc sur le tibia. Comprendre l’instabilité du genou et les indications de rééducation ou de reconstruction.
+- [Lésion ostéochondrale du dôme talien (cartilage de la cheville)](https://www.drlozach.fr/pathologie-lesion-osteochondrale-du-dome-talien.html): Douleur profonde de cheville après une entorse. Comprendre une lésion du cartilage et de l’os du talus et les options de traitement.
+- [Lésions cartilagineuses focales (lésion localisée du cartilage)](https://www.drlozach.fr/pathologie-lesions-cartilagineuses-focales.html): Lésion localisée du cartilage du genou. Comprendre la différence avec l’arthrose et les situations où une greffe de cartilage peut être discutée.
+- [Lésions du labrum de la hanche](https://www.drlozach.fr/pathologie-lesions-du-labrum.html): Une lésion du labrum peut-elle expliquer une douleur dans l’aine ? Comprendre le rôle du bourrelet de la hanche et les traitements possibles.
+- [Lésions ligamentaires aiguës du genou (entorse du genou)](https://www.drlozach.fr/pathologie-lesions-ligamentaires-aigues-du-genou.html): Entorse du genou après un traumatisme. Comprendre le rôle des ligaments croisés et collatéraux et les indications de réparation ou de reconstruction.
+- [Lésions méniscales (fissure ou déchirure du ménisque)](https://www.drlozach.fr/pathologie-lesions-meniscales.html): Fissure du ménisque, douleur ou blocage du genou. Quand envisager la rééducation, une suture méniscale ou une méniscectomie partielle ?
+- [Luxations (prothétiques et non prothétiques)](https://www.drlozach.fr/pathologie-luxations-prothetiques-et-non-prothetiques.html): Luxation de hanche ou du genou, avec ou sans prothèse. Pourquoi la réduction est-elle urgente et comment évaluer la stabilité après le geste ?
+- [Métatarsalgies (douleur sous l’avant-pied)](https://www.drlozach.fr/pathologie-metatarsalgies.html): Douleur sous les têtes métatarsiennes à la marche. Comprendre les surcharges de l’avant-pied, les semelles et la place de l’ostéotomie percutanée.
+- [Névrome de Morton](https://www.drlozach.fr/pathologie-nevrome-de-morton.html): Brûlures sous l’avant-pied et décharges dans les orteils. Reconnaître un névrome de Morton et comprendre les traitements avant une éventuelle opération.
+- [Orteils en griffe ou en marteau](https://www.drlozach.fr/pathologie-orteils-en-griffe-en-marteau.html): Comment distinguer un orteil en griffe souple d’une griffe fixée ? Comprendre le rôle du chaussage et les différentes corrections possibles.
+- [Ostéonécrose de la tête fémorale](https://www.drlozach.fr/pathologie-osteonecrose-de-la-tete-femorale.html): Ostéonécrose de la tête fémorale. Comprendre les stades de la maladie et la différence entre un forage pour préserver la hanche et une prothèse.
+- [Ruptures tendineuses (tendon d'Achille, rotulien, quadricipital)](https://www.drlozach.fr/pathologie-ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital.html): Rupture du tendon d’Achille, rotulien ou quadricipital. Quels signes orientent le diagnostic et comment s’organisent la réparation et la rééducation ?
+- [Tendinopathies du moyen fessier (tendinite sur le côté de la hanche)](https://www.drlozach.fr/pathologie-tendinopathies-du-moyen-fessier.html): Douleur sur le côté de la hanche en marchant ou en position couchée ? Reconnaître la tendinopathie du moyen fessier et comprendre la rééducation.
+- [Tendinopathies du psoas (tendinite à l’avant de la hanche)](https://www.drlozach.fr/pathologie-tendinopathies-du-psoas.html): Douleur à l’avant de la hanche en levant la jambe. Comment reconnaître une tendinopathie du psoas et quelles prises en charge envisager ?
+- [Tendinopathies du tendon d’Achille (tendinite)](https://www.drlozach.fr/pathologie-tendinopathies-du-tendon-d-achille.html): Douleur du tendon d’Achille à l’effort ou près du talon. Quels traitements proposer avant de discuter d’un peignage ou d’un transfert tendineux ?
 
 ## Articles pour les patients
 
@@ -113,3 +117,132 @@ Interventions présentées sur le site — prothèse totale de hanche par voie a
 - [English version](https://www.drlozach.fr/en/): pages principales et fiches en anglais
 - [Plan du site](https://www.drlozach.fr/sitemap.xml)
 - [Mentions légales](https://www.drlozach.fr/mentions-legales.html)
+
+## Fiches des gestes opératoires en français
+
+- [Prothèse totale de hanche](https://www.drlozach.fr/prothese-hanche.html)
+- [Reprise de prothèse de hanche](https://www.drlozach.fr/reprise-prothese-hanche.html)
+- [Forage de la tête fémorale avec greffe osseuse](https://www.drlozach.fr/forage-tete-femorale.html)
+- [Neurolyse du nerf sciatique en région fessière](https://www.drlozach.fr/neurolyse-sciatique.html)
+- [Prothèse totale du genou (PTG)](https://www.drlozach.fr/prothese-totale-genou.html)
+- [Prothèse unicompartimentale du genou (PUC)](https://www.drlozach.fr/prothese-unicompartimentale-genou.html)
+- [Ostéotomie tibiale de valgisation](https://www.drlozach.fr/osteotomie-tibiale-valgisation.html)
+- [Reconstruction du LCA par DT4](https://www.drlozach.fr/ligamentoplastie-lca-dt4.html)
+- [Reconstruction du ligament croisé postérieur](https://www.drlozach.fr/reconstruction-lcp.html)
+- [Méniscectomie partielle sous arthroscopie](https://www.drlozach.fr/meniscectomie-partielle.html)
+- [Suture méniscale arthroscopique](https://www.drlozach.fr/suture-meniscale.html)
+- [Greffe autologue de cartilage du genou](https://www.drlozach.fr/greffe-cartilage-genou.html)
+- [Stabilisation de la rotule par MPFL et transposition de la TTA](https://www.drlozach.fr/stabilisation-rotule-mpfl-tta.html)
+- [Ligamentoplastie latérale de cheville](https://www.drlozach.fr/ligamentoplastie-cheville.html)
+- [Conflit antérieur de cheville](https://www.drlozach.fr/arthroscopie-conflit-anterieur-cheville.html)
+- [Conflit postérieur de cheville et os trigone](https://www.drlozach.fr/os-trigone-cheville.html)
+- [Greffe cartilagineuse du dôme du talus](https://www.drlozach.fr/greffe-cartilage-talus.html)
+- [Peignage du tendon d’Achille](https://www.drlozach.fr/peignage-tendon-achille.html)
+- [Transfert du long fléchisseur de l’hallux](https://www.drlozach.fr/transfert-fhl-achille.html)
+- [Hallux valgus, ostéotomies en chevron et d’Akin](https://www.drlozach.fr/operation-hallux-valgus.html)
+- [Griffe fixée des rayons latéraux](https://www.drlozach.fr/griffe-fixee-orteil.html)
+- [Correction d’une griffe souple des orteils](https://www.drlozach.fr/griffe-souple-orteil.html)
+- [Chirurgie du névrome de Morton](https://www.drlozach.fr/chirurgie-nevrome-morton.html)
+- [Arthrodèse de Lisfranc](https://www.drlozach.fr/arthrodese-lisfranc.html)
+- [Ostéotomie percutanée pour métatarsalgies](https://www.drlozach.fr/osteotomie-percutanee-metatarsalgies.html)
+- [Ostéosynthèse d’une fracture bimalléolaire](https://www.drlozach.fr/fracture-bimalleolaire-cheville.html)
+- [Fracture du col du fémur et vissage en triangulation](https://www.drlozach.fr/vissage-fracture-col-femur.html)
+- [Fracture du massif trochantérien et clou Gamma](https://www.drlozach.fr/fracture-massif-trochanterien-clou-gamma.html)
+- [Enclouage de la diaphyse fémorale](https://www.drlozach.fr/enclouage-diaphyse-femorale.html)
+- [Enclouage de la diaphyse tibiale](https://www.drlozach.fr/enclouage-diaphyse-tibiale.html)
+- [Ostéosynthèse du plateau tibial](https://www.drlozach.fr/fracture-plateau-tibial.html)
+- [Réparation ligamentaire aiguë du genou](https://www.drlozach.fr/reparation-ligamentaire-genou.html)
+- [Suture d’une rupture du tendon d’Achille](https://www.drlozach.fr/suture-tendon-achille.html)
+- [Réparation du tendon rotulien](https://www.drlozach.fr/reparation-tendon-rotulien.html)
+- [Réparation du tendon quadricipital](https://www.drlozach.fr/reparation-tendon-quadricipital.html)
+- [Réduction d’une luxation de hanche](https://www.drlozach.fr/reduction-luxation-hanche.html)
+- [Luxation du genou et fixation externe](https://www.drlozach.fr/luxation-genou-fixateur-externe.html)
+- [Luxation de prothèse totale de hanche](https://www.drlozach.fr/luxation-prothese-hanche.html)
+- [Luxation de prothèse totale du genou](https://www.drlozach.fr/luxation-prothese-genou.html)
+- [Arthrodèse de cheville par vissage en compression](https://www.drlozach.fr/arthrodese-cheville.html)
+- [Neurolyse du nerf fibulaire commun](https://www.drlozach.fr/neurolyse-nerf-fibulaire.html)
+- [Neurolyse de la branche infrapatellaire du nerf saphène](https://www.drlozach.fr/neurolyse-branche-infrapatellaire.html)
+
+## Surgical procedure guides in English
+
+- [Total hip replacement](https://www.drlozach.fr/en/total-hip-replacement.html)
+- [Revision hip replacement](https://www.drlozach.fr/en/revision-hip-replacement.html)
+- [Core decompression of the femoral head with bone grafting](https://www.drlozach.fr/en/femoral-head-core-decompression.html)
+- [Sciatic nerve release in the deep gluteal space](https://www.drlozach.fr/en/sciatic-nerve-release.html)
+- [Total knee replacement (TKR)](https://www.drlozach.fr/en/total-knee-replacement.html)
+- [Unicompartmental knee replacement (UKR)](https://www.drlozach.fr/en/partial-knee-replacement.html)
+- [Medial opening wedge high tibial osteotomy](https://www.drlozach.fr/en/high-tibial-osteotomy.html)
+- [ACL reconstruction with a quadrupled hamstring graft](https://www.drlozach.fr/en/acl-reconstruction-quadrupled-hamstring.html)
+- [Posterior cruciate ligament reconstruction](https://www.drlozach.fr/en/pcl-reconstruction.html)
+- [Arthroscopic partial meniscectomy](https://www.drlozach.fr/en/arthroscopic-partial-meniscectomy.html)
+- [Arthroscopic meniscus repair](https://www.drlozach.fr/en/arthroscopic-meniscus-repair.html)
+- [Single-stage autologous knee cartilage grafting](https://www.drlozach.fr/en/knee-cartilage-grafting.html)
+- [MPFL reconstruction and tibial tubercle osteotomy](https://www.drlozach.fr/en/mpfl-reconstruction-tibial-tubercle-osteotomy.html)
+- [Lateral ankle ligament repair with retinacular reinforcement](https://www.drlozach.fr/en/lateral-ankle-ligament-repair.html)
+- [Arthroscopy for anterior ankle impingement](https://www.drlozach.fr/en/anterior-ankle-impingement.html)
+- [Posterior ankle impingement and os trigonum surgery](https://www.drlozach.fr/en/os-trigonum-surgery.html)
+- [Cartilage grafting for a talar dome lesion](https://www.drlozach.fr/en/talar-dome-cartilage-graft.html)
+- [Longitudinal tenotomies for Achilles tendinopathy](https://www.drlozach.fr/en/achilles-tendon-tenotomies.html)
+- [FHL tendon transfer for Achilles reconstruction](https://www.drlozach.fr/en/fhl-tendon-transfer-achilles.html)
+- [Bunion surgery with Chevron and Akin osteotomies](https://www.drlozach.fr/en/hallux-valgus-chevron-akin.html)
+- [Correction of a fixed lesser toe deformity](https://www.drlozach.fr/en/fixed-lesser-toe-correction.html)
+- [Flexible claw toe correction](https://www.drlozach.fr/en/flexible-claw-toe-correction.html)
+- [Morton’s neuroma surgery](https://www.drlozach.fr/en/mortons-neuroma-surgery.html)
+- [Lisfranc midfoot fusion](https://www.drlozach.fr/en/lisfranc-midfoot-fusion.html)
+- [Percutaneous osteotomy for metatarsalgia](https://www.drlozach.fr/en/percutaneous-metatarsal-osteotomy.html)
+- [Bimalleolar ankle fracture fixation](https://www.drlozach.fr/en/bimalleolar-ankle-fracture-fixation.html)
+- [Femoral neck fracture fixation with three screws](https://www.drlozach.fr/en/femoral-neck-fracture-screw-fixation.html)
+- [Gamma nail fixation of a trochanteric hip fracture](https://www.drlozach.fr/en/trochanteric-fracture-gamma-nail.html)
+- [Intramedullary nailing of a femoral shaft fracture](https://www.drlozach.fr/en/femoral-shaft-fracture-nailing.html)
+- [Intramedullary nailing of a tibial shaft fracture](https://www.drlozach.fr/en/tibial-shaft-fracture-nailing.html)
+- [Tibial plateau fracture fixation](https://www.drlozach.fr/en/tibial-plateau-fracture-fixation.html)
+- [Acute knee ligament repair](https://www.drlozach.fr/en/acute-knee-ligament-repair.html)
+- [Achilles tendon rupture repair](https://www.drlozach.fr/en/achilles-tendon-rupture-repair.html)
+- [Patellar tendon repair](https://www.drlozach.fr/en/patellar-tendon-repair.html)
+- [Quadriceps tendon repair](https://www.drlozach.fr/en/quadriceps-tendon-repair.html)
+- [Reduction of a dislocated hip](https://www.drlozach.fr/en/hip-dislocation-reduction.html)
+- [Knee dislocation and external fixation](https://www.drlozach.fr/en/knee-dislocation-external-fixation.html)
+- [Dislocation after total hip replacement](https://www.drlozach.fr/en/hip-replacement-dislocation.html)
+- [Dislocation after total knee replacement](https://www.drlozach.fr/en/knee-replacement-dislocation.html)
+- [Ankle fusion with compression screws](https://www.drlozach.fr/en/ankle-fusion.html)
+- [Common peroneal nerve release](https://www.drlozach.fr/en/common-peroneal-nerve-release.html)
+- [Infrapatellar branch of the saphenous nerve release](https://www.drlozach.fr/en/infrapatellar-saphenous-nerve-release.html)
+
+## Conditions and treatment options in English
+
+- [Hip osteoarthritis](https://www.drlozach.fr/en/pathologie-coxarthrose.html)
+- [Femoro-acetabular impingement (FAI)](https://www.drlozach.fr/en/pathologie-conflit-femoro-acetabulaire-cfa.html)
+- [Avascular necrosis of the femoral head](https://www.drlozach.fr/en/pathologie-osteonecrose-de-la-tete-femorale.html)
+- [Labral tears](https://www.drlozach.fr/en/pathologie-lesions-du-labrum.html)
+- [Gluteus medius tendinopathy](https://www.drlozach.fr/en/pathologie-tendinopathies-du-moyen-fessier.html)
+- [Iliopsoas tendinopathy](https://www.drlozach.fr/en/pathologie-tendinopathies-du-psoas.html)
+- [Nerve entrapmentin motion.](https://www.drlozach.fr/en/pathologie-compressions-dynamiques-neurologiques-nerf-sciatique.html)
+- [Knee osteoarthritis](https://www.drlozach.fr/en/pathologie-gonarthrose.html)
+- [Anterior cruciate ligament (ACL) tear](https://www.drlozach.fr/en/pathologie-lesion-du-ligament-croise-anterieur-lca.html)
+- [Posterior cruciate ligament (PCL) tear](https://www.drlozach.fr/en/pathologie-lesion-du-ligament-croise-posterieur-lcp.html)
+- [Meniscal tears](https://www.drlozach.fr/en/pathologie-lesions-meniscales.html)
+- [Focal cartilage lesions](https://www.drlozach.fr/en/pathologie-lesions-cartilagineuses-focales.html)
+- [Patellar instability](https://www.drlozach.fr/en/pathologie-instabilite-rotulienne.html)
+- [Deformities (genu varum / genu valgum)](https://www.drlozach.fr/en/pathologie-deformations-genu-varum-genu-valgum.html)
+- [Achilles tendinopathy](https://www.drlozach.fr/en/pathologie-tendinopathies-du-tendon-d-achille.html)
+- [Chronic ankle instability](https://www.drlozach.fr/en/pathologie-instabilite-chronique-de-cheville.html)
+- [Osteochondral lesion of the talar dome](https://www.drlozach.fr/en/pathologie-lesion-osteochondrale-du-dome-talien.html)
+- [Anterior and posterior ankle impingement](https://www.drlozach.fr/en/pathologie-conflits-anterieur-et-posterieur-de-la-cheville.html)
+- [Hallux valgus](https://www.drlozach.fr/en/pathologie-hallux-valgus.html)
+- [Hammer toes / claw toes](https://www.drlozach.fr/en/pathologie-orteils-en-griffe-en-marteau.html)
+- [Morton's neuroma](https://www.drlozach.fr/en/pathologie-nevrome-de-morton.html)
+- [Metatarsalgia](https://www.drlozach.fr/en/pathologie-metatarsalgies.html)
+- [Midfoot osteoarthritis](https://www.drlozach.fr/en/pathologie-arthrose-du-medio-pied.html)
+- [Lower limb fractures](https://www.drlozach.fr/en/pathologie-fractures-du-membre-inferieur.html)
+- [Minor ankle sprains](https://www.drlozach.fr/en/pathologie-entorses-benignes-de-la-cheville.html)
+- [Severe ankle sprains](https://www.drlozach.fr/en/pathologie-entorses-graves-de-la-cheville.html)
+- [Acute knee ligament injuries](https://www.drlozach.fr/en/pathologie-lesions-ligamentaires-aigues-du-genou.html)
+- [Tendon ruptures (Achilles, patellar, quadriceps)](https://www.drlozach.fr/en/pathologie-ruptures-tendineuses-tendon-d-achille-rotulien-quadricipital.html)
+- [Dislocations (prosthetic and non-prosthetic)](https://www.drlozach.fr/en/pathologie-luxations-prothetiques-et-non-prothetiques.html)
+
+## Guides pratiques / Patient guides
+
+- [Deuxième avis avant une prothèse de hanche ou du genou](https://www.drlozach.fr/deuxieme-avis-prothese.html)
+- [Second opinion before hip or knee replacement](https://www.drlozach.fr/en/second-opinion-joint-replacement.html)
+- [Course et football après reconstruction du LCA par DT4](https://www.drlozach.fr/retour-sport-lca.html)
+- [Running and football after ACL reconstruction with DT4](https://www.drlozach.fr/en/return-to-sport-acl.html)

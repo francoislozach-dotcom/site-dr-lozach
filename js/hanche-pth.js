@@ -1,3 +1,4 @@
+const hipEnglish=document.documentElement.lang==='en';
 /*!
  * hanche-pth.js — Prothèse totale de hanche en 3D, boucle animée (Three.js r160 auto-hébergé).
  * Os réels : BodyParts3D, © The Database Center for Life Science (DBCLS), licence CC BY-SA 2.1 JP
@@ -100,10 +101,10 @@ async function mount(el) {
   injectStyle();
   el.classList.add('pth-stage');
   el.setAttribute('role', 'img');
-  el.setAttribute('aria-label',
+  el.setAttribute('aria-label',hipEnglish?'3D hip replacement showing the cup and liner in the pelvis and the head on a stem visible through the femur during flexion, abduction and rotation.':
     "Animation 3D d'une prothèse totale de hanche sur un bassin et un fémur réels : cupule et insert dans le cotyle, " +
     'tête prothétique sur une tige fémorale visible par transparence ; flexion, abduction puis rotations.');
-  const msg = node('div', 'pth-msg', 'Chargement du modèle 3D…');
+  const msg = node('div', 'pth-msg', (hipEnglish?'Loading 3D model…':'Chargement du modèle 3D…'));
   el.appendChild(msg);
 
   let THREE, RoomEnvironment, OrbitControls, bones;
@@ -117,7 +118,7 @@ async function mount(el) {
     THREE = mods[0]; RoomEnvironment = mods[1].RoomEnvironment; OrbitControls = mods[2].OrbitControls; bones = mods[3];
   } catch (e) {
     console.error('[hanche-pth]', e);
-    msg.textContent = 'Animation 3D indisponible.';
+    msg.textContent = (hipEnglish?'3D animation unavailable.':'Animation 3D indisponible.');
     return;
   }
 
@@ -125,7 +126,7 @@ async function mount(el) {
   try {
     renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
   } catch (e) {
-    msg.textContent = 'Votre navigateur ne permet pas l’affichage 3D.';
+    msg.textContent = (hipEnglish?'Your browser does not support 3D.':'Votre navigateur ne permet pas l’affichage 3D.');
     return;
   }
   msg.remove();
@@ -178,14 +179,14 @@ async function mount(el) {
     controls.addEventListener('change', () => { if(reduced) render(); });
   }
 
-  const hud = node('div', 'pth-hud', 'Hanche');
+  const hud = node('div', 'pth-hud', (hipEnglish?'Hip':'Hanche'));
   const legend = node('ul', 'pth-legend', [
-    ['Tête céramique', '#f4f1ea'], ['Insert polyéthylène', '#f0a3bd'], ['Cupule titane', '#aab3bf'],
-    ['Tige fémorale (transparence)', C.cyan],
+    [(hipEnglish?'Ceramic head':'Tête céramique'), '#f4f1ea'], [(hipEnglish?'Polyethylene liner':'Insert polyéthylène'), '#f0a3bd'], [(hipEnglish?'Titanium cup':'Cupule titane'), '#aab3bf'],
+    [(hipEnglish?'Femoral stem (through bone)':'Tige fémorale (transparence)'), C.cyan],
   ].map(([t, c]) => `<li>${t}<i style="background:${c}"></i></li>`).join(''));
   const note = node('div', 'pth-note',
-    'Illustration pédagogique non contractuelle. Modèle osseux : BodyParts3D © DBCLS, ' +
-    '<a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.fr" target="_blank" rel="noopener">CC BY-SA</a>.');
+    (hipEnglish?'Educational illustration. Bone model by BodyParts3D © DBCLS, ':'Illustration pédagogique non contractuelle. Modèle osseux : BodyParts3D © DBCLS, ') +
+    '<a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.' + (hipEnglish?'en':'fr') + '" target="_blank" rel="noopener">CC BY-SA</a>.');
   el.append(hud, legend, note);
 
   function resize() {
@@ -211,7 +212,7 @@ async function mount(el) {
       if (userMoved) sway = Math.max(0, sway - 0.02);
       hip.root.rotation.y = sway * 0.2 * Math.sin((2 * Math.PI * t) / LOOP);
     }
-    const label = `Hanche / ${p.label} <b>${String(Math.round(p.val)).padStart(3, '0')}°</b>`;
+    const label = `${hipEnglish?'Hip':'Hanche'} / ${p.label} <b>${String(Math.round(p.val)).padStart(3, '0')}°</b>`;
     if (label !== lastLabel) { hud.innerHTML = label; lastLabel = label; }
   }
 
@@ -268,7 +269,7 @@ function pose(t) {
   }
   const u = (t - 5.5) / 2.5;
   const v = 33 * Math.sin(2 * Math.PI * u) * Math.sin(Math.PI * u);
-  return { flex: 0, abd: 0, rot: v, label: v >= 0 ? 'Rot. externe' : 'Rot. interne', val: Math.abs(v) };
+  return { flex: 0, abd: 0, rot: v, label: v >= 0 ? (hipEnglish?'External rotation':'Rot. externe') : (hipEnglish?'Internal rotation':'Rot. interne'), val: Math.abs(v) };
 }
 
 /* ---------- Modèle ----------

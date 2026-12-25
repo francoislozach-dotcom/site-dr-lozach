@@ -1,0 +1,29 @@
+.fiche.acte-detail .hip-media img{aspect-ratio:2/1;height:auto;object-fit:contain}
+.acte-detail .hip-media button.g-open{font-size:16px}
+.acte-detail .guide-hero h1{font-size:clamp(39px,4.4vw,64px);overflow-wrap:anywhere;hyphens:auto}
+.acte-detail .care-alert{color:#ffd196}
+.acte-detail .operative-steps{counter-reset:stage;padding:0;list-style:none}
+.acte-detail .operative-steps li{position:relative;padding:14px 0 16px 54px;border-top:1px solid #26465a}
+.acte-detail .operative-steps li:before{counter-increment:stage;content:counter(stage);position:absolute;left:0;top:14px;width:36px;height:36px;text-align:center;border-radius:50%;background:#12354c;color:#98ecff;font:500 17px/36px system-ui}
+.acte-detail #urgence{border:1px solid #855d39;border-radius:16px;background:#231e21;padding:clamp(16px,3vw,30px);box-sizing:border-box;margin-top:24px}
+.acte-detail #urgence h2{color:#ffdaaa;margin:0;font-size:clamp(24px,3vw,34px)}
+.acte-detail #urgence p{margin-bottom:0}
+.acte-detail .hip-facts .hip-note{font-size:14px}
+.acte-detail .hip-facts .hip-item strong{font-size:clamp(18px,1.45vw,22px)}
+.acte-detail .hip-facts .hip-1 dd{display:block}
+.acte-detail .hip-clock{float:right;margin:-5px 0 5px 8px;width:48px;height:48px}
+.acte-detail .hip-facts .hip-1 dd .hip-note{clear:both;padding-top:6px}
+.acte-detail .milestones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;gap:14px;counter-reset:milestone}
+.acte-detail .milestones li{border-top:2px solid #427489;padding:13px 0;margin:0;line-height:1.45}
+.acte-detail .milestones li:before{counter-increment:milestone;content:'0' counter(milestone);display:block;color:#78e3d2;font:500 15px/2 var(--mono)}
+.acte-detail #references a,.acte-detail .related-reading a{overflow-wrap:anywhere}
+.acte-detail #references li{margin:12px 0;font-size:15px;line-height:1.55}
+.acte-detail .eyebrow+h2{margin-top:12px}
+.acte-detail .hip-item.hip-shown{animation:card-entry .46s ease-out}
+@keyframes card-entry{from{transform:translateY(7px)}}
+@media(max-width:650px){.acte-detail .milestones{display:block}.acte-detail .milestones li:before{display:inline;margin-right:12px}.acte-detail .guide-hero h1{font-size:38px}.acte-detail .hip-facts dt{min-height:26px}.acte-detail .hip-facts .hip-item{padding:16px}.acte-detail .hip-facts dd{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){.acte-detail .hip-item.hip-shown,.acte-detail .hip-item *{animation:none!important}}
+@media print{.acte-detail #urgence{background:white;color:black}.acte-detail .hip-item,.acte-detail .hip-item *{background:white!important;color:black!important;animation:none!important}.acte-detail .hip-scale,.acte-detail .hip-clock{display:none}.acte-detail .hip-facts dl{grid-template-columns:1fr 1fr}}
+.fiche.acte-detail .hip-media img{aspect-ratio:3/2}
+.acte-detail .urgent-call{font-weight:600;color:#ffdaaa}
+.acte-detail .hip-facts .hip-clock{width:46px;height:46px}

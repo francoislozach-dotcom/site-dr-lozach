@@ -1,0 +1,38 @@
+.container.procedure-row{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:26px;align-items:center}
+.procedure-row>div,.procedure-row.grouped>button{grid-column:1/-1;min-width:0}
+.procedure-row>button{min-width:0;gap:18px!important;grid-template-columns:auto minmax(0,1fr) auto auto!important}
+.procedure-row>button span:nth-child(2){overflow-wrap:anywhere}
+.procedure-row>button span:nth-child(3){display:none}
+.procedure-row>button span:last-child{grid-column:4}
+.procedure-row .read-guide,.procedure-row.grouped>button span:nth-child(3){
+ display:inline-flex;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;
+ padding:12px 19px!important;border-radius:26px!important;border:1px solid #93e8ff!important;
+ color:#041827!important;background:#82e1fa!important;font:650 15px/1.35 var(--sans,system-ui)!important;
+ letter-spacing:0!important;text-decoration:none;text-transform:none;text-align:center;cursor:pointer
+}
+.procedure-row .read-guide strong{display:inline-flex;align-items:center;gap:12px;font:inherit;color:inherit}
+.procedure-row .read-guide strong span,.directory li a:after{font:500 22px/1 system-ui}
+.procedure-row.grouped>button span:nth-child(3){gap:12px;grid-column:3}
+.procedure-row.grouped>button span:nth-child(3):after{content:"↓";font:500 20px/1 system-ui}
+.procedure-row.grouped>button[aria-expanded=true] span:nth-child(3):after{content:"↑"}
+.procedure-row.grouped>button span:last-child{display:none}
+.procedure-row .guide-links{gap:14px;padding:5px;margin:0 0 24px}
+.procedure-row .guide-links .read-guide{border-radius:16px!important;display:flex;flex-direction:column;justify-content:space-between;align-items:start;text-align:left;gap:16px;background:#10293b!important;color:#f0fbff!important;border-color:#427692!important;padding:18px!important;font-size:17px!important}
+.procedure-row .guide-links .read-guide strong{background:#82e1fa;color:#041827;border-radius:25px;padding:11px 16px;font-size:15px;min-height:44px;box-sizing:border-box}
+.procedure-row>.read-guide:hover,.procedure-row.grouped>button:hover span:nth-child(3),.procedure-row .guide-links .read-guide:hover strong{background:#bcf5ff!important}
+.procedure-row .read-guide:focus-visible,.procedure-row>button:focus-visible,.directory li a:focus-visible{outline:3px solid #ffd18b;outline-offset:3px}
+.directory li a{display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:48px}
+.directory li a:after{content:'→';color:#82e1fa;flex-shrink:0}
+@media(prefers-reduced-motion:no-preference){
+ .read-guide strong span,.directory li a:after{transition:transform .2s ease}
+ .read-guide:hover strong span,.directory li a:hover:after{transform:translateX(4px)}
+}
+@media(max-width:850px){
+ .container.procedure-row{grid-template-columns:minmax(0,1fr)}
+ .procedure-row>button{padding:24px 0 15px!important;gap:12px!important;grid-template-columns:minmax(0,1fr) auto!important}
+ .procedure-row>button span:first-child{display:none}
+ .procedure-row>button span:last-child{grid-column:2}
+ .procedure-row>.read-guide,.procedure-row.grouped>button span:nth-child(3){grid-column:1/-1;justify-self:start;margin:0 0 22px}
+ .procedure-row.grouped>button{padding-bottom:0!important;gap:15px!important}
+ .procedure-row .guide-links .read-guide{padding:14px!important}
+}

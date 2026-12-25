@@ -30,9 +30,10 @@ const configs={
  cartilage:[0,105,.4,/^$/]
 };
 async function init(){
- const [T,{GLTFLoader},{DRACOLoader}]=await Promise.all([
-  import('./vendor/three/three.module.min.js'),import('./vendor/three/GLTFLoader.js'),import('./vendor/three/DRACOLoader.js')
- ]);
+ // The cartilage cross-section uses procedural geometry only.
+ const modules=[import('./vendor/three/three.module.min.js')];
+ if(kind!=='cartilage')modules.push(import('./vendor/three/GLTFLoader.js'),import('./vendor/three/DRACOLoader.js'));
+ const [T,{GLTFLoader}={},{DRACOLoader}={}]=await Promise.all(modules);
  const [cy,span,start,match]=configs[kind];
  const renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'low-power'});
  renderer.setPixelRatio(Math.min(1.7,devicePixelRatio));
