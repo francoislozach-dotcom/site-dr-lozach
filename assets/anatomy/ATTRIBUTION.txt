@@ -7,7 +7,7 @@ https://creativecommons.org/licenses/by-sa/4.0/
 
 Derived from BodyParts3D — The Database Center for Life Science — CC BY-SA 2.1 Japan
 Kousaku Okubo (original model).
-https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html
 https://creativecommons.org/licenses/by-sa/2.1/jp/
 
 GLB conversion source: https://github.com/JMK712/human-anatomy-online
