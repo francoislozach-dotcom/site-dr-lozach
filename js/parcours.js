@@ -29,6 +29,21 @@
  addEventListener('hashchange',()=>requestAnimationFrame(alignTarget));
  addEventListener('load',()=>requestAnimationFrame(alignTarget),{once:true});
  setActive();
+ const tracker=root.querySelector('.care-progress');
+ if(tracker){
+  const tasks=[...root.querySelectorAll('.task input[type="checkbox"]')];
+  const meter=tracker.querySelector('progress'),summary=tracker.querySelector('output');
+  function updateProgress(){
+   const done=tasks.filter(task=>task.checked).length;
+   meter.max=tasks.length;
+   meter.value=done;
+   summary.textContent=done===tasks.length?'Tous les points sont cochés':done+(done>1?' points cochés sur ':' point coché sur ')+tasks.length;
+  }
+  tasks.forEach(task=>task.addEventListener('change',updateProgress));
+  addEventListener('pageshow',updateProgress);
+  updateProgress();
+  tracker.hidden=false;
+ }
  const printButton=root.querySelector('.print-care');
  if(!printButton)return;
  printButton.hidden=false;printButton.onclick=()=>window.print();

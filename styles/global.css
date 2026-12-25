@@ -769,7 +769,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .nav { z-index:1000; gap:18px; background:rgba(6,9,18,.94); }
 .nav-logo, .nav-cta, .lang-switch { flex-shrink:0; white-space:nowrap; }
 .nav-links { gap:22px; white-space:nowrap; }
-@media(max-width:959px) {
+@media(max-width:959.98px) {
  .nav-links, .nav .lang-switch { display:none; }
  .nav-hamburger { display:flex; flex-shrink:0; }
  .nav .nav-cta { margin-left:auto; }
@@ -808,10 +808,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     gap:6px;
     border-top:1px solid rgba(148,185,215,.15);
   }
-  .nav .nav-links a { font-size:clamp(13px,1.7vw,14px); line-height:34px; }
+  .nav .nav-links a { font-size:clamp(13px,1.7vw,14px); line-height:34px; padding-block:0; }
   .nav .nav-logo { font-size:20px; }
   .nav .nav-logo .mark { width:26px; height:26px; }
   .nav .lang-switch:not(.lang-switch-mobile) { display:inline-flex; }
   .nav .nav-cta { min-height:36px; padding:8px 16px; }
   .nav .nav-hamburger { display:none; }
+}
+
+/* Article link resets must not move the appointment action. */
+@media (max-width:639.98px) {
+  #site-navigation .nav .nav-cta, nav.nav .nav-cta { margin-left:auto; }
+  nav.nav { gap:10px; }
+  nav.nav .nav-cta { white-space:normal; text-align:center; }
 }

@@ -85,3 +85,12 @@ html:has(.care-guide),body:has(.care-guide){overflow-x:clip}
 .condition .guide-nav{margin-top:24px}
 
 @media print{.condition .article-hero{display:none}.condition .guide-nav{display:none}}
+
+.care-progress { display:none }
+@media screen {
+ .care-guide .care-progress:not([hidden]) { display:flex; align-items:center; gap:16px; margin:18px 0; color:var(--aqua); font:500 14px/1.5 var(--sans) }
+ .care-progress progress { appearance:none; flex:1; min-width:36px; width:0; height:5px; background:#24354a; border:none; border-radius:8px; overflow:hidden }
+ .care-progress progress::-webkit-progress-bar { background:#24354a }
+ .care-progress progress::-webkit-progress-value { background:var(--aqua) }
+ .care-progress progress::-moz-progress-bar { background:var(--aqua) }
+}
