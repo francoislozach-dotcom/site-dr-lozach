@@ -1,0 +1,21 @@
+cartilage-atlas{display:block;color:#e5f4ff;background:radial-gradient(ellipse at 50% 30%,#103650,#081628 65%,#07111f);border:1px solid #264259;border-radius:20px;overflow:hidden;margin:26px 0;scroll-margin-top:114px;font:400 16px/1.48 'Inter Tight',system-ui,sans-serif;container-type:inline-size}
+cartilage-atlas .ca-label{display:flex;justify-content:space-between;gap:12px;padding:20px 5% 0;color:#80deff;font:500 11px/1.45 monospace;text-transform:uppercase;letter-spacing:.1em}
+cartilage-atlas .ca-view{position:relative;width:100%;height:clamp(195px,53cqw,345px)}
+cartilage-atlas .ca-view :is(img,canvas){position:absolute;inset:0;width:100%;height:100%;object-fit:contain;max-height:none;margin:0;border:none}
+cartilage-atlas.ca-live .ca-view img,cartilage-atlas [hidden]{display:none}
+cartilage-atlas .ca-key{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;font-size:13px;color:#c3d6e7}
+.ca-key span:before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:#76dfff;margin-right:6px}
+.ca-key span+span:before{background:#e2bc96}
+cartilage-atlas .ca-ui{display:none}
+cartilage-atlas.ca-active .ca-ui{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:17px 4% 0}
+cartilage-atlas .ca-ui button{cursor:pointer;letter-spacing:0;border:1px solid #32516c;border-radius:12px;background:#0b1c2d;color:#e3effa;min-height:45px;padding:7px 2px;font:500 clamp(13px,3.9cqw,16px)/1.2 'Inter Tight',sans-serif;overflow-wrap:anywhere}
+cartilage-atlas .ca-ui button[aria-pressed=true]{color:#041225;background:#6be4ff;border-color:#6be4ff}
+cartilage-atlas .ca-ui button:focus-visible{outline:2px solid white;outline-offset:1px}
+cartilage-atlas .ca-caption{padding:18px 5% 22px;color:#c9d8e9;min-height:125px;font-size:16px}
+cartilage-atlas .ca-caption b{color:#fff;font-weight:600}
+@container(min-width:640px){cartilage-atlas.ca-active .ca-ui{grid-template-columns:repeat(4,1fr)}}
+cartilage-atlas .ca-caption{display:grid}
+cartilage-atlas .ca-caption [data-cap]{grid-area:1/1}
+cartilage-atlas .ca-caption [data-cap][hidden]{display:block!important;visibility:hidden}
+cartilage-atlas:not(.ca-active) .ca-ui{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:17px 4% 0;visibility:hidden}
+@container(min-width:640px){cartilage-atlas:not(.ca-active) .ca-ui{grid-template-columns:repeat(4,1fr)}}
