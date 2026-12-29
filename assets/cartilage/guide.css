@@ -1,0 +1,41 @@
+.gr-page .gr-hero{padding:clamp(128px,10vw,168px) 0 56px}
+.gr-hero .hv{max-height:510px;justify-self:center;max-width:455px}
+.gr-hero .gr-text{margin-bottom:20px}
+.gc-jumps{max-width:480px}
+.gc-jumps a,.gr-static .gc-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #26394d;min-height:54px;padding:12px 0;color:#e6f5ff;text-decoration:none;font:500 17px/1.35 var(--sans)}
+.gc-jumps a:after,.gr-static .gc-links a:after{content:"↓";color:#36ddff;font:21px var(--sans)}
+.gr-static .gc-links a:after{content:"→"}
+.gc-jumps a:hover,.gr-static .gc-links a:hover{color:#52dfff}
+.gr-page .gr-static{max-width:1150px;padding:0 5vw 55px;line-height:1.55}
+.gr-static [id],.gr-page #synthese-greffe{scroll-margin-top:106px}
+.gc-step{border-top:1px solid #25364a;padding:clamp(36px,5vw,70px) 0}
+.gr-static .gc-step h2{font:400 clamp(38px,4.2vw,64px)/1.04 var(--serif);margin:0 0 22px;text-wrap:balance}
+.gc-step>p{max-width:740px}
+.gc-grid,.gc-time{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7%}
+.gr-static .gc-grid h3,.gr-static .gc-step>h3{font:italic 400 clamp(32px,3vw,45px)/1.08 var(--serif);color:#53dcfa;margin:22px 0 12px}
+.gc-grid>div>p{font-size:16px}
+.gc-compare{align-items:center;gap:5%}
+.gc-compare cartilage-atlas{min-width:0;width:100%}
+.gr-static .cart-options summary{gap:16px;min-height:52px}
+.gr-static .cart-options details>p{max-width:760px}
+.gc-time{grid-template-columns:repeat(3,1fr);margin:32px 0;gap:18px}
+.gc-time dt{font:400 clamp(30px,3vw,42px)/1.1 var(--serif);color:#68e0fd}
+.gc-time dd{margin:8px 0;color:#cbd9ee;font-size:16px}
+.gc-step geste-3d{display:block;margin-top:24px}
+.gr-static #procedure-content{padding:12px 0}
+#procedure-content .gr-section-head{display:none}
+#procedure-content .gr-timeline{padding:15px 0}
+#procedure-content .gr-container{padding:0;width:100%}
+#sources{overflow-wrap:anywhere}
+@media(max-width:780px){
+.gr-page .gr-hero{padding:110px 0 30px}
+.gr-hero .gr-hero-grid{grid-template-columns:1fr;gap:24px}
+.gr-hero .hv{aspect-ratio:1.65;max-width:none}
+.gr-hero .gr-lede,.gr-hero h1{margin-bottom:16px}
+.gc-grid,.gc-time{grid-template-columns:1fr;gap:12px}
+.gc-time{gap:18px}
+.gc-time dd{margin:4px 0}
+.gr-static .gc-links a{font-size:16px}
+.gc-compare cartilage-atlas{margin:10px 0}
+}
+.gc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
