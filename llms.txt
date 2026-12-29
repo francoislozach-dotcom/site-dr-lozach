@@ -4,6 +4,14 @@
 
 Interventions présentées sur le site — prothèse totale de hanche par voie antérieure ou postérieure, mini-invasive, avec un protocole de récupération rapide ; prothèse de genou avec l'assistance du robot ROSA selon l'indication ; ambulatoire lorsque la situation le permet. Ces pages sont une information générale et ne remplacent pas une consultation.
 
+## Cartilage du genou
+
+- [Cartilage du genou · Rotule, trochlée ou condyle ?](https://www.drlozach.fr/cartilage-rotule-condyle-genou.html) — Où se trouve la lésion du cartilage sur mon IRM du genou ? Repérez la rotule, la trochlée et les condyles en 3D et préparez les questions sur une éventuelle greffe.
+- [Douleur après microfractures du genou · Quel bilan ?](https://www.drlozach.fr/douleur-apres-microfractures-genou.html) — Douleur persistante ou revenue après des microfractures du genou. Comprendre le bilan de l’os sous-chondral et les options avant une éventuelle reprise chirurgicale.
+- [Reprise du sport après une greffe de cartilage du genou](https://www.drlozach.fr/reprise-sport-greffe-cartilage-genou.html) — Marcher, reprendre le vélo, courir et retrouver son niveau sportif après une greffe de cartilage au genou. Quels critères discuter avec le chirurgien et le kiné ?
+- [Ostéotomie et greffe de cartilage du genou · Quand les associer ?](https://www.drlozach.fr/osteotomie-et-greffe-cartilage-genou.html) — Genou en varus et cartilage du compartiment interne. Comprendre le rôle de l’ostéotomie tibiale et pourquoi la greffe associée se discute au cas par cas.
+- [Cartilage du genou · Résultats à 5 et 15 ans selon la technique](https://www.drlozach.fr/resultats-greffe-cartilage-genou.html) — Cartilage fragmenté à cinq ans, mosaïcplastie et microfractures à quinze ans. Lire les études du genou sans confondre douleur, fonction et durée du greffon.
+
 ## Parcours patient
 
 - [Pathologies par articulation](https://www.drlozach.fr/pathologies.html)
