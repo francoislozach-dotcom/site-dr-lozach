@@ -19,3 +19,6 @@ cartilage-atlas .ca-caption [data-cap]{grid-area:1/1}
 cartilage-atlas .ca-caption [data-cap][hidden]{display:block!important;visibility:hidden}
 cartilage-atlas:not(.ca-active) .ca-ui{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:17px 4% 0;visibility:hidden}
 @container(min-width:640px){cartilage-atlas:not(.ca-active) .ca-ui{grid-template-columns:repeat(4,1fr)}}
+cartilage-atlas .ca-view:before{content:"";position:absolute;inset:5% 2% 0;background:radial-gradient(ellipse at 50% 49%,#33749647,transparent 68%),radial-gradient(ellipse 32% 5% at 50% 92%,#0007,transparent);pointer-events:none}
+cartilage-atlas .ca-key span:first-child:before{background:#91c8e0}
+cartilage-atlas .ca-key span+span:before{background:#d7ad87}
