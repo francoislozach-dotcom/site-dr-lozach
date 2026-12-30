@@ -4,6 +4,24 @@ const guideMarkup = document.querySelector('#app main').innerHTML;
 function Guide() {
   useParticles();
   React.useLayoutEffect(() => {
+    const movie = document.querySelector('.gc-cinema video');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    let inView = false;
+    function playHero() {
+      if (!inView || document.hidden || reduced.matches || navigator.connection?.saveData) {
+        movie.pause();
+        return;
+      }
+      movie.muted = true;
+      movie.play().catch(() => {});
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      playHero();
+    });
+    observer.observe(movie);
+    document.addEventListener('visibilitychange', playHero);
+    reduced.addEventListener('change', playHero);
     const panel = document.getElementById('procedure');
     const film = document.getElementById('gc-film');
     let timeline;
@@ -26,6 +44,9 @@ function Guide() {
     window.addEventListener('hashchange', followAnchor);
     followAnchor();
     return () => {
+      observer.disconnect();
+      document.removeEventListener('visibilitychange', playHero);
+      reduced.removeEventListener('change', playHero);
       panel.removeEventListener('toggle', toggle);
       window.removeEventListener('hashchange', followAnchor);
     };
