@@ -58,9 +58,9 @@
 .gc-real a{display:flex;align-items:center;gap:12px;min-height:44px;color:#8ceaff;text-underline-offset:4px;line-height:1.35}
 .gc-real a:before{content:'▶';font-size:14px}
 .gc-real small{display:block;color:#b9c9d6;line-height:1.45;margin-top:5px}
-.gc-real dialog{margin:auto;padding:0;width:min(94vw,860px);max-height:92dvh;background:#081727;color:#eef8ff;border:1px solid #31546c;border-radius:16px}
+.gc-real dialog{margin:auto;padding:0;width:min(95vw,760px);max-height:92dvh;background:#081727;color:#eef8ff;border:1px solid #31546c;border-radius:16px}
 .gc-real dialog::backdrop{background:#010610dc}
 .gc-real form{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px}
 .gc-real button{color:#97eeff;background:none;cursor:pointer;border:1px solid #31546c;border-radius:25px;padding:10px 15px;min-height:44px;white-space:nowrap;font:inherit}
-.gc-real video{width:100%;max-height:60dvh;background:black;aspect-ratio:16/9;display:block}
+.gc-real video{width:100%;max-height:60dvh;background:black;aspect-ratio:960/840;display:block}
 .gc-real dialog p{margin:0;padding:16px 18px;font-size:16px}
