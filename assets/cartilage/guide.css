@@ -55,9 +55,14 @@
 .gr-page .gc-step geste-3d{width:100%;margin-bottom:0;border-radius:18px 18px 0 0}
 .gc-step .g-heading{display:none}
 .gc-real{padding:14px clamp(12px,2vw,24px) 20px;background:#0b2233;border:1px solid #28546b;border-top:0;border-radius:0 0 18px 18px}
-.gc-real a{display:flex;align-items:center;gap:12px;min-height:44px;color:#8ceaff;text-underline-offset:4px;line-height:1.35}
-.gc-real a:before{content:'▶';font-size:14px}
-.gc-real small{display:block;color:#b9c9d6;line-height:1.45;margin-top:5px}
+.gc-real>a{display:flex;align-items:center;gap:clamp(12px,2vw,20px);padding:16px 20px;border-radius:13px;background:linear-gradient(110deg,#83edff,#25d3f4);color:#051d32;font:600 clamp(18px,2vw,23px)/1.2 var(--sans);text-decoration:none}
+.gc-real>a:hover,.gc-real>a:focus-visible{background:#96efff;box-shadow:0 0 22px #00cfff36}
+.gc-real>a:focus-visible{outline:2px solid white;outline-offset:4px}
+.gc-real>a svg{flex:none}
+.gc-real>a svg:last-child{margin-left:auto}
+.gc-real>a small{display:block;font:600 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.gc-real>small{display:block;color:#b9c9d6;line-height:1.45;margin-top:12px}
+@media(max-width:600px){.gc-real>a{padding:14px 12px}.gc-real>a svg:first-child{width:38px}.gc-real>a svg:last-child{display:none}.gc-real>a small{font-size:11px;letter-spacing:.05em}}
 .gc-real dialog{margin:auto;padding:0;width:min(95vw,760px);max-height:92dvh;background:#081727;color:#eef8ff;border:1px solid #31546c;border-radius:16px}
 .gc-real dialog::backdrop{background:#010610dc}
 .gc-real form{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px}
