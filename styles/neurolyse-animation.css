@@ -1,0 +1,26 @@
+.neuro-motion { min-width: 0; scroll-margin-top: 6rem; }
+.neuro-motion-visual { overflow: hidden; border-radius: .75rem; background: #102335; color: #fff; }
+.neuro-motion-scene { position: relative; isolation: isolate; height: clamp(8rem, 40vw, 14rem); }
+.neuro-motion-scene span { position: absolute; display: block; }
+.neuro-motion-landmark { inset: 20% 14%; border: 2px solid #6f879b; border-radius: 48% 32%; background: #233d53; }
+.neuro-motion-nerve { top: 50%; left: 10%; width: 80%; height: 7px; border-radius: 999px; background: #ffea40; transform: rotate(-12deg); }
+.neuro-motion-contact { top: 24%; left: 40%; width: 20%; height: 52%; border: 2px solid #f29cae; border-radius: 25%; background: #a7506bb0; transform: translateY(0); }
+[data-anatomy="fibular"] .neuro-motion-landmark { inset: 38% 36% 10%; border-radius: 50% 50% 20% 20%; }
+[data-anatomy="fibular"] .neuro-motion-nerve { top: 34%; left: 18%; width: 64%; height: 46%; border: 7px solid #ffea40; border-bottom: 0; border-radius: 50% 50% 0 0; background: none; transform: rotate(12deg); }
+[data-anatomy="fibular"] .neuro-motion-contact { top: 29%; left: 56%; width: 16%; height: 30%; border-radius: 30% 45% 45% 30%; }
+[data-anatomy="infrapatellar"] .neuro-motion-landmark { inset: 28% 22%; border-radius: 40%; }
+[data-anatomy="infrapatellar"] .neuro-motion-nerve { top: 52%; left: 27%; width: 51%; height: 4px; transform: rotate(21deg); }
+[data-anatomy="infrapatellar"] .neuro-motion-contact { left: 46%; width: 12%; height: 48%; border-radius: 40%; }
+.neuro-motion.is-after .neuro-motion-contact { transform: translateY(-76%); }
+.neuro-motion-key { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; padding: 0 .85rem .65rem; margin: 0; font-size: .85rem; }
+.neuro-motion-key span { width: .75rem; height: .75rem; border-radius: 3px; background: #ffea40; }
+.neuro-motion-key span + span { margin-left: .55rem; background: #f29cae; }
+.neuro-motion-state { font-weight: 650; }
+.neuro-motion-controls:not([hidden]) { display: flex; flex-wrap: wrap; gap: .5rem; }
+.neuro-motion-controls button { min-height: 44px; padding: .5rem .75rem; color: #fff; background: #173c56; border: 1px solid #547690; border-radius: .4rem; font: inherit; cursor: pointer; }
+.neuro-motion-controls button[hidden] { display: none; }
+.neuro-motion details { margin-top: .8rem; }
+.neuro-motion summary { min-height: 44px; padding-block: .55rem; cursor: pointer; }
+.neuro-motion :focus-visible { outline: 3px solid #167293; outline-offset: 3px; }
+.neuro-motion dt { font-weight: 650; }
+.neuro-motion dd { margin: 0 0 .65rem; }

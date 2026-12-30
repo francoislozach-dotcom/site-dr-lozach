@@ -35,3 +35,16 @@ Adaptation for drlozach.fr (assets/anatomy/hanche-os.bin): re-centred on the fem
 axes reoriented, positions quantised to 16 bits; original mesh geometry retained. The femoral
 neck osteotomy and all implant components (cup, liner, head, stem) are drawn at runtime.
 Rendering: Three.js r160 (MIT, js/vendor/three/).
+
+baxter-adm.glb isolates the right abductor digiti minimi from muscular.glb
+without altering its vertices. The illustrative branch in js/baxter.js is a
+new reconstruction aligned to this model, with enlarged calibre, CC BY-SA 4.0.
+Anatomical references: PMID 12197005 and DOI 10.3390/diagnostics10030160.
+
+soleus.glb, sartorius.glb and iliacus.glb isolate individual right-side
+structures from muscular.glb in their original coordinates. Same attribution
+and CC BY-SA 4.0 licence as the source model, with educational recolouring.
+
+js/atlas-fibres.js, CC BY-SA 4.0. Educational reconstructions aligned to
+Z-Anatomy right pelvic, tibial and fibular landmarks. Fibre dimensions and
+curvature are illustrative. See PMID 27543938 and PMID 19240533.

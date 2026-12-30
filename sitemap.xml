@@ -114,7 +114,7 @@
 <url><loc>https://www.drlozach.fr/actualites/34-comprendre-irm-genou.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://www.drlozach.fr/actualites/35-douleur-persistante-entorse-cheville.html</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/douleur-entorse.jpg</image:loc></image:image></url>
 <url><loc>https://www.drlozach.fr/actualites/36-sport-apres-prothese-hanche-genou.html</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://www.drlozach.fr/actualites/37-compressions-nerveuses-dynamiques-membre-inferieur.html</loc><lastmod>2026-12-23</lastmod></url><url><loc>https://www.drlozach.fr/actualites/38-infiltrations-genou.html</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://www.drlozach.fr/actualites/39-coxarthrose-prothese-hanche.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/actualites/images/39-coxarthrose-prothese-hanche.webp</image:loc></image:image></url>
+<url><loc>https://www.drlozach.fr/actualites/37-compressions-nerveuses-dynamiques-membre-inferieur.html</loc><lastmod>2026-12-30</lastmod></url><url><loc>https://www.drlozach.fr/actualites/38-infiltrations-genou.html</loc><lastmod>2026-12-14</lastmod></url><url><loc>https://www.drlozach.fr/actualites/39-coxarthrose-prothese-hanche.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/actualites/images/39-coxarthrose-prothese-hanche.webp</image:loc></image:image></url>
 <!-- pathology-pages:start -->
 <url><loc>https://www.drlozach.fr/pathologie-coxarthrose.html</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/coxarthrose-1600.webp</image:loc></image:image></url>
 <url><loc>https://www.drlozach.fr/en/pathologie-coxarthrose.html</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/pathologies/coxarthrose-1600.webp</image:loc></image:image></url>
@@ -193,8 +193,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url><loc>https://www.drlozach.fr/nerf-saphene.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/atlas-saphene.jpg</image:loc></image:image></url>
-  <url><loc>https://www.drlozach.fr/nerf-spe.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/atlas-spe.jpg</image:loc></image:image></url>
+  <url><loc>https://www.drlozach.fr/nerf-saphene.html</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/atlas-saphene.jpg</image:loc></image:image></url>
+  <url><loc>https://www.drlozach.fr/nerf-spe.html</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/atlas-spe.jpg</image:loc></image:image></url>
   <url><loc>https://www.drlozach.fr/arthrose-cheville.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/atlas-cheville.jpg</image:loc></image:image></url>
   <url><loc>https://www.drlozach.fr/irm-genou.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/atlas-genou.jpg</image:loc></image:image></url>
 <url><loc>https://www.drlozach.fr/irm-menisque.html</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://www.drlozach.fr/assets/anatomy/douleur-menisque.jpg</image:loc></image:image></url>
@@ -300,4 +300,23 @@
   <url><loc>https://www.drlozach.fr/autocart-suture-meniscale-ligamentoplastie-lca.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://www.drlozach.fr/greffe-osseuse-cartilage-genou-lesion-osteochondrale.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://www.drlozach.fr/greffe-cartilage-genou-sport-haut-niveau.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.drlozach.fr/en/common-fibular-nerve-foot-drop.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/saphenous-nerve.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/peripheral-nerve-release.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/exertional-nerve-entrapment.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/mortons-neuroma-symptoms.html</loc></url>
+  <url><loc>https://www.drlozach.fr/syndrome-tunnel-tarsien.html</loc></url>
+  <url><loc>https://www.drlozach.fr/nerf-de-baxter.html</loc></url>
+  <url><loc>https://www.drlozach.fr/nerf-sural.html</loc></url>
+  <url><loc>https://www.drlozach.fr/nerf-fibulaire-superficiel.html</loc></url>
+  <url><loc>https://www.drlozach.fr/nerf-fibulaire-profond.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/tarsal-tunnel-syndrome.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/baxters-nerve-heel-pain.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/sural-nerve-entrapment.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/superficial-peroneal-nerve-entrapment.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/deep-peroneal-nerve-anterior-tarsal-tunnel.html</loc></url>
+  <url><loc>https://www.drlozach.fr/meralgie-paresthesique.html</loc></url>
+  <url><loc>https://www.drlozach.fr/syndrome-arcade-soleaire.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/meralgia-paresthetica.html</loc></url>
+  <url><loc>https://www.drlozach.fr/en/soleal-sling-syndrome.html</loc></url>
 </urlset>

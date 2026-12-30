@@ -8,8 +8,24 @@ const script=document.currentScript;
 const base=new URL('../assets/anatomy/',script.src);
 const decoder=new DRACOLoader().setDecoderPath(new URL('draco/',base).href);
 const loader=new GLTFLoader().setDRACOLoader(decoder);
-let models;
-const load=()=>models||(models=Promise.all(['skeleton','nervous','muscular'].map(k=>loader.loadAsync(new URL(k+'.glb',base).href).then(g=>({kind:k,scene:g.scene})))).then(data=>{decoder.dispose();return data;}));
+const layers = new Map();
+function loadLayer(kind) {
+  if (!layers.has(kind)) {
+    decoder.preload();
+    layers.set(kind, loader.loadAsync(new URL(kind + '.glb', base).href)
+      .then(model => ({kind, scene: model.scene}))
+      .catch(error => {
+        layers.delete(kind);
+        throw error;
+      }));
+  }
+  return layers.get(kind);
+}
+function prefersProgressiveLoading() {
+  const connection = navigator.connection;
+  return connection?.saveData || ['slow-2g', '2g'].includes(connection?.effectiveType) ||
+    (connection?.downlink > 0 && connection.downlink <= 1);
+}
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 const config={bundle:[0,1.16],hip:[.47,1.16],knee:[.20,.72],ankle:[0,.39],foot:[0,.19]};
 const targets={hip:[['Sciatic nerve',.85],['Lateral femoral cutaneous nerve',.92]],knee:[['Saphenous nerve',.65],['Common fibular nerve',.43],['Superficial fibular nerve',.22]],ankle:[['Tibial nerve',.37],['Tibial nerve',.085],['Deep fibular nerve',.085]],foot:[['Medial plantar nerve',.025,0],['Common plantar digital branches of medial plantar nerve',.025,.085]]};
@@ -61,7 +77,11 @@ function croppedGeometry(mesh, box, low, high) {
 async function init(el){
  if(el.dataset.loading)return;el.dataset.loading='true';
  try{
- const data=await load();if(!el.isConnected)return;const canvas=el.querySelector('canvas');
+ const progressive = !el.hasAttribute('data-decorative') && prefersProgressiveLoading();
+ const parts = progressive ? ['skeleton', 'nervous'] : ['skeleton', 'nervous', 'muscular'];
+ const data = await Promise.all(parts.map(loadLayer));
+ if (!el.isConnected) return;
+ const canvas = el.querySelector('canvas');
  const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'low-power'});
  renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.localClippingEnabled=true;
  renderer.outputColorSpace=THREE.SRGBColorSpace;
@@ -75,9 +95,9 @@ async function init(el){
  // The clipping planes are horizontal and rotation is about Y. Parts wholly
  // outside this band cannot appear at any angle. Keep boundary triangles intact.
  const materials = new Map();
- for (const {kind:part,scene:source} of data) {
+ function addLayer({kind:part,scene:source}) {
    const nerve=part==='nervous',bone=part==='skeleton';
-   if (decorative && kind==='ankle' && !bone) continue;
+   if (decorative && kind==='ankle' && !bone) return;
    for (const {mesh,box} of meshes(source)) {
      if (box.max.y < low-0.0001 || box.min.y > high+0.0001) continue;
      if (decorative && kind==='ankle' && !/^(Tibia|Fibula|Talus|Calcaneus)/i.test(mesh.name)) continue;
@@ -98,6 +118,7 @@ async function init(el){
      group.add(o);
    }
  }
+ data.forEach(addLayer);
  scene.add(new THREE.HemisphereLight(0xd8f5ff,0x253a53,2.3));
  const key=new THREE.DirectionalLight(0xffffff,2.5);key.position.set(2,3,4);scene.add(key);
  const rim=new THREE.DirectionalLight(0x1fcbe7,1.5);rim.position.set(-3,1,-2);scene.add(rim);
@@ -117,9 +138,33 @@ async function init(el){
  const dot=new THREE.Mesh(new THREE.SphereGeometry(.0035,10,8),new THREE.MeshBasicMaterial({color:0x62e7ff,depthTest:false}));dot.position.copy(point);dot.renderOrder=10;root.add(dot);
  const link=document.createElement('a');link.className='anatomy-marker';link.href='#zone-'+kind+'-'+(i+1);link.textContent=String(i+1).padStart(2,'0');link.setAttribute('aria-label',document.querySelector(link.getAttribute('href')+' h4').textContent);link.title=link.getAttribute('aria-label');el.querySelector('.anatomy-markers').append(link);link.style.left=link.style.top='0';markers.push({point,link,projected:new THREE.Vector3()});
  });
+ const initialAngle=kind==='hip'?Math.PI:decorative&&kind==='foot'?Math.PI/2:0;
  const view={el,renderer,scene,root,camera,markers,visible:false,lost:false,
-   angle:kind==='hip'?Math.PI:decorative&&kind==='foot'?Math.PI/2:0,
-   width:0,height:0,last:0,next:0};
+   angle:initialAngle,auto:true,width:0,height:0,last:0,next:0};
+ const controls=el.querySelector('.anatomy-controls');
+ const spin=controls?.querySelector('[data-anatomy-action="auto"]');
+ function syncControls(){
+   if(!spin) return;
+   spin.disabled=motion.matches;
+   spin.setAttribute('aria-pressed',String(view.auto && !motion.matches));
+ }
+ if(controls){
+   controls.addEventListener('click',event=>{
+     const action=event.target.closest('button')?.dataset.anatomyAction;
+     if(!action) return;
+     if(action==='auto'){
+       view.auto=!view.auto;
+     }else{
+       view.auto=false;
+       if(action==='reset') view.angle=initialAngle;
+       else view.angle+=(action==='left'?-1:1)*Math.PI/12;
+     }
+     syncControls();
+     refresh(view);
+   });
+   motion.addEventListener('change',syncControls);
+   syncControls();
+ }
  views.push(view);
  const resize=()=>{
    const w=canvas.clientWidth,h=canvas.clientHeight;
@@ -141,9 +186,22 @@ async function init(el){
    view.lost=false;
    refresh(view);
  });
+ let musclesRequested = false;
  const obs=new IntersectionObserver(entries=>{
    view.visible=entries[entries.length-1].isIntersecting;
-   if(view.visible) refresh(view);
+   if (!view.visible) return;
+   refresh(view);
+   if (progressive && !musclesRequested) {
+     musclesRequested = true;
+     loadLayer('muscular').then(layer => {
+       if (!el.isConnected) return;
+       addLayer(layer);
+       refresh(view);
+     }).catch(error => {
+       musclesRequested = false;
+       console.warn('Anatomy muscle layer unavailable', error);
+     });
+   }
  });
  obs.observe(canvas);
  }catch(err){el.dataset.modelReady='error';el.querySelector('.canvas-fallback').setAttribute('data-failed','true');console.warn('Anatomy model unavailable',err);}
@@ -179,14 +237,14 @@ function refresh(v){
  draw(v);
  v.last=performance.now();
  v.next=v.last+interval;
- if (!raf && !motion.matches) raf=requestAnimationFrame(tick);
+ if (!raf && v.auto && !motion.matches) raf=requestAnimationFrame(tick);
 }
 function tick(now){
  raf=0;
  if(motion.matches || document.hidden) return;
  let active=false;
  for(const v of views){
-   if(!v.visible || v.lost) continue;
+   if(!v.visible || v.lost || !v.auto) continue;
    active=true;
    if(now+1<v.next) continue;
    const dt=Math.min(now-v.last,100);
@@ -199,7 +257,7 @@ function tick(now){
  }
  if(active) raf=requestAnimationFrame(tick);
 }
-// No visible controls: respect the user's OS setting and suspend invisible animation.
+// Respect the motion preference and suspend offscreen animation.
 const observe=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){init(entry.target);observe.unobserve(entry.target);}}),{rootMargin:'250px'});
 const scan=()=>document.querySelectorAll('.nerve-view,.anatomy-background').forEach(el=>{if(!el.dataset.loading)observe.observe(el);});
 scan();document.addEventListener('anatomy:mount',scan);
