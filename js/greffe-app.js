@@ -22,6 +22,24 @@ function Guide() {
     observer.observe(movie);
     document.addEventListener('visibilitychange', playHero);
     reduced.addEventListener('change', playHero);
+    const link = document.querySelector('.gc-real a');
+    const dialog = document.querySelector('.gc-real dialog');
+    const clip = dialog.querySelector('video');
+    function openClip(event) {
+      if (!dialog.showModal || event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      dialog.showModal();
+      clip.src = link.href;
+      clip.play().catch(() => {});
+    }
+    function closeClip() {
+      clip.pause();
+      clip.removeAttribute('src');
+      clip.load();
+      link.focus({preventScroll:true});
+    }
+    link.addEventListener('click', openClip);
+    dialog.addEventListener('close', closeClip);
     const panel = document.getElementById('procedure');
     const film = document.getElementById('gc-film');
     let timeline;
@@ -44,6 +62,8 @@ function Guide() {
     window.addEventListener('hashchange', followAnchor);
     followAnchor();
     return () => {
+      link.removeEventListener('click', openClip);
+      dialog.removeEventListener('close', closeClip);
       observer.disconnect();
       document.removeEventListener('visibilitychange', playHero);
       reduced.removeEventListener('change', playHero);
