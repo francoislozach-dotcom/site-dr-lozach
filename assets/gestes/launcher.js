@@ -256,6 +256,7 @@
        const [url,fr,english]=catalog[id],title=en?english:fr;
        const button=el('button','g-open',this.closest('.acte-detail')?(en?'Watch the procedure in 3D':'Voir le geste en 3D'):this.closest('.hip-media')?(en?'Watch hip replacement in 3D':'Voir la pose en 3D'):title);
        button.type='button';button.dataset.geste=id;
+       if(this.hasAttribute('data-label'))button.textContent=this.dataset.label;
        button.setAttribute('aria-haspopup','dialog');
        button.onclick=()=>show(button,title,url);options.append(button);
      }
