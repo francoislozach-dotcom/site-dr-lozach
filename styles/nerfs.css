@@ -7,3 +7,51 @@
 .hero .canvas-wrap{height:620px}.small .canvas-wrap{height:460px}.canvas-fallback{display:grid;place-items:center;padding:35px;font-size:14px;text-align:center}.model-legend{color:#fff000}.nerve-view figcaption{padding-bottom:22px}.view-controls{display:none}@media(max-width:760px){.hero .canvas-wrap{height:520px}.small .canvas-wrap{height:440px}}
 .canvas-fallback{padding:0;inset:45px 0 0}.canvas-fallback img{width:100%;height:100%;object-fit:contain;display:block}
 .surgeon-approach{padding:32px;border:1px solid #2e778c;border-radius:20px;background:linear-gradient(130deg,#12303e,#0a1725);margin:30px 0}.surgeon-approach h3{font:36px/1.15 'Instrument Serif',Georgia,serif;margin:16px 0 22px}.surgeon-signature{display:block;margin-top:20px;color:var(--cyan);font-size:14px}.operative-zones{margin-top:35px;padding:25px;background:#101f2d;border:1px solid #294959;border-radius:18px}.operative-zones h3{font:29px/1.15 'Instrument Serif',Georgia,serif;margin:12px 0 22px}.operative-zones ol{list-style:none;padding:0;margin:0}.operative-zones li{display:flex;align-items:start;gap:13px;margin:22px 0;scroll-margin-top:120px}.zone-number{border:1px solid var(--cyan);border-radius:50%;color:var(--cyan);font:11px monospace;min-width:27px;height:27px;display:grid;place-items:center}.operative-zones h4{margin:0 0 9px;font-size:15px;color:var(--ink)}.operative-zones p{font-size:14px;line-height:1.7}.operative-zones .zone-note{font-size:12px;margin-top:20px}.anatomy-markers{position:absolute;inset:0;z-index:3;pointer-events:none}.anatomy-marker{position:absolute;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid #62e7ff;background:#071726e8;color:#8eeeff;font:11px monospace;text-decoration:none;pointer-events:auto;box-shadow:0 0 14px #21cce633}.anatomy-marker:before{content:'';position:absolute;width:5px;height:5px;border-radius:50%;background:#62e7ff;left:-6px;top:12px}.anatomy-markers:empty{display:none}@media(max-width:760px){.surgeon-approach{padding:23px}.operative-zones{padding:20px}}
+
+/* Cycliste · HA V7 */
+.hero-nerve{
+  grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
+  gap:clamp(16px,2.4vw,36px);
+  padding-block:8px 36px;
+  min-height:0;
+}
+.nerve-film{
+  width:min(100%,clamp(426px,50svh,528px));
+  justify-self:center;
+  position:relative;
+  isolation:isolate;
+}
+.nerve-film::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:radial-gradient(ellipse closest-side,#113c5559,transparent);
+  pointer-events:none;
+}
+.nerve-film video{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:9/16;
+  object-fit:contain;
+  --fade:radial-gradient(ellipse 52% 55% at 50% 49%,black 47%,#000f 55%,#000d 66%,#0008 79%,#0003 91%,transparent 100%),
+         linear-gradient(90deg,transparent,#0002 5%,#0008 12%,#000e 20%,black 28% 73%,#000e 82%,#0008 89%,#0002 96%,transparent),
+         linear-gradient(transparent,#0001 3%,#0006 7%,#000d 13%,black 20% 81%,#000e 88%,#0006 94%,#0001 98%,transparent);
+  -webkit-mask-image:var(--fade);
+  -webkit-mask-composite:source-in;
+  mask-image:var(--fade);
+  mask-composite:intersect;
+}
+.nerve-film figcaption{font-size:12px;color:var(--muted);line-height:1.55;margin:-6px auto 0;text-align:center;text-wrap:balance;max-width:340px}
+.nerve-film figcaption a{white-space:nowrap}
+@media(max-width:760px){
+  .hero-nerve{grid-template-columns:minmax(0,1fr);gap:0;align-items:start;padding-block:26px 48px}
+  .hero-nerve .hero-copy{display:contents}
+  .hero-nerve .breadcrumb{margin-bottom:18px}
+  .hero-nerve .kicker{margin:0 0 12px}
+  .hero-nerve .hero-sub{margin:12px 0 0}
+  .hero-nerve .nerve-film{grid-row:5;width:min(calc(100% + 40px),470px);margin-bottom:24px}
+  .hero-nerve .nerve-film figcaption{padding-inline:16px}
+  .hero-nerve .text-link{justify-self:start}
+}
