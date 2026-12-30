@@ -12,7 +12,7 @@ Interventions présentées sur le site — prothèse totale de hanche par voie a
 - [AutoCart au genou et à la cheville · Technique et résultats](https://www.drlozach.fr/autocart-greffe-cartilage.html) — Comment réparer une lésion avec son propre cartilage ? Découvrez AutoCart en 3D, les résultats au genou et au talus et le recul à cinq ans du cartilage fragmenté.
 - [Cartilage du genou · Rotule, trochlée ou condyle ?](https://www.drlozach.fr/cartilage-rotule-condyle-genou.html) — Où se trouve la lésion du cartilage sur mon IRM du genou ? Repérez la rotule, la trochlée et les condyles en 3D et préparez les questions sur une éventuelle greffe.
 - [Douleur après microfractures du genou · Quel bilan ?](https://www.drlozach.fr/douleur-apres-microfractures-genou.html) — Douleur persistante ou revenue après des microfractures du genou. Comprendre le bilan de l’os sous-chondral et les options avant une éventuelle reprise chirurgicale.
-- [Reprise du sport après une greffe de cartilage du genou](https://www.drlozach.fr/reprise-sport-greffe-cartilage-genou.html) — Marcher, reprendre le vélo, courir et retrouver son niveau sportif après une greffe de cartilage au genou. Quels critères discuter avec le chirurgien et le kiné ?
+- [Reprise du sport après une greffe de cartilage du genou](https://www.drlozach.fr/reprise-sport-greffe-cartilage-genou.html) — Quand courir après une greffe de cartilage du genou ? Les étapes entre marche, vélo, course et sport de pivot, avec les questions à poser au kinésithérapeute.
 - [Ostéotomie tibiale et greffe AutoCart du genou en varus](https://www.drlozach.fr/osteotomie-et-greffe-cartilage-genou.html) — Genou en varus et cartilage du compartiment interne. Comprendre le rôle de l’ostéotomie tibiale et pourquoi la greffe associée se discute au cas par cas.
 - [Arthrose débutante du genou et greffe de cartilage](https://www.drlozach.fr/arthrose-debutante-greffe-cartilage-genou.html) — Arthrose débutante ou lésion focale du genou ? Comprendre les images, les options de traitement et les limites d’une greffe de cartilage.
 - [Douleur après greffe de cartilage du genou · Quelle reprise ?](https://www.drlozach.fr/reprise-apres-echec-reparation-cartilage-genou.html) — Douleur après une greffe ou une réparation du cartilage du genou. Quel bilan réaliser et dans quels cas discuter une nouvelle intervention ?
@@ -157,12 +157,12 @@ Interventions présentées sur le site — prothèse totale de hanche par voie a
 - [Reconstruction du ligament croisé postérieur](https://www.drlozach.fr/reconstruction-lcp.html)
 - [Méniscectomie partielle sous arthroscopie](https://www.drlozach.fr/meniscectomie-partielle.html)
 - [Suture méniscale arthroscopique](https://www.drlozach.fr/suture-meniscale.html)
-- [Greffe autologue de cartilage du genou](https://www.drlozach.fr/greffe-cartilage-genou.html)
+- [Greffe autologue de cartilage du genou](https://www.drlozach.fr/greffe-cartilage-genou.html) — Greffe de cartilage du genou à Sète. Voir le geste en 3D et comprendre la convalescence, l’appui, la marche sans cannes et le retour à la course.
 - [Stabilisation de la rotule par MPFL et transposition de la TTA](https://www.drlozach.fr/stabilisation-rotule-mpfl-tta.html)
 - [Ligamentoplastie latérale de cheville](https://www.drlozach.fr/ligamentoplastie-cheville.html)
 - [Conflit antérieur de cheville](https://www.drlozach.fr/arthroscopie-conflit-anterieur-cheville.html)
 - [Conflit postérieur de cheville et os trigone](https://www.drlozach.fr/os-trigone-cheville.html)
-- [Greffe cartilagineuse du dôme du talus](https://www.drlozach.fr/greffe-cartilage-talus.html)
+- [Greffe cartilagineuse du dôme du talus](https://www.drlozach.fr/greffe-cartilage-talus.html) — Greffe du cartilage du talus à Sète. Geste en 3D, traitement des ligaments, reprise de l’appui, marche sans cannes et retour au sport après chirurgie de cheville.
 - [Peignage du tendon d’Achille](https://www.drlozach.fr/peignage-tendon-achille.html)
 - [Transfert du long fléchisseur de l’hallux](https://www.drlozach.fr/transfert-fhl-achille.html)
 - [Hallux valgus, ostéotomies en chevron et d’Akin](https://www.drlozach.fr/operation-hallux-valgus.html)

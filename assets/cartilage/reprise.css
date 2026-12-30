@@ -1,0 +1,9 @@
+main .retour-etapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:1.2rem;list-style:none;padding:0;margin:1.5rem 0;counter-reset:etape}
+main .retour-etapes>li{border-top:1px solid #335064;margin:0;padding:14px 0 0;line-height:1.5;counter-increment:etape}
+main .retour-etapes>li:before{content:counter(etape,decimal-leading-zero);display:block;font:500 13px/1.5 var(--mono,monospace);color:#64e3ff;letter-spacing:.1em;margin-bottom:5px}
+main .retour-etapes strong,main .retour-etapes span{display:block;font:500 18px/1.42 var(--sans,system-ui);color:#eff7ff}
+main .retour-etapes span{margin-top:7px;font-size:16px;font-weight:400;color:#bed1e1}
+main :is(h2,h3)[id]{scroll-margin-top:165px}
+main details.retour-source{border-block:1px solid #284253;margin:18px 0;padding:0 0 4px}
+main .retour-source summary{padding:14px 0;color:#7ce6fb;cursor:pointer;line-height:1.45;font:500 17px/1.45 var(--sans,system-ui)}
+main .retour-source p{font-size:16px}
