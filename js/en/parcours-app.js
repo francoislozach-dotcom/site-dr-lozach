@@ -27,27 +27,90 @@ const DIPLOMES = ['Doctor of Medicine — Montpellier', 'Thesis: "Derotation ost
 const FORMATION = ['Former Resident, Montpellier University Hospitals', 'Former Senior House Officer, Montpellier University Hospitals', 'Former Chief Resident, Montpellier University Hospitals', 'Lecturer, Faculty of Medicine, Montpellier (2013–2016)', 'Lecturer, School of Nursing, Montpellier (2013–2016)', 'Enrolled in Continuing Medical Education (CME)', 'Senior Medical Officer of Reserve, Military Health Service', 'MSF Surgeon for war zones and humanitarian missions'];
 const MEMBRE = ['French Society of Orthopaedic Surgery — SOFCOT', 'American Academy of Orthopaedic Surgeons — AAOS', 'ORTHORISQ', 'FFAMCE', 'French Association of Foot Surgery — AFCP', 'Accredited by the HAS (French National Authority for Health)', 'Court-Appointed Medical Expert, Montpellier Court of Appeal'];
 const FONCTIONS_UNIV = ['Senior House Officer, Montpellier University Hospitals', 'Chief Resident, Montpellier University Hospitals', 'Anatomy practical sessions (PCEM2 students)', 'Lectures on DESC Emergency Traumatology of the Lower Limb', 'Orthopaedic surgery lectures at the IBODE School, Montpellier', 'Surgical anatomy lectures at the IFSI School, Montpellier', 'Orthopaedic Department lectures for Second Cycle Medical Studies', 'Anterior approach hip arthroplasty trainer — anatomy laboratories in Poitiers and Toulouse'];
-const PUBLICATIONS = [{
-  title: 'Misleading diagnosis of a migratory epigastric pain in mobile emergency units: spontaneous rupture of the oesophagus',
-  authors: 'Ladwig M, Labourel H, Lozach F, Menthonnex E.',
-  ref: 'Annales Françaises Anesthésie Réanimation. 2006 Oct;25(10):1072-4'
-}, {
-  title: 'Mosaicplasty for femoral osteochondritis dissecans',
-  authors: 'Louahem D, Lozach F, Delpont M, Weiss A, Prodhomme O, Cottalorda J.',
-  ref: 'Orthop Traumatol Surg Res. 2016 Apr;102(2):247-50. doi: 10.1016/j.otsr.2015.12.013'
-}, {
-  title: 'Mosaicplasty of the femoral head in a child with osteochondritis dissecans',
-  authors: 'Presentation',
-  ref: 'SOFCOT Congress 2015'
-}, {
-  title: 'Derotation osteotomies of the leg skeleton with realignment of the extensor mechanism in femoro-patellar pathology — a review of 120 cases',
-  authors: 'Presentation',
-  ref: 'SOFCOT Congress 2015'
-}, {
-  title: 'Post-contusive patellar chondropathy in medico-legal expertise — criteria for causal attribution',
-  authors: 'Dissertation',
-  ref: 'CAPEDOC 2022–2023'
-}];
+const PUBLICATIONS = [
+  {
+    "label": "Knee · Oral presentation",
+    "title": "Derotation osteotomies and extensor mechanism realignment for patellofemoral disorders in 120 cases",
+    "authors": "François Lozach (speaker), Philippe Maury and Étienne Maury",
+    "note": "The 120 cases concern knee realignment by osteotomy. They do not constitute a series of cartilage grafts.",
+    "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/SOFCOT_90_prog.pdf#page=39",
+    "lang": "fr",
+    "link": "SOFCOT 2015 programme · No. 229, p. 39 (PDF, French)"
+  },
+  {
+    "label": "Hip · Journal article",
+    "title": "Mosaicplasty for femoral osteochondritis dissecans",
+    "authors": "Louahem D, Lozach F, Delpont M, Weiss A, Prodhomme O, Cottalorda J.",
+    "journal": "Orthop Traumatol Surg Res. 2016, 102(2), 247–250 · DOI 10.1016/j.otsr.2015.12.013",
+    "note": "In two adolescents, the authors harvested a graft from the knee to treat a lesion of the femoral head in the hip.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26896409/",
+    "lang": "en",
+    "link": "PubMed · PMID 26896409"
+  },
+  {
+    "label": "Hip · Oral presentation",
+    "title": "Mosaicplasty for osteochondritis dissecans of the femoral head in two adolescents",
+    "authors": "François Lozach (speaker), Djamel Louahem M’sabah, Jérôme Cottalorda, Philippe Mazeau and Marion Delpont",
+    "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/SOFCOT_90_prog.pdf#page=18",
+    "lang": "fr",
+    "link": "SOFCOT 2015 programme · No. 83, p. 18 (PDF, French)"
+  },
+  {
+    "label": "Emergency medicine · Journal article",
+    "title": "Misleading diagnosis of a migratory epigastric pain in mobile emergency units: spontaneous rupture of the oesophagus",
+    "authors": "Ladwig M, Labourel H, Lozach F, Menthonnex E.",
+    "journal": "Ann Fr Anesth Reanim. 2006, 25(10), 1072–1074 · DOI 10.1016/j.annfar.2006.04.016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17005356/",
+    "lang": "en",
+    "link": "PubMed · PMID 17005356"
+  },
+  {
+    "label": "Knee · Dissertation",
+    "title": "Post-contusive patellar chondropathy in medico-legal expertise — criteria for causal attribution",
+    "authors": "CAPEDOC 2022–2023"
+  },
+  {
+    "label": "Patient guide · Understanding the evidence",
+    "title": "Knee cartilage grafting and elite sport",
+    "authors": "Guide by Dr François Lozach",
+    "note": "What does it mean to return to pre-injury performance? This guide distinguishes playing a first match from regaining performance. The figures come from studies by other teams.",
+    "url": "/greffe-cartilage-genou-sport-haut-niveau.html#chiffres",
+    "lang": "fr",
+    "link": "Read the findings and limitations (in French) →"
+  }
+];
+function ScientificWorks() {
+  // Keep the deep link aligned after the profile fonts and layout have settled.
+  React.useEffect(() => {
+    if (location.hash !== "#travaux") return;
+    let active = true;
+    const stop = () => { active = false; };
+    const events = ["wheel", "touchstart", "keydown", "pointerdown"];
+    const cleanup = () => events.forEach(name => window.removeEventListener(name, stop));
+    events.forEach(name => window.addEventListener(name, stop, { passive: true }));
+    const align = () => requestAnimationFrame(() => {
+      if (active && location.hash === "#travaux") {
+        document.getElementById("travaux")?.scrollIntoView({ behavior: "instant" });
+      }
+      cleanup();
+    });
+    const ready = () => document.fonts ? document.fonts.ready.then(align) : align();
+    if (document.readyState === "complete") ready();
+    else window.addEventListener("load", ready, { once: true });
+    return () => { stop(); cleanup(); window.removeEventListener("load", ready); };
+  }, []);
+  const h = React.createElement;
+  return h("div", {"className":"reveal","id":"travaux","style":{"minWidth":0,"overflowWrap":"anywhere","scrollMarginTop":"120px"}},
+    PUBLICATIONS.map(item => h("div", {key: item.title, style: {"padding":"23px 0 14px","borderTop":"1px solid var(--line)"}},
+      h("div", {"style":{"fontFamily":"var(--sans)","color":"var(--gold)","fontSize":"14px","lineHeight":1.5,"marginBottom":"8px"}}, item.label),
+      h("h3", {"style":{"fontFamily":"var(--serif)","fontSize":"22px","lineHeight":1.3,"fontWeight":400,"color":"var(--ink)","margin":"0 0 9px"}}, item.title),
+      h("div", {"style":{"fontFamily":"var(--sans)","color":"var(--ink-2)","fontSize":"15px","lineHeight":1.5}}, item.authors),
+      item.journal && h("div", {"style":{"fontSize":"14px","fontFamily":"var(--sans)","lineHeight":1.55,"color":"var(--ink-2)"}}, item.journal),
+      item.note && h("div", {"style":{"fontSize":"17px","fontFamily":"var(--serif)","lineHeight":1.5,"marginTop":"10px","color":"var(--ink)"}}, item.note),
+      item.url && h("a", {href: item.url, hrefLang: item.lang, style: {"display":"inline-block","maxWidth":"100%","padding":"12px 0","textDecoration":"underline","textUnderlineOffset":"4px","fontFamily":"var(--sans)","fontSize":"15px","lineHeight":1.55,"color":"var(--gold)"}}, item.link)
+    ))
+  );
+}
 function DiplomesShowcase({
   items
 }) {
@@ -586,7 +649,7 @@ function App() {
       gridTemplateColumns: '1fr 1.4fr',
       gap: 80
     },
-    className: "parcours-section-grid"
+    className: "parcours-section-grid science-grid"
   }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
     className: "eyebrow gold reveal"
   }, "◍ Works & publications"), /*#__PURE__*/React.createElement(Heading, {
@@ -597,47 +660,7 @@ function App() {
     style: {
       color: 'var(--gold)'
     }
-  }, "& communications."))), /*#__PURE__*/React.createElement("div", {
-    className: "reveal"
-  }, PUBLICATIONS.map((p, i) => /*#__PURE__*/React.createElement("div", {
-    key: i,
-    style: {
-      padding: '24px 0',
-      borderBottom: '1px solid rgba(232,238,247,0.12)',
-      display: 'grid',
-      gridTemplateColumns: '40px 1fr',
-      gap: 20
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "mono",
-    style: {
-      color: 'var(--gold)',
-      fontSize: 11,
-      paddingTop: 6
-    }
-  }, "/", String(i + 1).padStart(2, '0')), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    style: {
-      fontFamily: 'var(--serif)',
-      fontSize: 20,
-      lineHeight: 1.35,
-      color: 'var(--ink)',
-      marginBottom: 8
-    }
-  }, p.title), /*#__PURE__*/React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 11,
-      color: 'var(--ink-2)',
-      marginBottom: 4
-    }
-  }, p.authors), /*#__PURE__*/React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 11,
-      color: 'var(--gold)',
-      opacity: 0.7
-    }
-  }, p.ref)))))))), /*#__PURE__*/React.createElement("section", {
+  }, "& communications."))), /*#__PURE__*/React.createElement(ScientificWorks, null)))), /*#__PURE__*/React.createElement("section", {
     style: {
       background: 'var(--bg-deep)',
       borderTop: '1px solid var(--line)'
