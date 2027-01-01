@@ -478,7 +478,7 @@ function App() {
       lineHeight: 1.6,
       color: 'var(--ink-2)'
     }
-  }, "He spent eight years devoted to hip and knee arthroplasty — primary and revision — arthroscopic surgery, foot surgery, and traumatology."), /*#__PURE__*/React.createElement("p", {
+  }, "He spent eight years devoted to hip and knee arthroplasty — primary and revision — arthroscopic surgery, foot surgery, and traumatology."), React.createElement("p",{"id":"cartilage-genou","style":{"fontFamily":"var(--serif)","fontSize":"19px","lineHeight":1.6,"color":"var(--ink-2)","scrollMarginTop":"125px"}},"In Sète, Dr François Lozach performs arthroscopic knee cartilage grafting. His team harvests and minces the patient’s own cartilage. In his guide for elite athletes, he distinguishes between resuming training, playing a first match and regaining pre-injury performance.",React.createElement("a",{"href":"/greffe-cartilage-genou-sport-haut-niveau.html","hrefLang":"fr","style":{"display":"block","width":"fit-content","maxWidth":"100%","padding":"11px 0","fontFamily":"var(--sans)","fontSize":"16px","lineHeight":1.45,"color":"var(--gold)","textDecoration":"underline","textUnderlineOffset":"4px"}},"Grafting and elite sport (in French) →"),React.createElement("a",{"href":"https://pstsete.com/actualites/medecine-et-chirurgie/nouvelle-procedure-de-greffe-cartilagineuse-mince","hrefLang":"fr","style":{"display":"block","width":"fit-content","maxWidth":"100%","padding":"11px 0","fontFamily":"var(--sans)","fontSize":"16px","lineHeight":1.45,"color":"var(--gold)","textDecoration":"underline","textUnderlineOffset":"4px"}},"Pôle Santé Thau report (in French) ↗")), /*#__PURE__*/React.createElement("p", {
     style: {
       fontFamily: 'var(--serif)',
       fontSize: 19,
