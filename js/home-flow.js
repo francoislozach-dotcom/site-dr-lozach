@@ -8,7 +8,7 @@ function HomeSections({en}) {
     };
     window.addEventListener('hashchange', reveal);
     const cleanup = () => window.removeEventListener('hashchange', reveal);
-    if (!['consultation-sete', 'specialites', 'traitements'].includes(id)) return cleanup;
+    if (!['journal', 'consultation-sete', 'specialites', 'traitements'].includes(id)) return cleanup;
     let active = true;
     const align = () => {
       if (active && location.hash === '#' + id)
@@ -118,6 +118,7 @@ function HomeSections({en}) {
     h('aside',{className:'home-wrap home-nerve'},
       h('p',null,t('Fourmillements ou perte de sensibilité dans la jambe ou le pied ?','Tingling or numbness in your leg or foot?')),
       more(en?'pathologie-compressions-dynamiques-neurologiques-nerf-sciatique.html':'chirurgie-nerfs-peripheriques.html#nerfs',t('Comprendre les compressions nerveuses','Understanding nerve compression'))),
+    !en && h(HomeJournal),
     h('section',{className:'home-place',id:'consultation-sete'},
       h('picture',null,
         h('source',{media:'(max-width: 520px)',srcSet:asset+'cabinet-sete-mobile.webp'}),
@@ -127,4 +128,100 @@ function HomeSections({en}) {
         h('p',null,t('Le Dr François Lozach reçoit au Pôle Santé Thau, 310 avenue du Maréchal Juin, 34200 Sète (Hérault).','Dr François Lozach sees patients at Pôle Santé Thau, 310 avenue du Maréchal Juin, 34200 Sète, Hérault.')),
         h('p',null,t('Les interventions ont lieu à la Polyclinique Sainte-Thérèse, 6 quai du Mas Coulet, à Sète.','Surgery takes place at Polyclinique Sainte-Thérèse, 6 quai du Mas Coulet, Sète.')),
         h('div',{className:'home-contact'},more('contact.html#acces',t('Adresses et itinéraires','Addresses and directions')),more('tel:0467530924','04 67 53 09 24')))));
+}
+
+// Keep the pre-rendered links available if the public journal cannot be reached.
+const journalSnapshot = Array.from(document.querySelectorAll('#journal article'), card => ({
+  href: card.querySelector('a').pathname,
+  title: card.querySelector('h3').textContent,
+  category: card.querySelector('b').textContent,
+  duration: card.querySelector('small').textContent,
+  poster: card.querySelector('img').getAttribute('src'),
+  video: card.dataset.video
+}));
+
+function readJournal(html) {
+  const template = document.createElement('template');
+  template.innerHTML = html;
+  const local = (path, pattern) => {
+    if (!path) return;
+    try {
+      const url = new URL(path, location.origin + '/actualites/');
+      if (url.origin === location.origin && pattern.test(url.pathname)) return url.pathname;
+    } catch { /* Skip malformed media links. */ }
+  };
+  const articles = new Map();
+  for (const card of template.content.querySelectorAll('.grid article.card')) {
+    const href = local(card.querySelector('a')?.getAttribute('href'), /^\/actualites\/[\w-]+\.html$/);
+    const title = card.querySelector('h3')?.textContent.trim();
+    const poster = local(card.dataset.poster || card.querySelector('video')?.getAttribute('poster') ||
+      card.querySelector('img')?.getAttribute('src'), /\.(webp|jpe?g|avif|png)$/i);
+    if (!href || !title || !poster || articles.has(href)) continue;
+    const video = local(card.dataset.video || card.querySelector('video[src], video source[src]')?.getAttribute('src'), /\.(mp4|webm)$/i);
+    const duration = card.querySelector('.meta span')?.textContent.replace(' de lecture','');
+    articles.set(href, {href, title, poster, video, duration, category:card.dataset.category});
+    if (articles.size === 3) break;
+  }
+  return [...articles.values()];
+}
+
+function JournalMedia({item}) {
+  const ref = React.useRef(null);
+  React.useEffect(() => {
+    const node = ref.current;
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    if (!window.IntersectionObserver || navigator.connection?.saveData) return;
+    let visible = false;
+    const update = () => {
+      const play = visible && !document.hidden && !motion.matches;
+      node.classList.toggle('moving', play);
+      const film = node.querySelector('video');
+      if (!film) return;
+      if (!play) return film.pause();
+      if (!film.src) film.src = item.video;
+      film.play().catch(() => {});
+    };
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry.intersectionRatio >= .2;
+      update();
+    }, {threshold:.2});
+    observer.observe(node);
+    motion.addEventListener('change', update);
+    document.addEventListener('visibilitychange', update);
+    return () => {
+      observer.disconnect();
+      motion.removeEventListener('change', update);
+      document.removeEventListener('visibilitychange', update);
+      node.querySelector('video')?.pause();
+    };
+  }, [item.video]);
+  const h = React.createElement;
+  return h('span',{className:'journal-media',ref,'aria-hidden':true},
+    h('img',{src:item.poster,alt:'',loading:'lazy',decoding:'async'}),
+    item.video && h('video',{key:item.video,muted:true,loop:true,playsInline:true,preload:'none',
+      onPlaying:e=>e.currentTarget.classList.add('ready'),onError:e=>e.currentTarget.classList.remove('ready')}),
+    h('span',{className:'home-arrow'},'↗'));
+}
+
+function HomeJournal() {
+  const h = React.createElement;
+  const [items,setItems] = React.useState(journalSnapshot);
+  React.useEffect(() => {
+    const controller = new AbortController();
+    fetch('/actualites/', {cache:'no-cache',signal:controller.signal})
+      .then(response => response.ok ? response.text() : '')
+      .then(readJournal)
+      .then(list => { if (list.length) setItems(list); })
+      .catch(() => {}); // Offline: keep the HTML snapshot.
+    return () => controller.abort();
+  }, []);
+  return h('section',{id:'journal',className:'home-wrap home-journal'},
+    h('header',null,h('div',{className:'home-label mono'},'Le journal'),
+      h('h2',null,'Dernières ',h('em',null,'actualités.'))),
+    h('div',{className:'journal-grid'},items.map(item =>
+      h('article',{key:item.href},h('a',{href:item.href},
+        h(JournalMedia,{item}),
+        h('div',null,h('div',{className:'journal-info'},h('b',null,item.category),h('small',null,item.duration)),
+          h('h3',null,item.title)))))),
+    h('a',{className:'home-more',href:'/actualites/'},'Toutes les actualités',h('span',{className:'home-arrow','aria-hidden':true},'↗')));
 }
