@@ -14,16 +14,29 @@ function HomeSections({en}) {
       if (active && location.hash === '#' + id)
         document.getElementById(id)?.scrollIntoView({block:'start', behavior:'instant'});
     };
-    const stop = () => { active = false; };
+    // A mobile reflow above the journal can move the anchor after pageshow.
+    // Follow initial layout changes only until the reader takes control.
+    let observer, expiry;
+    const stop = () => {
+      active = false;
+      observer?.disconnect();
+      clearTimeout(expiry);
+    };
+    if (id === 'journal' && window.ResizeObserver) {
+      observer = new ResizeObserver(() => requestAnimationFrame(align));
+      observer.observe(document.querySelector('main'));
+      expiry = setTimeout(stop, 5000);
+    }
     const events = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
     events.forEach(type => window.addEventListener(type, stop, {once:true, passive:true}));
     align();
     document.fonts.ready.then(() => requestAnimationFrame(align));
-    window.addEventListener('pageshow', align, {once:true});
+    const settled = () => requestAnimationFrame(() => requestAnimationFrame(align));
+    window.addEventListener('pageshow', settled, {once:true});
     return () => {
       cleanup();
       stop();
-      window.removeEventListener('pageshow', align);
+      window.removeEventListener('pageshow', settled);
       events.forEach(type => window.removeEventListener(type, stop));
     };
   }, []);
